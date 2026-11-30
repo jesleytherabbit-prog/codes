@@ -190,5 +190,23 @@
 .mce-spbb{margin:0 0 10px}
 @media (max-width:600px){.mce-sphead .mce-title{font-size:24px}.mce-sptit{font-size:16px}.mce-spabre{display:none}.mce-spbody{padding:12px 10px 16px}}
 
+
+/* spoilers del foro ([spoiler]) con diseño de evento */
+.mce .mce-spbb dl.codebox.spoiler{margin:0!important;padding:0!important;border:0!important;border-radius:14px!important;overflow:hidden!important;background:#fffdf7!important;box-shadow:0 0 0 2px var(--acc),0 6px 14px rgba(27,43,86,.15)!important}
+.mce .mce-spbb dl.codebox.spoiler dt.spoiler_title{position:relative!important;display:block!important;min-height:64px!important;margin:0!important;padding:12px 56px 12px 70px!important;border:0!important;border-radius:0!important;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23ffe7a8' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 22px center,linear-gradient(90deg,#1b2b56,#2f4478)!important;font-size:0!important;line-height:0!important;color:transparent!important;text-align:left!important;cursor:pointer!important;text-transform:none!important;letter-spacing:0!important}
+.mce .mce-spbb dl.codebox.spoiler dt.spoiler_title:hover{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' fill='none' stroke='%23ffe7a8' stroke-width='2'/%3E%3C/svg%3E") no-repeat right 22px center,linear-gradient(90deg,#24366a,#3a5290)!important}
+.mce .mce-spbb dl.codebox.spoiler dt.spoiler_title:before{content:var(--num)!important;position:absolute!important;left:16px!important;top:50%!important;width:40px!important;height:40px!important;margin-top:-20px!important;border-radius:50%!important;display:flex!important;align-items:center!important;justify-content:center!important;
+  background:var(--acc)!important;color:#1b2b56!important;font-family:'Cinzel Decorative',Georgia,serif!important;font-weight:900!important;font-size:15px!important;line-height:1!important;box-shadow:0 0 12px 2px var(--accs)!important}
+.mce .mce-spbb dl.codebox.spoiler dt.spoiler_title:after{content:var(--tit)!important;display:block!important;white-space:pre-line!important;font-family:'Cinzel Decorative',Georgia,serif!important;font-weight:700!important;font-size:19px!important;line-height:1.25!important;color:#fff!important;text-transform:none!important}
+.mce .mce-spbb dl.codebox.spoiler dd{margin:0!important;padding:0!important;border:0!important;background:transparent!important}
+.mce .mce-spbb dl.codebox.spoiler .spoiler_content{margin:0!important;padding:0!important;border:0!important;background:transparent!important;color:var(--tinta)!important;font-size:inherit!important;max-height:none!important;overflow:visible!important}
+.mce-spbb.mce-e1{--num:'I';--tit:'Las luces que se apagan\A Alain y Coraline'}
+.mce-spbb.mce-e2{--num:'II';--tit:'El Viejo Ford\A Allison y Nolan'}
+.mce-spbb.mce-e3{--num:'III';--tit:'La fuente de la plaza\A Seokjin y Hana'}
+.mce-spbb.mce-e4{--num:'IV';--tit:'Después del cierre\A Max y Elizabeth'}
+.mce-spbb.mce-e5{--num:'V';--tit:'El ladrón de propinas\A Dos plazas libres'}
+@media (max-width:600px){.mce .mce-spbb dl.codebox.spoiler dt.spoiler_title:after{font-size:15px!important}}
+
 @media (max-width:600px){.mce-title{font-size:30px}.mce-body{padding:8px 14px 20px}.mce-board{padding:34px 12px 14px}.mce-label{font-size:12px;padding:6px 24px}.mce-test{flex-direction:column}.mce-dado{flex-basis:auto;width:58px}.mce-bulbs span:nth-child(n+10){display:none}}
 @media (prefers-reduced-motion:reduce){.mce *,.mce-snow{animation:none!important}}
