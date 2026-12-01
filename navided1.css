@@ -1,0 +1,6 @@
+.rg-card{max-width:420px;margin:10px auto;padding:22px 18px;text-align:center;background:linear-gradient(160deg,#fff0f6 0%,#ffd6e8 55%,#fbe4ff 100%);border:3px solid #ff9ec7;border-radius:26px;box-shadow:0 0 0 5px #fff,0 0 0 8px #ffc2dc,0 6px 18px rgba(255,130,180,.35);font-family:Georgia,serif !important}
+.rg-top{color:#ff7eb6;letter-spacing:8px;font-size:15px}
+.rg-title{margin:8px 0 4px;font-size:30px;font-weight:bold;color:#e0457f;text-shadow:2px 2px 0 #fff,3px 3px 0 #ffc2dc;font-family:Georgia,serif !important}
+.rg-sub{display:inline-block;margin:6px 0;padding:4px 16px;background:#fff;border:2px dashed #7fc79a;border-radius:20px;color:#3f9a64;font-size:13px;font-style:italic;font-family:Georgia,serif !important}
+.rg-text{margin:10px 0 4px;color:#b8527f;font-size:14px;font-family:Georgia,serif !important}
+.rg-bottom{color:#7fc79a;letter-spacing:8px;font-size:15px}
