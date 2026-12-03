@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@1&display=swap');
+
+/* ===== PUM-PUM · latido ===== */
+.pum-wrap{ display:block !important; text-align:center !important; margin:22px 0 !important; }
+.pum{
+  position:relative !important; display:inline-block !important;
+  font-family:'IM Fell English', Georgia, serif !important; font-style:italic !important;
+  font-size:26px !important; letter-spacing:.08em !important; line-height:1.2 !important;
+  color:#5a1a1a !important;
+  text-shadow:0 0 6px rgba(140,20,20,.35) !important;
+  animation:pum-latido 1.6s ease-in-out infinite !important;
+}
+/* onda que sale con cada golpe */
+.pum-onda{
+  position:absolute !important; top:50% !important; left:50% !important;
+  width:100% !important; height:160% !important; transform:translate(-50%,-50%) scale(.7) !important;
+  border-radius:50% !important; border:1px solid rgba(120,20,20,.5) !important;
+  font-size:0 !important; line-height:0 !important; color:transparent !important;
+  opacity:0 !important; pointer-events:none !important;
+  animation:pum-onda 1.6s ease-out infinite !important;
+}
+.pum-onda.pum-dos{ animation-delay:.22s !important; }
+
+@keyframes pum-latido{
+  0%   { transform:scale(1);    opacity:.55; }
+  8%   { transform:scale(1.22); opacity:1;   }
+  16%  { transform:scale(1);    opacity:.7;  }
+  24%  { transform:scale(1.14); opacity:.95; }
+  36%  { transform:scale(1);    opacity:.55; }
+  100% { transform:scale(1);    opacity:.55; }
+}
+@keyframes pum-onda{
+  0%   { opacity:.7; transform:translate(-50%,-50%) scale(.7); }
+  40%  { opacity:0;  transform:translate(-50%,-50%) scale(1.6); }
+  100% { opacity:0;  transform:translate(-50%,-50%) scale(1.6); }
+}
