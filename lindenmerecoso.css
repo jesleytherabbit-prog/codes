@@ -1309,3 +1309,44 @@ border-left: 1px dashed rgba(179,154,112,0.7) !important; box-shadow: inset 6px 
 .lnd-arch-pagina { padding: 20px 14px 18px 18px !important; }
 .lnd-arch-dibujos { width: 110px !important; height: 110px !important; }
 }
+/* ---------- 3 · Folleto de 1924 abierto + fotografía de 2034 (versión 2) ---------- */
+.lnd-arch-mesa2 { display: block !important; padding: 22px 16px 26px !important; background: linear-gradient(160deg, #2b3f36, #1c2a24) !important; border: 1px solid rgba(179,154,112,0.45) !important; }
+.lnd-arch-desp {
+position: relative !important; display: block !important; transform: rotate(-0.8deg) !important;
+background-color: #E4D6B6 !important;
+background-image:
+radial-gradient(circle at 50% 22%, rgba(103,86,74,0.38) 0, rgba(103,86,74,0.12) 9px, transparent 16px),
+radial-gradient(circle at 50% 70%, rgba(103,86,74,0.34) 0, rgba(103,86,74,0.10) 9px, transparent 16px),
+radial-gradient(circle at 12% 90%, rgba(103,86,74,0.14), transparent 70px),
+radial-gradient(circle at 88% 6%, rgba(103,86,74,0.12), transparent 60px),
+radial-gradient(ellipse at center, #EADFC4 40%, #D2BF97 100%) !important;
+box-shadow: 0 8px 20px rgba(0,0,0,0.55) !important;
+}
+.lnd-arch-desp-fila { display: flex !important; align-items: stretch !important; }
+.lnd-arch-pan { position: relative !important; flex: 1 1 0 !important; min-width: 0 !important; padding: 16px 14px 12px !important; }
+.lnd-arch-pan-izq { display: flex !important; flex-direction: column !important; justify-content: space-between !important; box-shadow: inset -12px 0 14px -10px rgba(60,40,20,0.45) !important; text-align: center !important; }
+.lnd-arch-pan-izq { flex-grow: 1.18 !important; padding: 14px 10px 12px !important; }
+.lnd-arch-pan-der { box-shadow: inset 12px 0 14px -10px rgba(60,40,20,0.45) !important; }
+.lnd-arch-fol-pre { display: block !important; font-family: 'Limelight', 'Old Standard TT', Georgia, serif !important; font-size: 13px !important; letter-spacing: 7px !important; text-indent: 7px !important; color: #67564A !important; }
+.lnd-arch-fol-tit { display: block !important; margin: 2px 0 8px !important; font-family: 'Limelight', 'Old Standard TT', Georgia, serif !important; font-size: 29px !important; line-height: 1 !important; letter-spacing: 1px !important; color: #24352E !important; }
+.lnd-arch-fol-ilus { display: block !important; height: 0 !important; padding-bottom: 150% !important; background: #B39A70 center / cover no-repeat !important; filter: sepia(0.1) !important; }
+.lnd-arch-fol-lema { display: block !important; margin-top: 8px !important; font-family: 'Old Standard TT', Georgia, serif !important; font-style: italic !important; font-size: 14px !important; line-height: 1.3 !important; color: #67564A !important; }
+.lnd-arch-fol-foto { display: block !important; height: 0 !important; padding-bottom: 54% !important; margin-bottom: 10px !important; background: #87999A center / cover no-repeat !important; border: 1px solid rgba(103,86,74,0.6) !important; filter: contrast(1.02) !important; }
+.lnd-arch-fol-p { display: block !important; font-family: 'Old Standard TT', Georgia, serif !important; font-size: 12.5px !important; line-height: 1.5 !important; text-align: justify !important; color: #3f342c !important; }
+.lnd-arch-fol-raya { display: block !important; height: 5px !important; margin: 9px 0 !important; border-top: 1px solid #67564A !important; border-bottom: 1px solid #67564A !important; }
+.lnd-arch-fol-lista { display: block !important; margin-bottom: 10px !important; }
+.lnd-arch-fol-lista > span { display: block !important; padding: 2px 0 2px 12px !important; position: relative !important; border-bottom: 1px dotted rgba(103,86,74,0.55) !important; font-family: 'Old Standard TT', Georgia, serif !important; font-size: 12px !important; line-height: 1.35 !important; color: #3f342c !important; }
+.lnd-arch-fol-lista > span:before { content: "" !important; position: absolute !important; left: 1px !important; top: 8px !important; width: 4px !important; height: 4px !important; background: #B39A70 !important; transform: rotate(45deg) !important; }
+.lnd-arch-fol-banda { display: block !important; padding: 9px 10px 0 !important; text-align: center !important; font-family: 'Old Standard TT', Georgia, serif !important; font-weight: 700 !important; font-size: 10.5px !important; letter-spacing: 2.5px !important; line-height: 1.5 !important; white-space: nowrap !important; color: #67564A !important; }
+.lnd-arch-fol-barra { display: block !important; height: 12px !important; margin-top: 7px !important; background: #B39A70 !important; box-shadow: inset 0 -2px 0 rgba(103,86,74,0.35) !important; }
+.lnd-arch-hoy { position: relative !important; z-index: 3 !important; display: block !important; width: 236px !important; margin: -10px 10px 0 auto !important; transform: rotate(3.5deg) !important; }
+.lnd-arch-hoy-img { display: block !important; height: 0 !important; padding-bottom: 66% !important; background: #87999A center / cover no-repeat !important; }
+@media (max-width: 520px) {
+.lnd-arch-desp-fila { flex-direction: column !important; }
+.lnd-arch-pan-izq { box-shadow: inset 0 -12px 14px -10px rgba(60,40,20,0.45) !important; }
+.lnd-arch-pan-der { box-shadow: inset 0 12px 14px -10px rgba(60,40,20,0.45) !important; }
+.lnd-arch-pan-izq .lnd-arch-fol-ilus { width: 80% !important; padding-bottom: 120% !important; margin: 0 auto !important; }
+.lnd-arch-fol-banda { letter-spacing: 1.5px !important; white-space: normal !important; }
+.lnd-arch-pan-izq { display: block !important; }
+.lnd-arch-hoy { width: 76% !important; margin: -8px auto 0 !important; }
+}
