@@ -1399,3 +1399,26 @@ box-shadow: 0 8px 20px rgba(0,0,0,0.55) !important;
 .lnd-mst-pie{padding:16px 18px 0}
 .lnd-mst-hora{font-size:10px;letter-spacing:1px;right:8px}
 }
+/* ============ Lindenmere · Tablilla de master: pestañas (TODOS + una por jugador) ============ */
+/* Pestañas con :target y anclas fijas (la página no baja). No poner transform ni filter en .lnd-mst. */
+.lnd-mst{overflow-anchor:none}
+.lnd-mst>br,.lnd-mst-tabs>br,.lnd-mst-nav>br,.lnd-mst-panel>br,.lnd-mst-pj>br,.lnd-mst-caja>br,.lnd-mst-col>br,.lnd-mst-pie>br,.lnd-mst-cuerpo>br,.lnd-mst-tit>br{display:none}
+.lnd-mst-tabs{position:relative}
+.lnd-mst-nav{display:flex;flex-wrap:wrap;justify-content:center;align-items:flex-end;gap:5px;margin:18px 24px 0;padding:0 4px;border-bottom:2px solid #24352E}
+.lnd-mst-nav a,.lnd-mst-nav a:link,.lnd-mst-nav a:visited{display:inline-block;position:relative;top:2px;font-family:'IM Fell English SC',serif !important;font-size:13px;letter-spacing:2px;line-height:1;color:#67564A !important;text-decoration:none !important;background:rgba(233,223,201,.75);border:1px solid #8a7356;border-bottom:2px solid #24352E;border-radius:6px 6px 0 0;padding:8px 13px 7px;transition:background .2s,color .2s}
+.lnd-mst-nav a:hover{color:#24352E !important;background:#E9DFC9}
+.lnd-mst-nav a.lnd-mst-tab-todos{letter-spacing:4px}
+.lnd-mst-ancla{position:fixed;top:0;left:0;width:1px;height:1px;opacity:0;pointer-events:none}
+.lnd-mst-panel{display:none}
+.lnd-mst-p0{display:block}
+.lnd-mst-tabs [id^="lm-j1-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j2-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j3-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j4-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j5-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j6-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j7-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j8-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j9-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j10-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j11-"]:target~.lnd-mst-p0,.lnd-mst-tabs [id^="lm-j12-"]:target~.lnd-mst-p0{display:none}
+.lnd-mst-tabs [id^="lm-j1-"]:target~.lnd-mst-p1,.lnd-mst-tabs [id^="lm-j2-"]:target~.lnd-mst-p2,.lnd-mst-tabs [id^="lm-j3-"]:target~.lnd-mst-p3,.lnd-mst-tabs [id^="lm-j4-"]:target~.lnd-mst-p4,.lnd-mst-tabs [id^="lm-j5-"]:target~.lnd-mst-p5,.lnd-mst-tabs [id^="lm-j6-"]:target~.lnd-mst-p6,.lnd-mst-tabs [id^="lm-j7-"]:target~.lnd-mst-p7,.lnd-mst-tabs [id^="lm-j8-"]:target~.lnd-mst-p8,.lnd-mst-tabs [id^="lm-j9-"]:target~.lnd-mst-p9,.lnd-mst-tabs [id^="lm-j10-"]:target~.lnd-mst-p10,.lnd-mst-tabs [id^="lm-j11-"]:target~.lnd-mst-p11,.lnd-mst-tabs [id^="lm-j12-"]:target~.lnd-mst-p12{display:block}
+.lnd-mst-tabs:not(:has([id^="lm-j1-"]:target,[id^="lm-j2-"]:target,[id^="lm-j3-"]:target,[id^="lm-j4-"]:target,[id^="lm-j5-"]:target,[id^="lm-j6-"]:target,[id^="lm-j7-"]:target,[id^="lm-j8-"]:target,[id^="lm-j9-"]:target,[id^="lm-j10-"]:target,[id^="lm-j11-"]:target,[id^="lm-j12-"]:target)) .lnd-mst-nav a[href^="#lm-j0-"],.lnd-mst-tabs:has([id^="lm-j1-"]:target) .lnd-mst-nav a[href^="#lm-j1-"],.lnd-mst-tabs:has([id^="lm-j2-"]:target) .lnd-mst-nav a[href^="#lm-j2-"],.lnd-mst-tabs:has([id^="lm-j3-"]:target) .lnd-mst-nav a[href^="#lm-j3-"],.lnd-mst-tabs:has([id^="lm-j4-"]:target) .lnd-mst-nav a[href^="#lm-j4-"],.lnd-mst-tabs:has([id^="lm-j5-"]:target) .lnd-mst-nav a[href^="#lm-j5-"],.lnd-mst-tabs:has([id^="lm-j6-"]:target) .lnd-mst-nav a[href^="#lm-j6-"],.lnd-mst-tabs:has([id^="lm-j7-"]:target) .lnd-mst-nav a[href^="#lm-j7-"],.lnd-mst-tabs:has([id^="lm-j8-"]:target) .lnd-mst-nav a[href^="#lm-j8-"],.lnd-mst-tabs:has([id^="lm-j9-"]:target) .lnd-mst-nav a[href^="#lm-j9-"],.lnd-mst-tabs:has([id^="lm-j10-"]:target) .lnd-mst-nav a[href^="#lm-j10-"],.lnd-mst-tabs:has([id^="lm-j11-"]:target) .lnd-mst-nav a[href^="#lm-j11-"],.lnd-mst-tabs:has([id^="lm-j12-"]:target) .lnd-mst-nav a[href^="#lm-j12-"]{background:#24352E;color:#B39A70 !important;border-color:#24352E;padding-top:10px;box-shadow:inset 0 -2px 0 #B39A70}
+.lnd-mst-pj{text-align:center;padding:20px 28px 0}
+.lnd-mst-pj-nom{display:block;font-family:'Cormorant Garamond',serif !important;font-style:italic;font-weight:500;font-size:32px;line-height:1.05;color:#24352E;margin:0 0 6px}
+.lnd-mst-aviso{display:block;clear:both;text-align:center;font-family:'Special Elite',monospace !important;font-size:11px;letter-spacing:1px;color:#87999A;padding:14px 30px 0}
+@media (max-width:520px){
+.lnd-mst-nav{margin:14px 10px 0;gap:4px}
+.lnd-mst-nav a,.lnd-mst-nav a:link,.lnd-mst-nav a:visited{font-size:11.5px;letter-spacing:1px;padding:7px 9px 6px}
+.lnd-mst-pj-nom{font-size:27px}
+}
