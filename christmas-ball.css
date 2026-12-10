@@ -1,0 +1,150 @@
+/* =========================================================
+   THE CHRISTMAS BALL — Post de master
+   Royal Winter Ball × Celestial Magic · Plantilla por Hana Park
+   ========================================================= */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;1,6..96,400&family=Cinzel:wght@400;600&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@500;600&family=Parisienne&display=swap');
+
+.xb {
+  --navy: #172238; --navy-deep: #0f1729;
+  --gold: #C5A56B; --gold-light: #E6CF9E; --gold-deep: #8C6E3F;
+  --silver: #B9B9C3; --pearl: #F0EAE3; --winter: #A8B8CA;
+  --charcoal: #302C38; --parchment: #DED5C9; --bronze: #A18454; --taupe: #67564A;
+  --star: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='%23C5A56B'%3E%3Cpath d='M12 0L13.8 10.2 24 12 13.8 13.8 12 24 10.2 13.8 0 12 10.2 10.2Z'/%3E%3Cpath transform='rotate(45 12 12)' d='M12 4.5L13 11 19.5 12 13 13 12 19.5 11 13 4.5 12 11 11Z'/%3E%3C/svg%3E");
+  --corner: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 80 80' fill='none' stroke='%23C5A56B' stroke-width='1.2'%3E%3Cpath d='M3 77V3h74'/%3E%3Cpath d='M9 58V9h49'/%3E%3Cpath d='M9 34c10 0 15-6 15-13s-5-10-9-10-6 3-6 6 2 4 4 4'/%3E%3Cpath d='M34 9c0 10-6 15-13 15'/%3E%3Ccircle cx='9' cy='9' r='2.6' fill='%23C5A56B'/%3E%3C/svg%3E");
+
+  container-type: inline-size;
+  position: relative; overflow: hidden;
+  max-width: 760px; margin: 10px auto;
+  background: var(--pearl);
+  color: var(--charcoal);
+  font-family: 'Cormorant Garamond', Garamond, Georgia, serif !important;
+  font-size: 18px; line-height: 1.65; text-align: left;
+  border: 1px solid var(--gold);
+  box-shadow: 0 0 0 5px var(--navy), 0 0 0 6px rgba(197,165,107,.5), 0 18px 40px rgba(0,0,0,.35);
+}
+.xb *, .xb *::before, .xb *::after { box-sizing: border-box; }
+
+/* ---------- CABECERA ---------- */
+/* Imágenes en la carpeta christmas-ball/ del repo (vía jsDelivr) */
+.xb-top {
+  position: relative; text-align: center; color: var(--pearl);
+  padding: 118px 30px 34px;
+  background:
+    radial-gradient(ellipse 55% 50% at 50% 50%, rgba(15,23,41,.72), rgba(15,23,41,.15) 75%),
+    linear-gradient(180deg, rgba(15,23,41,.35), rgba(23,34,56,.25) 50%, rgba(23,34,56,.9)),
+    url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/christmas-ball/xb-panorama.jpg') center 40% / cover no-repeat,
+    var(--navy);
+  border-bottom: 1px solid var(--gold);
+}
+.xb-top::after { content: ""; position: absolute; left: 0; right: 0; bottom: -5px; height: 1px; background: linear-gradient(90deg, transparent, var(--gold), transparent); }
+.xb-top > span:not(.xb-deco), .xb-top > div:not(.xb-snow) { position: relative; z-index: 3; }
+.xb-inst {
+  display: block;
+  font-family: 'Cinzel', 'Times New Roman', serif !important;
+  font-size: 11px; letter-spacing: .3em; text-transform: uppercase; color: var(--silver);
+  text-shadow: 0 1px 6px rgba(15,23,41,.9);
+}
+.xb-title {
+  display: block; margin: 12px 0 4px;
+  font-family: 'Bodoni Moda', Didot, 'Times New Roman', serif !important;
+  font-size: clamp(28px, 6.2cqw, 46px); line-height: 1.05; letter-spacing: .1em; text-transform: uppercase;
+  color: var(--gold-light);
+  text-shadow: 0 2px 0 rgba(15,23,41,.7), 0 0 24px rgba(15,23,41,.9);
+  transition: text-shadow .7s ease;
+}
+.xb-title:hover { text-shadow: 0 0 16px rgba(230,207,158,.6), 0 2px 0 rgba(15,23,41,.7); }
+.xb-sub {
+  display: block;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-style: italic; font-size: 19px; letter-spacing: .26em; text-transform: uppercase; color: var(--pearl);
+  text-shadow: 0 1px 8px rgba(15,23,41,.9);
+}
+.xb-divider { display: flex; align-items: center; gap: 14px; max-width: 300px; margin: 16px auto; }
+.xb-divider::before, .xb-divider::after { content: ""; flex: 1; height: 1px; background: linear-gradient(90deg, transparent, var(--gold)); }
+.xb-divider::after { background: linear-gradient(270deg, transparent, var(--gold)); }
+.xb-divider span { width: 18px; height: 18px; flex: none; background: var(--star) center/contain no-repeat; animation: xb-spin 18s linear infinite; }
+
+/* Adornos (imágenes) */
+.xb-deco { position: absolute; z-index: 2; display: block; background: center/contain no-repeat; pointer-events: none; }
+.xb-garland { top: -4px; left: -1%; width: 102%; aspect-ratio: 1100 / 156; background-image: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/christmas-ball/xb-garland.png'); background-size: 100% auto; background-position: center top; z-index: 4; }
+.xb-baubles { top: 62px; left: 5%; width: 86px; aspect-ratio: 260 / 344; background-image: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/christmas-ball/xb-baubles.png'); transform-origin: 50% 0; animation: xb-swing 5s ease-in-out infinite; }
+.xb-candles { top: 230px; right: 4%; width: 112px; aspect-ratio: 300 / 280; background-image: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/christmas-ball/xb-candles.png'); animation: xb-float 7s ease-in-out infinite; }
+.xb-bells { position: relative; display: block; width: 104px; aspect-ratio: 340 / 233; margin: 14px auto 0; background: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/christmas-ball/xb-bells.png') center/contain no-repeat; transform-origin: 50% 10%; animation: xb-ring-idle 9s ease-in-out infinite; cursor: pointer; z-index: 3; }
+.xb-bells:hover { animation: xb-ring 1s ease-in-out infinite; }
+
+/* nieve suave sobre la cabecera */
+.xb-snow { position: absolute; inset: 0; pointer-events: none; overflow: hidden; z-index: 1; }
+.xb-snow i { position: absolute; top: -10px; width: 4px; height: 4px; border-radius: 50%; background: #fff; opacity: .5; animation: xb-fall 14s linear infinite; }
+.xb-snow i:nth-child(1) { left: 6%;  animation-delay: -1s; }
+.xb-snow i:nth-child(2) { left: 22%; width: 3px; height: 3px; animation-delay: -6s; animation-duration: 18s; }
+.xb-snow i:nth-child(3) { left: 38%; animation-delay: -10s; animation-duration: 16s; }
+.xb-snow i:nth-child(4) { left: 54%; width: 3px; height: 3px; animation-delay: -3s; }
+.xb-snow i:nth-child(5) { left: 69%; animation-delay: -12s; animation-duration: 17s; }
+.xb-snow i:nth-child(6) { left: 83%; width: 3px; height: 3px; animation-delay: -8s; animation-duration: 15s; }
+.xb-snow i:nth-child(7) { left: 94%; animation-delay: -5s; animation-duration: 19s; }
+
+/* ---------- CUERPO (acá va todo el texto del post) ---------- */
+.xb-body {
+  position: relative;
+  padding: 40px 64px 46px;
+  background: radial-gradient(ellipse at 50% 0%, rgba(255,255,255,.7), transparent 60%), linear-gradient(180deg, var(--pearl), #ebe3d8);
+  color: var(--charcoal) !important;
+  font-family: 'Cormorant Garamond', Georgia, serif !important;
+  font-size: 18px; text-align: justify;
+}
+.xb-body::before { content: ""; position: absolute; inset: 12px; pointer-events: none; border: 1px solid rgba(161,132,84,.4); }
+.xb-c { position: absolute; width: 54px; height: 54px; background: var(--corner) center/contain no-repeat; pointer-events: none; }
+.xb-tl { top: 12px; left: 12px; } .xb-tr { top: 12px; right: 12px; transform: scaleX(-1); }
+.xb-bl { bottom: 12px; left: 12px; transform: scaleY(-1); } .xb-br { bottom: 12px; right: 12px; transform: scale(-1,-1); }
+
+.xb-body b, .xb-body strong { color: var(--gold-deep); font-weight: 600; }
+.xb-body i, .xb-body em { color: var(--taupe); }
+.xb-body a { color: var(--gold-deep) !important; text-decoration: none; border-bottom: 1px solid rgba(161,132,84,.5); transition: color .3s, border-color .3s; }
+.xb-body a:hover, .xb-body a:focus-visible { color: var(--navy) !important; border-color: var(--gold); outline: none; }
+.xb-body img { max-width: 100%; height: auto; }
+
+/* Clases opcionales para el cuerpo */
+.xb-h { /* subtítulo de apartado */
+  display: block; margin: 4px 0 0; text-align: center;
+  font-family: 'Cinzel', 'Times New Roman', serif !important;
+  font-size: 17px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--charcoal);
+}
+.xb-h::after { content: ""; display: block; width: 14px; height: 14px; margin: 8px auto 0; background: var(--star) center/contain no-repeat; }
+.xb-script { display: block; text-align: center; font-family: 'Parisienne', 'Snell Roundhand', cursive !important; font-size: 28px; line-height: 1.2; color: var(--gold-deep); }
+.xb-box { /* recuadro para la ficha / datos */
+  margin: 6px 0; padding: 20px 26px; text-align: left;
+  background: #fbf7f1; border: 1px solid rgba(161,132,84,.55);
+  box-shadow: 0 0 0 4px #fbf7f1, 0 0 0 5px rgba(161,132,84,.3);
+}
+.xb-label { font-family: 'Montserrat', Arial, sans-serif !important; font-size: 11px; font-weight: 600; letter-spacing: .2em; text-transform: uppercase; color: var(--gold-deep); }
+
+/* ---------- PIE ---------- */
+.xb-foot {
+  padding: 14px 20px; text-align: center; background: var(--navy);
+  border-top: 1px solid var(--gold);
+  font-family: 'Montserrat', Arial, sans-serif !important; font-size: 10px; letter-spacing: .26em; text-transform: uppercase; color: var(--silver);
+}
+.xb-foot a { color: var(--gold) !important; text-decoration: none; }
+
+/* ---------- ANIMACIONES ---------- */
+@keyframes xb-fall { to { transform: translateY(420px); } }
+@keyframes xb-spin { to { transform: rotate(360deg); } }
+@keyframes xb-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes xb-swing { 0%, 100% { transform: rotate(-4deg); } 50% { transform: rotate(4deg); } }
+@keyframes xb-ring-idle { 0%, 88%, 100% { transform: rotate(0); } 91% { transform: rotate(10deg); } 94% { transform: rotate(-8deg); } 97% { transform: rotate(4deg); } }
+@keyframes xb-ring { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(12deg); } 75% { transform: rotate(-12deg); } }
+
+@container (max-width: 560px) {
+  .xb-top { padding: 104px 18px 28px; }
+  .xb-baubles { width: 40px; top: 30px; left: 3%; }
+  .xb-candles { width: 62px; top: auto; bottom: 18px; right: 3%; }
+  .xb-bells { width: 84px; }
+  .xb-body { padding: 40px 26px 44px; text-align: left; font-size: 17px; }
+  .xb-c { width: 38px; height: 38px; }
+  .xb-inst { font-size: 9px; letter-spacing: .18em; }
+  .xb-sub { font-size: 16px; letter-spacing: .18em; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .xb *, .xb *::before, .xb *::after { animation: none !important; transition: none !important; }
+  .xb-snow { display: none; }
+}
