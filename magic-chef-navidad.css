@@ -1,0 +1,54 @@
+/* =========================================================
+   MAGIC CHEF · Navidad
+   Se importa después de magic-chef-prologo.css y magic-chef-turnos.css
+   en los posts de turno de diciembre y enero. Solo decora: no cambia el texto.
+   ========================================================= */
+
+/* Guirnalda arriba y nieve abajo */
+.mcz .mcz-page { padding-top: 58px; padding-bottom: 56px; }
+.mcz .mcz-page::before {
+  content: "";
+  position: absolute;
+  top: -6px; left: -10px; right: -10px;
+  height: 64px;
+  background: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/magic-chef@main/navidad/guirnalda-tira.png') center top / auto 64px repeat-x;
+  pointer-events: none;
+  z-index: 2;
+}
+.mcz .mcz-page::after {
+  content: "";
+  position: absolute;
+  bottom: -4px; left: 0; right: 0;
+  height: 42px;
+  background: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/magic-chef@main/navidad/nieve-monton.png') left bottom / auto 42px repeat-x;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Los destellos dorados se vuelven copos */
+.mcz .mcz-spark {
+  width: 16px; height: 16px;
+  background: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/magic-chef@main/navidad/copo-1.png') center / contain no-repeat;
+}
+.mcz .mcz-s2, .mcz .mcz-s5 { background-image: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/magic-chef@main/navidad/copo-2.png'); }
+.mcz .mcz-s3, .mcz .mcz-s6 { background-image: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/magic-chef@main/navidad/copo-3.png'); }
+
+/* Un ramito de acebo en la esquina de cada caja de reglas */
+.mcz .mct-box::after {
+  content: "";
+  position: absolute;
+  top: -16px; right: 10px;
+  width: 42px; height: 32px;
+  background: url('https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/magic-chef@main/navidad/acebo.png') center / contain no-repeat;
+  pointer-events: none;
+}
+
+/* Línea de la cabecera en rojo de Navidad */
+.mcz .mcz-mast { border-bottom-color: #9E2A2B; }
+.mcz .mcz-mast-rule { border-bottom-color: #9E2A2B; }
+
+@media (max-width: 600px) {
+  .mcz .mcz-page { padding-top: 44px; padding-bottom: 44px; }
+  .mcz .mcz-page::before { height: 46px; background-size: auto 46px; }
+  .mcz .mcz-page::after { height: 30px; background-size: auto 30px; }
+}
