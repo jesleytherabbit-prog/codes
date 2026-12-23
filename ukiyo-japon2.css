@@ -1,0 +1,160 @@
+/* =====================================================
+   UKIYO-E · Convocatoria «Japón»
+   Las imágenes ukiyo-*.webp van en la MISMA carpeta que este CSS.
+   ===================================================== */
+@import url('https://fonts.googleapis.com/css2?family=Shippori+Mincho+B1:wght@500;700&family=Yuji+Boku&display=swap');
+
+.uk{
+  --tinta:#17294a;      /* índigo casi negro: texto y líneas */
+  --prusia:#1b4377;     /* azul de Prusia */
+  --espuma:#bcdcdb;     /* celeste de la espuma */
+  --papel:#f3e8d0;      /* papel washi */
+  --beni:#c23a28;       /* rojo de sellos y torii */
+  container-type:inline-size;
+  position:relative; box-sizing:border-box; width:100%; max-width:760px; margin:20px auto;
+  padding:14px 14px 0; overflow:hidden;
+  background:var(--papel) url(ukiyo-papel.webp) 0 0/400px auto;
+  border:1px solid #cdb98f; color:var(--tinta);
+  font-family:'Shippori Mincho B1',Georgia,serif !important; font-weight:500;
+  font-size:16px !important; line-height:1.7; text-align:left;
+}
+.uk *,.uk *::before,.uk *::after{box-sizing:border-box}
+/* Foroactivo mete <br> entre bloques: acá se ocultan */
+.uk>br,.uk-estampa>br,.uk-escena>br,.uk-texto>br,.uk-hondo>br,.uk-ema>br,.uk-final>br,.uk-petalos>br{display:none}
+
+/* ---------- 1. La gran ola ---------- */
+.uk-estampa{position:relative; aspect-ratio:1500/1008; overflow:hidden; border:2px solid var(--tinta); background:#e6d6b4}
+.uk-escena{position:absolute; inset:0}
+.uk-cielo,.uk-mar{position:absolute; inset:0; display:block; background-size:100% 100%; background-repeat:no-repeat}
+.uk-cielo{background-image:url(ukiyo-cielo.webp)}
+.uk-mar{inset:-1% -1.5% -2.5%; background-image:url(ukiyo-mar.webp); transform-origin:45% 100%; animation:uk-mece 9s ease-in-out infinite}
+.uk-sol{
+  position:absolute; left:55.6%; top:4.5%; width:36%; aspect-ratio:1; border-radius:50%;
+  display:flex; align-items:center; justify-content:center;
+  background:linear-gradient(#b52f22 0,#cc4430 45%,#dc7352 100%);
+  animation:uk-amanece 2.6s cubic-bezier(.2,.7,.2,1) both;
+}
+.uk-sol::before{content:''; position:absolute; inset:0; border-radius:50%; background:url(ukiyo-papel.webp) 0 0/300px auto; mix-blend-mode:multiply; opacity:.75}
+.uk-titulo{
+  position:relative; margin:0 !important; padding:0 !important; border:0 !important; background:none !important; text-align:center;
+  font-family:'Yuji Boku','Shippori Mincho B1',serif !important; font-weight:400 !important;
+  font-size:34px !important; font-size:4.9cqw !important; line-height:1.16 !important; letter-spacing:0 !important;
+  color:#fdf3dc !important; text-transform:none !important; text-shadow:none !important;
+}
+.uk-titulo span{display:block}
+
+/* ---------- 2. Texto ---------- */
+.uk-texto{position:relative; padding:34px 44px 30px}
+.uk-texto p,.uk-final p{margin:0 0 1em; font-family:inherit !important; font-size:inherit !important; line-height:inherit}
+.uk-texto p:last-child{margin-bottom:0}
+.uk .uk-hola{font-family:'Yuji Boku','Shippori Mincho B1',serif !important; font-size:38px !important; line-height:1.1; color:var(--beni); margin-bottom:.4em}
+.uk a,.uk a:visited{color:var(--beni) !important; font-weight:700; text-decoration:underline !important; text-decoration-thickness:1px !important; text-underline-offset:4px}
+.uk a:hover,.uk a:focus-visible{background:var(--beni); color:#fdf3dc !important; text-decoration:none !important}
+/* cartela vertical, como las de los títulos de las estampas */
+.uk-cartela{
+  float:right; margin:4px 0 14px 30px; padding:14px 9px; writing-mode:vertical-rl;
+  border:1px solid var(--tinta); outline:1px solid var(--tinta); outline-offset:3px;
+  font-family:'Yuji Boku','Shippori Mincho B1',serif !important; font-size:29px !important; line-height:1; letter-spacing:.14em; color:var(--tinta);
+}
+
+/* ---------- 3. Torii de noche ---------- */
+.uk-noche{display:block; margin:0 -14px; aspect-ratio:1916/821; background:url(ukiyo-torii.webp) center/cover no-repeat; border:solid var(--tinta); border-width:2px 0}
+
+/* ---------- 4. Mar hondo + ema con la ficha ---------- */
+.uk-hondo{
+  position:relative; margin:0 -14px; padding:44px 44px 56px; color:#f3e8d0;
+  background-color:#17386a;
+  background-image:
+    linear-gradient(#122c56 0,rgba(18,44,86,.55) 45%,rgba(18,44,86,0) 100%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='72' height='36' viewBox='0 0 72 36'%3E%3Cdefs%3E%3Cg id='o' fill='%2317386a' stroke='%234f86ae' stroke-width='1.6'%3E%3Ccircle r='35'/%3E%3Ccircle r='26'/%3E%3Ccircle r='17'/%3E%3Ccircle r='8'/%3E%3C/g%3E%3C/defs%3E%3Cuse href='%23o' x='0' y='18'/%3E%3Cuse href='%23o' x='72' y='18'/%3E%3Cuse href='%23o' x='36' y='36'/%3E%3Cuse href='%23o' x='0' y='54'/%3E%3Cuse href='%23o' x='72' y='54'/%3E%3C/svg%3E");
+  border-bottom:2px solid var(--tinta);
+}
+.uk-hondo p{margin:0 auto; padding:0 110px; text-align:center; font-family:inherit !important; font-size:18px !important; line-height:1.5}
+.uk-ema{position:relative; z-index:1; margin:62px auto 0; max-width:620px; filter:drop-shadow(0 7px 0 rgba(10,24,50,.55))}
+/* cordón rojo */
+.uk-ema::before{
+  content:''; position:absolute; z-index:2; left:50%; top:-54px; width:120px; height:92px; margin-left:-60px;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 92' fill='none' stroke-linecap='round'%3E%3Cg stroke='%2317294a' stroke-width='9'%3E%3Cpath id='c' d='M60 80C44 58 46 40 60 26C74 40 76 58 60 80M60 26C34 30 22 6 38 5C52 4 56 16 60 26C64 16 68 4 82 5C98 6 86 30 60 26M60 26L42 46M60 26L78 46'/%3E%3C/g%3E%3Cg stroke='%23cc4430' stroke-width='5'%3E%3Cpath d='M60 80C44 58 46 40 60 26C74 40 76 58 60 80M60 26C34 30 22 6 38 5C52 4 56 16 60 26C64 16 68 4 82 5C98 6 86 30 60 26M60 26L42 46M60 26L78 46'/%3E%3C/g%3E%3Ccircle cx='60' cy='80' r='6' fill='%2317294a'/%3E%3C/svg%3E") center/contain no-repeat;
+}
+.uk-tabla{
+  padding:76px 46px 34px; color:var(--tinta);
+  clip-path:polygon(50% 0,100% 58px,100% 100%,0 100%,0 58px);
+  background:
+    linear-gradient(to bottom right,transparent calc(50% - 6px),#17294a calc(50% - 5px),#17294a calc(50% - 3px),transparent calc(50% - 2px)) left top/50% 72px no-repeat,
+    linear-gradient(to bottom left,transparent calc(50% - 6px),#17294a calc(50% - 5px),#17294a calc(50% - 3px),transparent calc(50% - 2px)) right top/50% 72px no-repeat,
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='620' height='150' fill='none' stroke='%23a9743c' stroke-width='1.3' opacity='.2'%3E%3Cpath d='M0 12Q160 4 310 14T620 12M0 34Q150 46 300 34T620 34M0 58C120 58 150 40 230 42S330 60 420 58S560 52 620 58M0 74C110 74 160 88 235 86S340 74 430 74S560 78 620 74M150 64C180 54 250 54 280 64C250 74 180 74 150 64M0 100Q170 92 330 102T620 100M0 122Q200 132 360 120T620 122M0 140Q140 136 310 142T620 140'/%3E%3C/svg%3E"),
+    #e3bd84;
+}
+/* La caja que genera [code]. Un clic selecciona todo. */
+.uk-tabla dl,.uk-tabla .codebox,.uk-tabla dd,.uk-tabla code,.uk-tabla table,.uk-tabla td{
+  display:block !important; width:auto !important; max-width:none !important; height:auto !important; max-height:none !important;
+  margin:0 !important; padding:0 !important; border:0 !important; background:none !important; box-shadow:none !important; overflow:visible !important; float:none !important;
+}
+.uk-tabla dt{display:block !important; margin:0 0 12px !important; padding:0 !important; border:0 !important; background:none !important; text-align:center; font-family:inherit !important; font-size:14px !important; font-weight:700; color:#8c2a1c !important}
+.uk-tabla code,.uk-tabla td.code{
+  font-family:'Shippori Mincho B1',Georgia,serif !important; font-size:15px !important; font-weight:500; line-height:1.75 !important; color:var(--tinta) !important;
+  white-space:normal !important; overflow-wrap:anywhere; cursor:copy; -webkit-user-select:all; user-select:all;
+}
+.uk-tabla code::selection{background:var(--beni); color:#fdf3dc}
+
+/* ---------- 5. Cierre ---------- */
+.uk-final{position:relative; margin:0 -14px; padding:38px 58px 0}
+.uk .uk-gracias{position:absolute; z-index:2; left:44px; bottom:39cqw; display:flex; align-items:center; gap:14px; margin:0; font-family:'Yuji Boku','Shippori Mincho B1',serif !important; font-size:5.5cqw !important; line-height:1.1}
+.uk-sello{
+  display:inline-block; padding:7px 6px; writing-mode:vertical-rl; transform:rotate(-4deg); border-radius:4px;
+  background:var(--beni); color:#fdf3dc; box-shadow:inset 0 0 0 2px var(--beni),inset 0 0 0 3px #fdf3dc;
+  font-family:'Yuji Boku',serif !important; font-size:25px !important; line-height:1; letter-spacing:.04em;
+}
+.uk-orilla{position:relative; display:block; height:430px; height:59cqw; margin:0 -58px; overflow:hidden; pointer-events:none}
+.uk-orilla::before{content:''; position:absolute; left:-2%; right:-2%; top:0; aspect-ratio:1500/1008; background:url(ukiyo-mar.webp) 0 0/100% 100% no-repeat; transform:scaleX(-1) translateY(-7%)}
+
+/* ---------- Pétalos ---------- */
+.uk-petalos{position:absolute; inset:0; overflow:hidden; pointer-events:none; z-index:0}
+.uk-texto>*,.uk-hondo>p,.uk-final>p{position:relative; z-index:1}
+.uk-petalos i{
+  position:absolute; top:0; left:12%; width:15px; height:15px; opacity:0;
+  background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M10 19C2 14 1 6 6 1.5L10 5L14 1.5C19 6 18 14 10 19Z' fill='%23f0b5a8' stroke='%23a8483c' stroke-width='1.2'/%3E%3C/svg%3E") center/contain no-repeat;
+  animation:uk-cae 19s linear infinite;
+}
+.uk-petalos i:nth-of-type(2){left:34%; width:11px; animation-duration:24s; animation-delay:-7s}
+.uk-petalos i:nth-of-type(3){left:55%; animation-duration:21s; animation-delay:-13s}
+.uk-petalos i:nth-of-type(4){left:71%; width:12px; animation-duration:27s; animation-delay:-3s}
+.uk-petalos i:nth-of-type(5){left:88%; animation-duration:18s; animation-delay:-10s}
+.uk-petalos i:nth-of-type(6){left:3%; width:12px; animation-duration:29s; animation-delay:-18s}
+
+/* ---------- Kitsune y koi ---------- */
+.uk-kitsune{position:absolute; z-index:2; right:8px; bottom:-26px; width:196px; height:196px; background:url(ukiyo-kitsune.webp) right bottom/contain no-repeat; pointer-events:none}
+.uk-koi{position:absolute; z-index:2; left:8px; top:-16px; width:145px; height:180px; background:url(ukiyo-koi.webp) left top/contain no-repeat; pointer-events:none; transform-origin:60% 90%; animation:uk-salta 6s ease-in-out infinite}
+@keyframes uk-salta{0%,100%{transform:rotate(-2deg)}50%{transform:translateY(-7px) rotate(3deg)}}
+
+@keyframes uk-mece{0%,100%{transform:translate(-.35%,.55%) rotate(-.25deg)}50%{transform:translate(.35%,-.25%) rotate(.3deg)}}
+@keyframes uk-amanece{from{transform:translateY(75%)}to{transform:none}}
+@keyframes uk-cae{
+  0%{opacity:0; transform:translate(0,-20px) rotate(0)}
+  4%{opacity:1}
+  25%{transform:translate(46px,450px) rotate(130deg)}
+  50%{transform:translate(-14px,900px) rotate(250deg)}
+  75%{transform:translate(38px,1350px) rotate(390deg)}
+  95%{opacity:1}
+  100%{opacity:0; transform:translate(0,1800px) rotate(520deg)}
+}
+@media (prefers-reduced-motion:reduce){.uk *,.uk *::before{animation:none !important}}
+
+/* ---------- Celular ---------- */
+@container (max-width:520px){
+  .uk-estampa{aspect-ratio:1/1}
+  .uk-escena{left:-42%; right:auto; width:150%}
+  .uk-titulo{font-size:7.4cqw !important}
+  .uk-texto{padding:26px 10px 24px}
+  .uk-cartela{font-size:22px !important; margin-left:18px; padding:10px 6px}
+  .uk-hondo{padding:32px 16px 40px}
+  .uk-tabla{padding:70px 20px 26px}
+  .uk-final{padding:30px 24px 0}
+  .uk-orilla{margin:0 -24px}
+  .uk .uk-gracias{left:16px; gap:7px}
+  .uk-sello{font-size:15px !important; padding:5px 4px}
+  .uk-koi{left:6px; top:-12px; width:76px; height:94px}
+  .uk-hondo>p{padding:0 0 0 64px}
+  .uk-tabla{padding-bottom:78px}
+  .uk-kitsune{width:124px; height:124px; right:4px; bottom:-14px}
+}
