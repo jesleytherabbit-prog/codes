@@ -1543,3 +1543,93 @@ box-shadow: 0 8px 20px rgba(0,0,0,0.55) !important;
 .lnd-cdm-after{margin:0 -8px -8px !important;padding:28px 20px 0 !important}
 .lnd-cdm-final{margin:0 -20px !important;height:170px !important}
 }
+/* ============ Lindenmere · Turno 2 (lnd-t2) ============ */
+.lnd-t2-fol, .lnd-t2-bib, .lnd-t2-ven, .lnd-t2-reg { position: relative !important; clear: both !important; display: block !important; width: 100% !important; margin: 24px auto 28px !important; text-align: center !important; line-height: 1.3 !important; text-indent: 0 !important; }
+.lnd-t2-fol, .lnd-t2-bib { cursor: pointer !important; outline: none !important; -webkit-tap-highlight-color: transparent !important; }
+.lnd-t2-ayuda { display: block !important; margin-top: 12px !important; font-family: 'IM Fell English SC', Georgia, serif !important; font-size: 13px !important; letter-spacing: 1.5px !important; line-height: 1.3 !important; text-align: center !important; color: #67564A !important; transition: opacity .5s ease !important; }
+.lnd-t2-fol:hover .lnd-t2-ayuda, .lnd-t2-fol:focus .lnd-t2-ayuda, .lnd-t2-bib:hover .lnd-t2-ayuda, .lnd-t2-bib:focus .lnd-t2-ayuda { opacity: 0 !important; }
+/* folleto */
+.lnd-t2-fol-pliego { position: relative !important; display: grid !important; grid-template-columns: 1fr 1fr !important; perspective: 1900px !important; transform: translateX(-25%) !important; transition: transform 1.2s cubic-bezier(.45,.05,.3,1) !important; }
+.lnd-t2-fol-hoja { position: relative !important; z-index: 2 !important; grid-area: 1 / 2 !important; display: grid !important; -webkit-transform-style: preserve-3d !important; transform-style: preserve-3d !important; transform-origin: 0 50% !important; transition: transform 1.2s cubic-bezier(.45,.05,.3,1) !important; }
+.lnd-t2-fol-cara { box-sizing: border-box !important; min-width: 0 !important; padding: 14px 13px 13px !important; background: #F1E1C7 !important; box-shadow: 0 0 0 1px rgba(103,86,74,.28), 0 5px 14px rgba(60,45,30,.28) !important; }
+.lnd-t2-fol-tapa, .lnd-t2-fol-izq { grid-area: 1 / 1 !important; -webkit-backface-visibility: hidden !important; backface-visibility: hidden !important; }
+.lnd-t2-fol-tapa { display: flex !important; flex-direction: column !important; justify-content: space-between !important; }
+.lnd-t2-fol-izq { display: flex !important; flex-direction: column !important; justify-content: space-between !important; transform: rotateY(180deg) !important; }
+.lnd-t2-fol-der { display: flex !important; flex-direction: column !important; justify-content: space-between !important; grid-area: 1 / 2 !important; }
+.lnd-t2-fol-izq { background: linear-gradient(270deg, rgba(103,86,74,.2) 0, rgba(103,86,74,0) 9px) #F1E1C7 !important; }
+.lnd-t2-fol-der { background: linear-gradient(90deg, rgba(103,86,74,.2) 0, rgba(103,86,74,0) 9px) #F1E1C7 !important; }
+.lnd-t2-fol:hover .lnd-t2-fol-pliego, .lnd-t2-fol:focus .lnd-t2-fol-pliego { transform: none !important; }
+.lnd-t2-fol:hover .lnd-t2-fol-hoja, .lnd-t2-fol:focus .lnd-t2-fol-hoja { transform: rotateY(-180deg) !important; }
+.lnd-t2-fol .lnd-arch-fol-ilus { padding-bottom: 150% !important; background: #F1E1C7 url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/archivo/folleto-portada-nuevo.jpg') center / 100% 100% no-repeat !important; filter: none !important; }
+.lnd-t2-fol .lnd-arch-fol-foto { margin: 0 !important; padding-bottom: 66.66% !important; border: 1px solid #67564A !important; filter: none !important; }
+.lnd-t2-fol .lnd-t2-fol-plaza { background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/archivo/folleto-plaza-nuevo.jpg') center / cover no-repeat !important; }
+.lnd-t2-fol .lnd-t2-fol-posada { background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/archivo/folleto-posada-nuevo.jpg') center / cover no-repeat !important; }
+.lnd-t2-fol .lnd-arch-fol-p { font-size: 14.5px !important; line-height: 1.5 !important; text-align: left !important; }
+.lnd-t2-fol .lnd-arch-fol-lista { display: flex !important; flex: 1 1 auto !important; flex-direction: column !important; margin: 0 0 14px !important; text-align: left !important; }
+.lnd-t2-fol .lnd-arch-fol-lista > span { display: flex !important; flex: 1 1 0 !important; align-items: center !important; font-size: 15px !important; }
+.lnd-t2-fol .lnd-arch-fol-lista > span:before { top: 50% !important; margin-top: -2px !important; }
+.lnd-t2-fol .lnd-arch-fol-banda { padding: 0 !important; font-size: 11px !important; letter-spacing: 1.2px !important; white-space: normal !important; }
+/* cajón */
+.lnd-t2-bib-caja { position: relative !important; width: 100% !important; max-width: 484px !important; margin: 0 auto !important; }
+.lnd-t2-bib-cajon { position: relative !important; container-type: inline-size !important; height: 0 !important; padding-bottom: 90.08% !important; background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/t2/cajon.png') center / 100% 100% no-repeat !important; }
+.lnd-t2-bib-cerrado { position: absolute !important; left: 34% !important; top: 16.5% !important; width: 32% !important; height: 56.5% !important; background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/t2/libro-cerrado.png') center / contain no-repeat !important; filter: drop-shadow(3px 6px 6px rgba(30,18,8,.55)) !important; transition: opacity .55s ease .15s, transform .9s ease !important; }
+.lnd-t2-bib-abierto { position: absolute !important; left: 5% !important; top: 4% !important; width: 90% !important; height: 0 !important; padding-bottom: 79.72% !important; background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/t2/libro-abierto.png') center / 100% 100% no-repeat !important; filter: drop-shadow(3px 7px 8px rgba(30,18,8,.5)) !important; opacity: 0 !important; transform: scale(.72) !important; transition: opacity .6s ease, transform .9s cubic-bezier(.3,.6,.3,1) !important; }
+.lnd-t2-bib-pag { position: absolute !important; left: 52% !important; top: 6% !important; width: 38% !important; height: 62% !important; display: flex !important; flex-direction: column !important; align-items: center !important; justify-content: space-between !important; color: #3b3027 !important; }
+.lnd-t2-bib-tit { display: block !important; margin-top: 34% !important; font-family: 'IM Fell English SC', Georgia, serif !important; font-size: 24px !important; font-size: 5.6cqi !important; line-height: 1.22 !important; letter-spacing: .06em !important; text-align: center !important; }
+.lnd-t2-bib-pie { display: block !important; margin-bottom: 6% !important; font-family: 'EB Garamond', Georgia, serif !important; font-size: 15px !important; font-size: max(13px, 3.2cqi) !important; line-height: 1.2 !important; white-space: nowrap !important; }
+.lnd-t2-bib:hover .lnd-t2-bib-cerrado, .lnd-t2-bib:focus .lnd-t2-bib-cerrado { opacity: 0 !important; transform: scale(1.12) !important; }
+.lnd-t2-bib:hover .lnd-t2-bib-abierto, .lnd-t2-bib:focus .lnd-t2-bib-abierto { opacity: 1 !important; transform: none !important; }
+/* ventana */
+.lnd-t2-ven { display: flex !important; align-items: center !important; justify-content: space-between !important; }
+.lnd-t2-ven-marco { position: relative !important; flex: 0 0 55.5% !important; height: 0 !important; padding-bottom: 60.18% !important; }
+.lnd-t2-ven-vista { position: absolute !important; left: 21% !important; top: 23% !important; width: 66.6% !important; height: 57.6% !important; overflow: hidden !important; background: #E9DFC9 url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/t2/plaza.jpg') 100% 50% / cover no-repeat !important; }
+.lnd-t2-ven-luz { position: absolute !important; inset: 0 !important; background: linear-gradient(115deg, rgba(255,214,130,.5) 0, rgba(255,205,120,.2) 55%, rgba(255,205,120,.05) 100%) !important; animation: lnd-t2-luz 16s ease-in-out infinite alternate !important; }
+.lnd-t2-ven-paso, .lnd-t2-ven-sombra { position: absolute !important; left: 0 !important; bottom: 2.5% !important; width: 100% !important; height: 21% !important; transform: translateX(36%); animation: lnd-t2-paso 54s linear infinite both !important; }
+.lnd-t2-ven-sombra { animation-delay: .5s !important; }
+.lnd-t2-ven-paso:before, .lnd-t2-ven-sombra:before { content: "" !important; position: absolute !important; left: 0 !important; bottom: 0 !important; width: 6.6% !important; height: 100% !important; background: #24352E !important; opacity: .82 !important; clip-path: polygon(38% 3%,62% 3%,66% 10%,80% 11%,80% 13%,65% 14%,64% 20%,58% 24%,78% 30%,86% 56%,76% 58%,72% 47%,74% 70%,68% 97%,80% 100%,54% 100%,50% 74%,42% 98%,48% 100%,24% 100%,30% 72%,28% 47%,22% 57%,12% 54%,22% 30%,42% 24%,36% 20%,35% 14%,20% 13%,20% 11%,34% 10%) !important; }
+.lnd-t2-ven-sombra:before { opacity: .34 !important; transform-origin: 50% 100% !important; transform: skewX(-62deg) scaleY(.42) !important; }
+.lnd-t2-ven-ave { position: absolute !important; left: 53.6% !important; top: 18% !important; width: 12% !important; height: 0 !important; padding-bottom: 12% !important; background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/pistas/augurey.png') center / 100% 100% no-repeat !important; clip-path: polygon(56% 3%,72% 2%,91% 11%,91% 14%,78% 19%,78% 32%,73% 48%,64% 61%,67% 69%,47% 72%,39% 66%,35% 72%,26% 92%,19% 97%,12% 95%,16% 74%,22% 58%,27% 43%,38% 24%,52% 14%) !important; }
+.lnd-t2-ven-visillo { position: absolute !important; left: -3% !important; top: -2% !important; width: 31% !important; height: 106% !important; background: linear-gradient(90deg, rgba(255,250,238,.2), rgba(255,250,238,0) 60%), repeating-linear-gradient(90deg, rgba(255,251,241,.62) 0, rgba(233,223,201,.44) 8%, rgba(255,251,241,.34) 14%, rgba(255,251,241,.6) 21%) !important; border-right: 1px solid rgba(255,251,241,.8) !important; transform-origin: 0 0 !important; animation: lnd-t2-visillo 11s ease-in-out infinite alternate !important; }
+.lnd-t2-ven-madera { position: absolute !important; inset: 0 !important; background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/t2/ventana.png') center / 100% 100% no-repeat !important; }
+.lnd-t2-cal { position: relative !important; flex: 0 0 42.5% !important; height: 0 !important; padding-bottom: 49.79% !important; max-width: 402px !important; container-type: inline-size !important; background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/t2/calendario.png') center / 100% 100% no-repeat !important; }
+.lnd-t2-cal-hoja { position: absolute !important; left: 9% !important; top: 56% !important; width: 82% !important; height: 41.5% !important; color: #3b3027 !important; }
+.lnd-t2-cal-mes { display: block !important; height: 17% !important; font-family: 'IM Fell English SC', Georgia, serif !important; font-size: 15px !important; font-size: 7.4cqi !important; letter-spacing: .24em !important; text-indent: .24em !important; line-height: 1 !important; color: #24352E !important; }
+.lnd-t2-cal-dias { display: grid !important; grid-template-columns: repeat(7, 1fr) !important; grid-template-rows: repeat(6, 1fr) !important; height: 83% !important; font-family: 'EB Garamond', Georgia, serif !important; font-size: 13px !important; font-size: 6.1cqi !important; font-weight: 600 !important; line-height: 1 !important; font-variant-numeric: lining-nums !important; }
+.lnd-t2-cal-dias > span { position: relative !important; display: flex !important; align-items: center !important; justify-content: center !important; min-width: 0 !important; min-height: 0 !important; }
+.lnd-t2-cal-dias > .lnd-t2-cal-sem { font-weight: 400 !important; font-size: .88em !important; color: #67564A !important; border-bottom: 1px solid rgba(103,86,74,.5) !important; }
+.lnd-t2-cal-marca:before, .lnd-t2-cal-marca:after { content: "" !important; position: absolute !important; left: 50% !important; top: 50% !important; width: 1.66em !important; height: 1.3em !important; margin: -.68em 0 0 -.85em !important; border: 1.6px solid #714D4A !important; border-radius: 52% 48% 45% 55% / 58% 46% 54% 42% !important; transform: rotate(-9deg) !important; }
+.lnd-t2-cal-marca:after { border-color: #714D4A transparent transparent #714D4A !important; transform: rotate(7deg) scale(1.08, 1.02) !important; opacity: .8 !important; }
+/* registro */
+.lnd-t2-reg-libro { position: relative !important; container-type: inline-size !important; width: 100% !important; max-width: 543px !important; height: 0 !important; margin: 0 auto !important; padding-bottom: 73.85% !important; background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/t2/registro.png') center / 100% 100% no-repeat !important; }
+.lnd-t2-reg-pag { position: absolute !important; top: 12% !important; height: 72% !important; text-align: left !important; color: #3b3027 !important; background: linear-gradient(rgba(103,86,74,.65), rgba(103,86,74,.65)) 0 11.1% / 100% 1px no-repeat, repeating-linear-gradient(180deg, transparent 0, transparent calc(11.111% - 1px), rgba(83,100,84,.3) calc(11.111% - 1px), rgba(83,100,84,.3) 11.111%) !important; }
+.lnd-t2-reg-izq { left: 10.6% !important; width: 38.4% !important; }
+.lnd-t2-reg-der { left: 54.5% !important; width: 34.5% !important; }
+.lnd-t2-reg-rot { position: absolute !important; top: 0 !important; height: 11.1% !important; display: flex !important; align-items: flex-end !important; padding-bottom: .6% !important; font-family: 'IM Fell English SC', Georgia, serif !important; font-size: 14px !important; font-size: max(12px, 2.9cqi) !important; line-height: 1.1 !important; letter-spacing: .04em !important; color: #24352E !important; }
+.lnd-t2-reg-c1 { left: 0 !important; width: 34% !important; }
+.lnd-t2-reg-c2 { left: 36% !important; width: 64% !important; }
+.lnd-t2-reg-mano { position: absolute !important; top: 11.1% !important; height: 22.2% !important; font-family: 'La Belle Aurore', cursive !important; font-size: 19px !important; font-size: 4cqi !important; line-height: 29px !important; line-height: 5.9cqi !important; color: #24352E !important; }
+.lnd-t2-reg-mano > span { position: absolute !important; left: .12em !important; bottom: 0 !important; }
+.lnd-t2-reg-tinta { display: inline-block !important; width: 1px !important; height: .95em !important; margin-left: .45em !important; vertical-align: -.12em !important; overflow: hidden !important; background: #24352E !important; border-radius: 1px !important; transform: rotate(8deg); animation: lnd-t2-tinta 1.8s ease-in-out infinite !important; }
+.lnd-t2-reg-pluma { position: absolute !important; left: 49.5% !important; top: 21.5% !important; width: 29% !important; height: 0 !important; padding-bottom: 38.03% !important; background: url('https://jesleytherabbit-prog.github.io/lindenmere/img/foro/t2/pluma.png') center / 100% 100% no-repeat !important; transform: rotate(78deg) !important; filter: drop-shadow(3px 2px 2px rgba(50,35,20,.38)) !important; }
+@keyframes lnd-t2-luz { from { opacity: .35; } to { opacity: 1; } }
+@keyframes lnd-t2-visillo { 0% { transform: skewX(0deg) scaleX(1); } 45% { transform: skewX(-1.6deg) scaleX(1.05); } 100% { transform: skewX(.8deg) scaleX(.97); } }
+@keyframes lnd-t2-paso { 0%, 12% { transform: translateX(-12%); } 44% { transform: translateX(41%); } 48% { transform: translateX(41%); } 86%, 100% { transform: translateX(106%); } }
+@keyframes lnd-t2-tinta { 0%, 100% { opacity: .15; transform: rotate(8deg) scaleY(.7); } 50% { opacity: 1; transform: rotate(8deg) scaleY(1); } }
+@media (max-width: 520px) {
+.lnd-t2-fol-pliego { display: block !important; max-width: 340px !important; margin: 0 auto !important; transform: none !important; }
+.lnd-t2-fol-hoja { display: block !important; transform: none !important; }
+.lnd-t2-fol:hover .lnd-t2-fol-hoja, .lnd-t2-fol:focus .lnd-t2-fol-hoja { transform: none !important; }
+.lnd-t2-fol-izq, .lnd-t2-fol-der { display: block !important; max-height: 0 !important; padding-top: 0 !important; padding-bottom: 0 !important; overflow: hidden !important; transform: none !important; box-shadow: 0 0 0 1px rgba(103,86,74,.28) !important; background: linear-gradient(180deg, rgba(103,86,74,.2) 0, rgba(103,86,74,0) 9px) #F1E1C7 !important; transition: max-height .9s ease, padding .9s ease !important; }
+.lnd-t2-fol:hover .lnd-t2-fol-izq, .lnd-t2-fol:focus .lnd-t2-fol-izq, .lnd-t2-fol:hover .lnd-t2-fol-der, .lnd-t2-fol:focus .lnd-t2-fol-der { max-height: 760px !important; padding-top: 14px !important; padding-bottom: 14px !important; }
+.lnd-t2-fol .lnd-arch-fol-lista > span { padding: 5px 0 5px 12px !important; }
+.lnd-t2-fol .lnd-arch-fol-p { margin: 12px 0 !important; font-size: 16px !important; }
+.lnd-t2-fol .lnd-arch-fol-banda { margin-top: 12px !important; font-size: 12px !important; }
+.lnd-t2-ven { display: block !important; }
+.lnd-t2-ven-marco { width: 100% !important; padding-bottom: 108.43% !important; }
+.lnd-t2-cal { width: 88% !important; margin: 18px auto 0 !important; padding-bottom: 103.1% !important; }
+.lnd-t2-reg-mano { font-size: 4.7cqi !important; }
+.lnd-t2-reg-pluma { left: 50% !important; }
+}
+@media (prefers-reduced-motion: reduce) {
+.lnd-t2-fol *, .lnd-t2-bib *, .lnd-t2-ven *, .lnd-t2-reg * { transition: none !important; animation: none !important; }
+}
