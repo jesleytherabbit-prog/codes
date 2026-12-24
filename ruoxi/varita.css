@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@500;700&family=Ma+Shan+Zheng&display=swap');
+
+/* =====================================================================
+   ZHANG RUÒXĪ · tablilla por Hana Park
+   Rollo colgante montado en brocado, pintura en azul y verde (qinglü).
+   Clases zr- para no chocar con otras tablillas.
+   ===================================================================== */
+.zr {
+  --seda: #ece4c8;
+  --seda2: #dfd4b0;
+  --tinta: #1f2a2a;
+  --texto: #2c3532;
+  --malaquita: #1f6654;
+  --azurita: #1f5470;
+  --cinabrio: #a5301e;
+  --oro: #c9a65c;
+  --bambu: #cdb47a;
+  position: relative; box-sizing: border-box;
+  width: 580px; max-width: 100%; margin: 26px auto;
+  padding: 34px 32px;
+  color: var(--texto) !important;
+  font-family: 'Alegreya', Georgia, serif !important;
+  font-size: 15.5px; line-height: 1.55; text-align: left; font-variant-numeric: lining-nums;
+  /* brocado: rombos con flor, en jade oscuro */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23c9a65c' stroke-opacity='.3'%3E%3Cpath d='M28 1L55 28L28 55L1 28Z'/%3E%3Cpath d='M28 8L48 28L28 48L8 28Z' stroke-opacity='.16'/%3E%3Cg fill='%23c9a65c' fill-opacity='.2' stroke='none'%3E%3Ccircle cx='28' cy='21' r='4'/%3E%3Ccircle cx='34.700' cy='25.800' r='4'/%3E%3Ccircle cx='32.100' cy='33.700' r='4'/%3E%3Ccircle cx='23.900' cy='33.700' r='4'/%3E%3Ccircle cx='21.300' cy='25.800' r='4'/%3E%3C/g%3E%3Cpath d='M0 7a7 7 0 0 0 7-7M49 0a7 7 0 0 0 7 7M56 49a7 7 0 0 0-7 7M7 56a7 7 0 0 0-7-7'/%3E%3C/svg%3E") center top / 56px 56px,
+    linear-gradient(90deg, #0c2b25, #164a3e 12%, #1a5244 50%, #164a3e 88%, #0c2b25);
+  box-shadow: 0 14px 30px rgba(0,0,0,.6);
+}
+.zr *, .zr *::before, .zr *::after { box-sizing: border-box; }
+.zr div, .zr p, .zr span, .zr label, .zr b, .zr i, .zr a { font-family: inherit; }
+.zr br { display: none; }
+.zr .zr-t br { display: inline; }
+.zr .zr-t p + br, .zr .zr-t > br:first-child { display: none; }
+.zr img { display: block; max-width: none; margin: 0; border: 0; }
+
+/* varillas de madera con remates de jade */
+.zr-vara {
+  position: absolute; left: -12px; right: -12px; height: 18px; z-index: 3;
+  background: linear-gradient(180deg, #7a4a2c, #a9704a 28%, #5a3220 62%, #2c1710);
+  box-shadow: 0 5px 9px rgba(0,0,0,.5);
+}
+.zr-vara.arriba { top: -9px; }
+.zr-vara.abajo { bottom: -9px; }
+.zr-vara::before, .zr-vara::after {
+  content: ""; position: absolute; top: -4px; width: 14px; height: 26px; border-radius: 4px;
+  background: linear-gradient(180deg, #a9cdb8, #e6f3e6 26%, #6fa58c 60%, #2f6350);
+}
+.zr-vara::before { left: -10px; } .zr-vara::after { right: -10px; }
+
+/* hoja de seda */
+.zr-hoja {
+  position: relative; border: 1px solid var(--oro);
+  outline: 1px solid rgba(201,166,92,.5); outline-offset: 5px;
+  background:
+    repeating-linear-gradient(0deg, rgba(90,74,40,.045) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(90,74,40,.04) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, var(--seda), var(--seda2));
+}
+
+.zr .zr-sello {
+  display: inline-block; writing-mode: vertical-rl; text-align: center;
+  font-family: 'Ma Shan Zheng', 'KaiTi', serif !important; font-style: normal; font-weight: 400;
+  background: var(--cinabrio); color: #f6ead0 !important; line-height: 1;
+  border-radius: 3px 5px 4px 6px; box-shadow: inset 0 0 0 2px var(--cinabrio), inset 0 0 0 3px rgba(246,234,208,.75);
+}
+.zr .zr-pie { padding: 20px 20px 22px; text-align: center; font-size: 14px; color: var(--texto) !important; }
+.zr .zr-pie a { color: var(--cinabrio) !important; text-decoration: none; font-weight: 700; }
+
+/* ══ VARITA · tablilla chica ══ */
+.zr.zr-varita { width: 480px; padding: 26px 24px; }
+.zr-varita .zr-cielo { position: relative; height: 176px; background-size: cover; background-position: 50% 12%; text-align: center; border-bottom: 1px solid var(--oro); overflow: hidden; }
+.zr-varita .zr-cielo::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 52% 60% at 50% 46%, rgba(236,228,200,.88), rgba(236,228,200,.55) 55%, transparent); }
+.zr-varita .zr-cielo > * { position: relative; }
+.zr-varita .zr-cielo b { display: block; padding-top: 30px; font: 400 66px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; letter-spacing: 6px; text-indent: 6px; color: var(--tinta) !important; text-shadow: 0 0 9px #ece4c8, 0 0 16px #ece4c8, 0 0 22px #ece4c8; }
+.zr-varita .zr-cielo i { display: block; margin-top: 8px; font-size: 19px; line-height: 1.2; color: var(--tinta) !important; text-shadow: 0 0 6px #ece4c8, 0 0 10px #ece4c8, 0 0 14px #ece4c8; }
+.zr-varita .zr-cielo .zr-sello { position: absolute; right: 16px; top: 14px; font-size: 16px; padding: 6px 4px; }
+.zr-varita .zr-datos { padding: 20px 26px 0; }
+.zr-varita .zr-par { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; }
+.zr-varita .zr-d { margin: 0 0 13px; font-size: 15.5px; line-height: 1.48; color: var(--texto) !important; }
+.zr-varita .zr-d > span { display: block; padding-bottom: 2px; margin-bottom: 4px; border-bottom: 1px solid var(--oro); font: 700 18px/1.2 'Alegreya SC',Georgia,serif !important; color: var(--malaquita) !important; }
+.zr-varita .zr-jade { display: inline-block; width: 13px; height: 13px; margin-right: 7px; border-radius: 50%; vertical-align: -1px; background: radial-gradient(circle at 35% 30%, #e6f3e6, #6fa58c 45%, #2f6350); box-shadow: 0 1px 2px rgba(0,0,0,.4); }
+.zr.zr-varita .zr-pie { padding: 4px 20px 16px; }
+@media (max-width: 520px) {
+  .zr.zr-varita { width: calc(100% - 28px); padding: 22px 14px; }
+  .zr-vara { left: -4px; right: -4px; } .zr-vara::before { left: -5px; } .zr-vara::after { right: -5px; }
+  .zr-varita .zr-cielo { height: 150px; } .zr-varita .zr-cielo b { font-size: 44px !important; letter-spacing: 3px; text-indent: 0; } .zr-varita .zr-cielo .zr-sello { right: 10px; top: 10px; font-size: 13px; }
+  .zr-varita .zr-datos { padding: 18px 18px 0; } .zr-varita .zr-par { gap: 0 16px; }
+}
