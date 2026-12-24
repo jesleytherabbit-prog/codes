@@ -1,0 +1,181 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@500;700&family=Ma+Shan+Zheng&display=swap');
+
+/* =====================================================================
+   ZHANG RUÒXĪ · tablilla por Hana Park
+   Rollo colgante montado en brocado, pintura en azul y verde (qinglü).
+   Clases zr- para no chocar con otras tablillas.
+   ===================================================================== */
+.zr {
+  --seda: #ece4c8;
+  --seda2: #dfd4b0;
+  --tinta: #1f2a2a;
+  --texto: #2c3532;
+  --malaquita: #1f6654;
+  --azurita: #1f5470;
+  --cinabrio: #a5301e;
+  --oro: #c9a65c;
+  --bambu: #cdb47a;
+  position: relative; box-sizing: border-box;
+  width: 580px; max-width: 100%; margin: 26px auto;
+  padding: 34px 32px;
+  color: var(--texto) !important;
+  font-family: 'Alegreya', Georgia, serif !important;
+  font-size: 15.5px; line-height: 1.55; text-align: left; font-variant-numeric: lining-nums;
+  /* brocado: rombos con flor, en jade oscuro */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23c9a65c' stroke-opacity='.3'%3E%3Cpath d='M28 1L55 28L28 55L1 28Z'/%3E%3Cpath d='M28 8L48 28L28 48L8 28Z' stroke-opacity='.16'/%3E%3Cg fill='%23c9a65c' fill-opacity='.2' stroke='none'%3E%3Ccircle cx='28' cy='21' r='4'/%3E%3Ccircle cx='34.700' cy='25.800' r='4'/%3E%3Ccircle cx='32.100' cy='33.700' r='4'/%3E%3Ccircle cx='23.900' cy='33.700' r='4'/%3E%3Ccircle cx='21.300' cy='25.800' r='4'/%3E%3C/g%3E%3Cpath d='M0 7a7 7 0 0 0 7-7M49 0a7 7 0 0 0 7 7M56 49a7 7 0 0 0-7 7M7 56a7 7 0 0 0-7-7'/%3E%3C/svg%3E") center top / 56px 56px,
+    linear-gradient(90deg, #0c2b25, #164a3e 12%, #1a5244 50%, #164a3e 88%, #0c2b25);
+  box-shadow: 0 14px 30px rgba(0,0,0,.6);
+}
+.zr *, .zr *::before, .zr *::after { box-sizing: border-box; }
+.zr div, .zr p, .zr span, .zr label, .zr b, .zr i, .zr a { font-family: inherit; }
+.zr br { display: none; }
+.zr .zr-t br { display: inline; }
+.zr .zr-t p + br, .zr .zr-t > br:first-child { display: none; }
+.zr img { display: block; max-width: none; margin: 0; border: 0; }
+
+/* varillas de madera con remates de jade */
+.zr-vara {
+  position: absolute; left: -12px; right: -12px; height: 18px; z-index: 3;
+  background: linear-gradient(180deg, #7a4a2c, #a9704a 28%, #5a3220 62%, #2c1710);
+  box-shadow: 0 5px 9px rgba(0,0,0,.5);
+}
+.zr-vara.arriba { top: -9px; }
+.zr-vara.abajo { bottom: -9px; }
+.zr-vara::before, .zr-vara::after {
+  content: ""; position: absolute; top: -4px; width: 14px; height: 26px; border-radius: 4px;
+  background: linear-gradient(180deg, #a9cdb8, #e6f3e6 26%, #6fa58c 60%, #2f6350);
+}
+.zr-vara::before { left: -10px; } .zr-vara::after { right: -10px; }
+
+/* hoja de seda */
+.zr-hoja {
+  position: relative; border: 1px solid var(--oro);
+  outline: 1px solid rgba(201,166,92,.5); outline-offset: 5px;
+  background:
+    repeating-linear-gradient(0deg, rgba(90,74,40,.045) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(90,74,40,.04) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, var(--seda), var(--seda2));
+}
+
+.zr .zr-sello {
+  display: inline-block; writing-mode: vertical-rl; text-align: center;
+  font-family: 'Ma Shan Zheng', 'KaiTi', serif !important; font-style: normal; font-weight: 400;
+  background: var(--cinabrio); color: #f6ead0 !important; line-height: 1;
+  border-radius: 3px 5px 4px 6px; box-shadow: inset 0 0 0 2px var(--cinabrio), inset 0 0 0 3px rgba(246,234,208,.75);
+}
+.zr .zr-pie { padding: 20px 20px 22px; text-align: center; font-size: 14px; color: var(--texto) !important; }
+.zr .zr-pie a { color: var(--cinabrio) !important; text-decoration: none; font-weight: 700; }
+
+/* ══ RECORDADORA · mesa de té ══ */
+.zr-rec input { display: none !important; }
+
+/* escena: pintura, mesa y bola */
+.zr-escena { position: relative; aspect-ratio: 1032 / 681; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/recordadora-escena.webp") center / 100% 100% no-repeat; border-bottom: 1px solid var(--oro); overflow: hidden; }
+.zr .zr-escena > b { position: absolute; left: 6.5%; top: 7%; writing-mode: vertical-rl; white-space: nowrap; font: 400 72px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; color: var(--tinta) !important; text-shadow: 0 0 9px #ece4c8, 0 0 16px #ece4c8, 0 0 22px #ece4c8; }
+.zr .zr-escena > .zr-sello { position: absolute; right: 6.5%; top: 8%; font-size: 19px; padding: 7px 5px; }
+.zr-bola { position: absolute; left: 29.990%; top: 16.740%; width: 39.920%; aspect-ratio: 1; border-radius: 50%; overflow: hidden; isolation: isolate; background: #c9d6cc; }
+.zr-bola::before { content: ""; position: absolute; inset: -3%; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/recordadora-humo.webp") center / 100% 100% no-repeat; filter: blur(1.5px); }
+.zr-rojo { position: absolute; inset: -12%; border-radius: 50%; mix-blend-mode: multiply; opacity: 0; transform: scale(.2) rotate(-40deg);
+  background: radial-gradient(circle at 46% 54%, #d4200f 0 36%, #bd170d 58%, rgba(172,18,14,.9) 74%, rgba(172,18,14,0) 100%);
+  transition: opacity 1.5s ease, transform 2.2s cubic-bezier(.2,.7,.2,1); animation: zrRubor 15s ease-in-out infinite; }
+.zr-fulgor { position: absolute; inset: 0; pointer-events: none; opacity: 0; mix-blend-mode: screen; transition: opacity 1.8s ease; animation: zrFulgor 15s ease-in-out infinite;
+  background: radial-gradient(ellipse 36% 26% at 50% 79%, rgba(200,40,18,.72), rgba(200,40,18,.3) 55%, transparent), radial-gradient(circle at 50% 47%, transparent 29%, rgba(215,50,25,.42) 30%, transparent 50%); }
+.zr-cristal { position: absolute; left: 28.876%; top: 14.978%; width: 42.248%; aspect-ratio: 1; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/recordadora-cristal.webp") center / 100% 100% no-repeat; pointer-events: none; }
+@keyframes zrRubor { 0%, 52% { opacity: 0; transform: scale(.2) rotate(-40deg); } 66%, 84% { opacity: 1; transform: none; } 100% { opacity: 0; transform: scale(1.1) rotate(30deg); } }
+@keyframes zrFulgor { 0%, 54% { opacity: 0; } 68%, 84% { opacity: 1; } 100% { opacity: 0; } }
+@keyframes zrLatido { 50% { opacity: .92; } }
+.zr-rec .zr-r:checked ~ .zr-escena .zr-rojo, .zr-rec .zr-r:checked ~ .zr-escena .zr-fulgor { animation: none; }
+.zr-rec .o0:checked ~ .zr-escena .zr-rojo { animation: zrRubor 15s ease-in-out infinite; }
+.zr-rec .o0:checked ~ .zr-escena .zr-fulgor { animation: zrFulgor 15s ease-in-out infinite; }
+.zr-rec .o1:checked ~ .zr-escena .zr-rojo,.zr-rec .o2:checked ~ .zr-escena .zr-rojo,.zr-rec .o3:checked ~ .zr-escena .zr-rojo,.zr-rec .o4:checked ~ .zr-escena .zr-rojo { opacity: 1; transform: none; animation: zrLatido 3s 2s ease-in-out infinite !important; }
+.zr-rec .o1:checked ~ .zr-escena .zr-fulgor,.zr-rec .o2:checked ~ .zr-escena .zr-fulgor,.zr-rec .o3:checked ~ .zr-escena .zr-fulgor,.zr-rec .o4:checked ~ .zr-escena .zr-fulgor { opacity: 1; }
+/* si algún rol tiene la clase "toca", la bola queda roja sola */
+.zr-rec:has(.toca) .o0:checked ~ .zr-escena .zr-rojo { opacity: 1; transform: none; animation: zrLatido 3s ease-in-out infinite; }
+.zr-rec:has(.toca) .o0:checked ~ .zr-escena .zr-fulgor { opacity: 1; animation: none; }
+
+.zr .zr-escena label { position: absolute; left: 29%; top: 15%; width: 42%; height: 62%; border-radius: 50%; cursor: pointer; display: none; -webkit-tap-highlight-color: transparent; }
+.zr .o0:checked ~ .zr-escena .n1,.zr .o1:checked ~ .zr-escena .n2,.zr .o2:checked ~ .zr-escena .n3,.zr .o3:checked ~ .zr-escena .n4,.zr .o4:checked ~ .zr-escena .n5,.zr .o5:checked ~ .zr-escena .n1 { display: block !important; }
+
+/* título y lo que cree haber olvidado */
+.zr .zr-titulo { text-align: center; padding: 18px 20px 0; font: 700 33px/1.1 'Alegreya SC',Georgia,serif !important; color: var(--malaquita) !important; }
+.zr .zr-olvido { display: grid; align-items: center; min-height: 58px; margin: 6px 44px 0; text-align: center; }
+.zr .zr-olvido > span { grid-area: 1 / 1; font-size: 17px; line-height: 1.4; font-style: italic; color: var(--texto) !important; opacity: 0; visibility: hidden; }
+.zr .o0:checked ~ .zr-olvido > .q0,.zr .o1:checked ~ .zr-olvido > .q1,.zr .o2:checked ~ .zr-olvido > .q2,.zr .o3:checked ~ .zr-olvido > .q3,.zr .o4:checked ~ .zr-olvido > .q4,.zr .o5:checked ~ .zr-olvido > .q5 { opacity: 1 !important; visibility: visible !important; transition: opacity .9s .5s ease; }
+.zr .zr-olvido > .q1, .zr .zr-olvido > .q2, .zr .zr-olvido > .q3, .zr .zr-olvido > .q4 { color: var(--cinabrio) !important; }
+.zr-olvido > .q0 u { display: none; text-decoration: none; color: var(--cinabrio); }
+.zr-rec:has(.toca) .zr-olvido > .q0 u { display: inline; }
+.zr-rec:has(.toca) .zr-olvido > .q0 s { display: none; }
+.zr-olvido s { text-decoration: none; }
+
+/* bandeja con las tres tazas */
+.zr-bandeja { position: relative; margin-top: 18px; aspect-ratio: 1032 / 372; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/recordadora-bandeja.webp") center / 100% 100% no-repeat; border-top: 1px solid var(--oro); border-bottom: 1px solid var(--oro); overflow: hidden; }
+.zr .zr-bandeja label { position: absolute; top: 0; bottom: 0; width: 33.333%; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.zr-bandeja label::before { content: ""; position: absolute; left: 50%; top: 50%; width: 113px; max-width: 72%; aspect-ratio: 1; border-radius: 50%; transform: translate(-50%,-50%); box-shadow: 0 0 0 0 rgba(233,206,140,0); transition: box-shadow .45s ease; }
+.zr-bandeja label::after { content: ""; position: absolute; left: 50%; top: 50%; width: 86px; aspect-ratio: 1; margin: -43px 0 0 -43px; border-radius: 50%; border: 1.5px solid rgba(255,250,225,.75); opacity: 0; transform: scale(.1); }
+.zr-bandeja label:hover::after { animation: zrOnda 1.3s ease-out; }
+@keyframes zrOnda { 0% { opacity: .9; transform: scale(.1); } 100% { opacity: 0; transform: scale(1); } }
+.zr-bandeja .l1 { left: 1.650%; } .zr-bandeja .l2 { left: 33.333%; } .zr-bandeja .l3 { left: 65.017%; }
+.zr-nombres { display: grid; grid-template-columns: repeat(3,1fr); }
+.zr .zr-nombres label { padding: 11px 6px 9px; text-align: center; cursor: pointer; font: 700 19px/1.15 'Alegreya SC',Georgia,serif !important; color: var(--malaquita) !important; border-bottom: 1px solid var(--oro); box-shadow: inset 0 0 0 transparent; transition: background .3s ease; }
+.zr .zr-nombres label + label { border-left: 1px solid rgba(201,166,92,.6); }
+.zr .zr-nombres label small { display: block; margin-top: 1px; font: italic 400 14.5px/1.2 'Alegreya',Georgia,serif !important; color: var(--texto) !important; }
+.zr .t1:checked ~ .zr-nombres .l1,.zr .t2:checked ~ .zr-nombres .l2,.zr .t3:checked ~ .zr-nombres .l3 { background: var(--malaquita); color: #f3ecd2 !important; }
+.zr .t1:checked ~ .zr-nombres .l1 small,.zr .t2:checked ~ .zr-nombres .l2 small,.zr .t3:checked ~ .zr-nombres .l3 small { color: #e2d9b8 !important; }
+.zr .t1:checked ~ .zr-bandeja .l1::before,.zr .t2:checked ~ .zr-bandeja .l2::before,.zr .t3:checked ~ .zr-bandeja .l3::before { box-shadow: 0 0 0 3px #e9ce8c, 0 0 20px 4px rgba(233,206,140,.7); }
+
+/* roles: una taza cada uno */
+.zr-roles { display: none; padding: 6px 26px 0; max-height: 520px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--oro) transparent; }
+.zr .t1:checked ~ .p1,.zr .t2:checked ~ .p2,.zr .t3:checked ~ .p3 { display: block; }
+.zr-rol { position: relative; display: grid; grid-template-columns: 112px 1fr; gap: 0 20px; align-items: center; padding: 16px 0; }
+.zr-rol + .zr-rol, .zr-rol + br + .zr-rol { border-top: 1px solid rgba(201,166,92,.75); }
+.zr-rol > i { position: relative; display: block; width: 112px; aspect-ratio: 1; border-radius: 50%; background: center / 100% 100% no-repeat; filter: drop-shadow(0 5px 5px rgba(40,30,10,.42)); }
+.zr-rol > i::after { content: ""; position: absolute; inset: 0; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/recordadora-mezcla.webp") center / 100% 100% no-repeat; clip-path: circle(43%); opacity: 0; animation: zrPosos 3.2s ease-out both; }
+.zr-rol:hover > i::after { animation-name: zrPosos2; }
+@keyframes zrPosos { 0% { opacity: 1; transform: rotate(0); } 55% { opacity: 1; } 100% { opacity: 0; transform: rotate(620deg) scale(.86); } }
+@keyframes zrPosos2 { 0% { opacity: 1; transform: rotate(0); } 55% { opacity: 1; } 100% { opacity: 0; transform: rotate(620deg) scale(.86); } }
+.zr .zr-rol a { font-size: 21px; font-weight: 700; line-height: 1.2; color: var(--malaquita) !important; text-decoration: none !important; }
+.zr .zr-rol a:hover { color: var(--cinabrio) !important; }
+.zr .zr-rol span { display: block; margin-top: 3px; font-size: 15.5px; line-height: 1.4; color: var(--texto) !important; }
+.zr .zr-rol span b { font-weight: 700; }
+.zr .zr-rol .g { color: #a3000d !important; } .zr .zr-rol .r { color: #1f5a86 !important; } .zr .zr-rol .h { color: #8a6200 !important; } .zr .zr-rol .s { color: #1f6654 !important; }
+.zr .zr-rol em { display: block; margin-top: 7px; font-size: 15.5px; line-height: 1.4; color: #5a4a2c !important; }
+.zr .zr-rol.toca a::after { content: "Me toca"; display: inline-block; margin-left: 9px; padding: 2px 9px 2px 22px; border-radius: 12px; vertical-align: 3px; font: 700 13px/1.35 'Alegreya',Georgia,serif; color: #f6ead0;
+  background: radial-gradient(circle at 11px 45%, #fff 0 1.5px, #ff8a6a 2px, #e0301c 5px, transparent 5.5px), var(--cinabrio); }
+.zr .zr-limpia { padding: 34px 20px 26px; text-align: center; font-size: 17px; font-style: italic; color: var(--texto) !important; }
+.zr-rol.estrella > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-estrella.webp"); }
+.zr-rol.luna > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-luna.webp"); }
+.zr-rol.sol > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-sol.webp"); }
+.zr-rol.serpiente > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-serpiente.webp"); }
+.zr-rol.perro > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-perro.webp"); }
+.zr-rol.gato > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-gato.webp"); }
+.zr-rol.halcon > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-halcon.webp"); }
+.zr-rol.cruz > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-cruz.webp"); }
+.zr-rol.calavera > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-calavera.webp"); }
+.zr-rol.bellota > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-bellota.webp"); }
+.zr-rol.llave > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-llave.webp"); }
+.zr-rol.barco > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-barco.webp"); }
+.zr-rol.montana > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-montana.webp"); }
+.zr-rol.arbol > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-arbol.webp"); }
+.zr-rol.flor > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-flor.webp"); }
+.zr-rol.copo > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-copo.webp"); }
+.zr-rol.carta > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-carta.webp"); }
+.zr-rol.corazon > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-corazon.webp"); }
+.zr-rol.corona > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-corona.webp"); }
+.zr-rol.espada > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-espada.webp"); }
+.zr-rol.mariposa > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-mariposa.webp"); }
+.zr-rol.libro > i { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/posos-libro.webp"); }
+.zr-rec .zr-pie { margin-top: 14px; border-top: 1px solid var(--oro); }
+
+@media (max-width: 520px) {
+  .zr.zr-rec { width: calc(100% - 28px); padding: 22px 14px; }
+  .zr-vara { left: -4px; right: -4px; } .zr-vara::before { left: -5px; } .zr-vara::after { right: -5px; }
+  .zr .zr-escena > b { font-size: 46px !important; } .zr .zr-escena > .zr-sello { font-size: 14px; padding: 5px 4px; }
+  .zr .zr-titulo { font-size: 27px !important; } .zr .zr-olvido { margin: 6px 18px 0; min-height: 74px; } .zr .zr-olvido > span { font-size: 16px; }
+  .zr-bandeja label::after { width: 50px; margin: -25px 0 0 -25px; }
+  .zr .zr-nombres label { font-size: 16px !important; padding: 9px 3px 7px; } .zr .zr-nombres label small { font-size: 13px !important; }
+  .zr-roles { padding: 4px 14px 0; } .zr-rol { grid-template-columns: 78px 1fr; gap: 0 13px; } .zr-rol > i { width: 78px; } .zr .zr-rol a { font-size: 18px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .zr-rojo, .zr-fulgor, .zr-rol > i::after { animation: none !important; transition: none !important; }
+}
