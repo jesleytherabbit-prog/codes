@@ -152,11 +152,11 @@
   .zr { padding: 26px 14px; width: calc(100% - 28px); }
   .zr-vara { left: -4px; right: -4px; } .zr-vara::before { left: -5px; } .zr-vara::after { right: -5px; }
   .zr-sec { padding: 22px 18px 0; }
-  .zr .zr-bov b { font-size: 14.5vw; top: 7%; } .zr .zr-bov .zr-sello { font-size: 14px; padding: 5px 4px; }
+  .zr .zr-bov b { font-size: 13vw !important; top: 7%; } .zr .zr-bov .zr-sello { font-size: 14px; padding: 5px 4px; }
   .zr-sarta { margin: 0 -10px 4px; } .zr-sarta::before { top: 48px; }
   .zr .zr-moneda { width: 126px; height: 126px; margin: -17px -10px -7px; transform: scale(.72); }
-  .zr .zr-cara { font-size: 13.5px; } .zr .zr-cara b { font-size: 22px; }
-  .zr-estante { margin: 0 -8px 8px; gap: 8px; padding: 9px; } .zr-hueco { height: 128px; } .zr .zr-hueco em { font-size: 52px; } .zr .zr-hueco span { font-size: 13px; padding: 4px 5px 5px; }
+  .zr .zr-cara { font-size: 13.5px; } .zr .zr-cara b { font-size: 22px !important; }
+  .zr-estante { margin: 0 -8px 8px; gap: 8px; padding: 9px; } .zr-hueco { height: 128px; } .zr .zr-hueco em { font-size: 52px !important; } .zr .zr-hueco span { font-size: 13px; padding: 4px 5px 5px; }
   .zr-jades { gap: 10px; } .zr .zr-bi { gap: 10px; }
 }
 .zr br.s { display: inline !important; }
