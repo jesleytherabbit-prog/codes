@@ -1,0 +1,122 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@500;700&family=Ma+Shan+Zheng&display=swap');
+
+/* =====================================================================
+   ZHANG RUÒXĪ · tablilla por Hana Park
+   Rollo colgante montado en brocado, pintura en azul y verde (qinglü).
+   Clases zr- para no chocar con otras tablillas.
+   ===================================================================== */
+.zr {
+  --seda: #ece4c8;
+  --seda2: #dfd4b0;
+  --tinta: #1f2a2a;
+  --texto: #2c3532;
+  --malaquita: #1f6654;
+  --azurita: #1f5470;
+  --cinabrio: #a5301e;
+  --oro: #c9a65c;
+  --bambu: #cdb47a;
+  position: relative; box-sizing: border-box;
+  width: 580px; max-width: 100%; margin: 26px auto;
+  padding: 34px 32px;
+  color: var(--texto) !important;
+  font-family: 'Alegreya', Georgia, serif !important;
+  font-size: 15.5px; line-height: 1.55; text-align: left; font-variant-numeric: lining-nums;
+  /* brocado: rombos con flor, en jade oscuro */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23c9a65c' stroke-opacity='.3'%3E%3Cpath d='M28 1L55 28L28 55L1 28Z'/%3E%3Cpath d='M28 8L48 28L28 48L8 28Z' stroke-opacity='.16'/%3E%3Cg fill='%23c9a65c' fill-opacity='.2' stroke='none'%3E%3Ccircle cx='28' cy='21' r='4'/%3E%3Ccircle cx='34.700' cy='25.800' r='4'/%3E%3Ccircle cx='32.100' cy='33.700' r='4'/%3E%3Ccircle cx='23.900' cy='33.700' r='4'/%3E%3Ccircle cx='21.300' cy='25.800' r='4'/%3E%3C/g%3E%3Cpath d='M0 7a7 7 0 0 0 7-7M49 0a7 7 0 0 0 7 7M56 49a7 7 0 0 0-7 7M7 56a7 7 0 0 0-7-7'/%3E%3C/svg%3E") center top / 56px 56px,
+    linear-gradient(90deg, #0c2b25, #164a3e 12%, #1a5244 50%, #164a3e 88%, #0c2b25);
+  box-shadow: 0 14px 30px rgba(0,0,0,.6);
+}
+.zr *, .zr *::before, .zr *::after { box-sizing: border-box; }
+.zr div, .zr p, .zr span, .zr label, .zr b, .zr i, .zr a { font-family: inherit; }
+.zr br { display: none; }
+.zr .zr-t br { display: inline; }
+.zr .zr-t p + br, .zr .zr-t > br:first-child { display: none; }
+.zr img { display: block; max-width: none; margin: 0; border: 0; }
+
+/* varillas de madera con remates de jade */
+.zr-vara {
+  position: absolute; left: -12px; right: -12px; height: 18px; z-index: 3;
+  background: linear-gradient(180deg, #7a4a2c, #a9704a 28%, #5a3220 62%, #2c1710);
+  box-shadow: 0 5px 9px rgba(0,0,0,.5);
+}
+.zr-vara.arriba { top: -9px; }
+.zr-vara.abajo { bottom: -9px; }
+.zr-vara::before, .zr-vara::after {
+  content: ""; position: absolute; top: -4px; width: 14px; height: 26px; border-radius: 4px;
+  background: linear-gradient(180deg, #a9cdb8, #e6f3e6 26%, #6fa58c 60%, #2f6350);
+}
+.zr-vara::before { left: -10px; } .zr-vara::after { right: -10px; }
+
+/* hoja de seda */
+.zr-hoja {
+  position: relative; border: 1px solid var(--oro);
+  outline: 1px solid rgba(201,166,92,.5); outline-offset: 5px;
+  background:
+    repeating-linear-gradient(0deg, rgba(90,74,40,.045) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(90,74,40,.04) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, var(--seda), var(--seda2));
+}
+
+.zr .zr-sello {
+  display: inline-block; writing-mode: vertical-rl; text-align: center;
+  font-family: 'Ma Shan Zheng', 'KaiTi', serif !important; font-style: normal; font-weight: 400;
+  background: var(--cinabrio); color: #f6ead0 !important; line-height: 1;
+  border-radius: 3px 5px 4px 6px; box-shadow: inset 0 0 0 2px var(--cinabrio), inset 0 0 0 3px rgba(246,234,208,.75);
+}
+.zr .zr-pie { padding: 20px 20px 22px; text-align: center; font-size: 14px; color: var(--texto) !important; }
+.zr .zr-pie a { color: var(--cinabrio) !important; text-decoration: none; font-weight: 700; }
+
+/* ══ EL PESO DEL CRISANTEMO · salvoconducto para presentarse a la misión ══ */
+.zrc { --anil: #1d3a55; }
+.zrc-escena { position: relative; aspect-ratio: 1160 / 497; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/crisantemo-escena.webp") center / 100% 100% no-repeat; border-bottom: 1px solid var(--oro); overflow: hidden; }
+.zrc-escena::before { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 60% 34% at 50% 100%, rgba(255,150,50,.42), transparent), linear-gradient(180deg, rgba(8,20,40,.30), rgba(8,20,40,.12)); opacity: 0; animation: zrcNoche 6s 1s ease forwards; }
+@keyframes zrcNoche { to { opacity: 1; } }
+.zrc-escena::after { content: ""; position: absolute; left: 0; right: 0; top: 0; height: 60px; background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 516 60' preserveAspectRatio='none'%3E%3Cpath d='M-4 -2Q258 58 520 -2' fill='none' stroke='%2310131c' stroke-width='1.6'/%3E%3C/svg%3E") center / 100% 100% no-repeat; }
+.zrc-escena i { position: absolute; width: 5.8%; aspect-ratio: 120 / 300; transform-origin: 50% 0; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/crisantemo-farol0.webp") center / 100% 100% no-repeat; animation: zrcVaiven 5s ease-in-out infinite; z-index: 1; }
+.zrc-escena i::before { content: ""; position: absolute; inset: 0; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/crisantemo-farol1.webp") center / 100% 100% no-repeat; filter: drop-shadow(0 0 7px rgba(255,170,70,.95)); opacity: 0; animation: zrcPrende .9s ease forwards, zrcLlama 4.5s 7s ease-in-out infinite; }
+@keyframes zrcVaiven { 0%, 100% { transform: rotate(-3.5deg); } 50% { transform: rotate(3.5deg); } }
+@keyframes zrcPrende { 0% { opacity: 0; } 30% { opacity: .8; } 45% { opacity: .3; } 100% { opacity: 1; } }
+@keyframes zrcLlama { 0%, 100% { opacity: 1; } 40% { opacity: .82; } 55% { opacity: .96; } 70% { opacity: .78; } }
+.zrc-escena i:nth-of-type(1) { left: 4%; top: 0.9%; animation-delay: -0.0s; } .zrc-escena i:nth-of-type(1)::before { animation-delay: 1.0s, 7.0s; }
+.zrc-escena i:nth-of-type(2) { left: 20%; top: 9.9%; animation-delay: -0.8s; } .zrc-escena i:nth-of-type(2)::before { animation-delay: 1.7s, 7.6s; }
+.zrc-escena i:nth-of-type(3) { left: 37%; top: 16.2%; animation-delay: -1.6s; } .zrc-escena i:nth-of-type(3)::before { animation-delay: 2.4s, 8.2s; }
+.zrc-escena i:nth-of-type(4) { left: 57%; top: 16.2%; animation-delay: -2.4s; } .zrc-escena i:nth-of-type(4)::before { animation-delay: 3.1s, 8.8s; }
+.zrc-escena i:nth-of-type(5) { left: 74%; top: 9.9%; animation-delay: -3.2s; } .zrc-escena i:nth-of-type(5)::before { animation-delay: 3.8s, 9.4s; }
+.zrc-escena i:nth-of-type(6) { left: 90%; top: 0.9%; animation-delay: -4.0s; } .zrc-escena i:nth-of-type(6)::before { animation-delay: 4.5s, 10.0s; }
+
+.zrc .zrc-sub { padding: 20px 20px 0; text-align: center; font-size: 17px; font-style: italic; color: #5a4a2c !important; }
+.zrc .zrc-titulo { padding: 0 20px; text-align: center; font: 700 32px/1.15 'Alegreya SC',Georgia,serif !important; color: var(--malaquita) !important; }
+
+/* el pase, con foto y sellos */
+.zrc-pase { position: relative; display: grid; grid-template-columns: 158px 1fr; gap: 0 22px; align-items: center; margin: 20px 30px 0; padding: 14px 14px; border: 1px solid var(--anil); outline: 1px solid var(--anil); outline-offset: -5px; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ukiyo-papel.webp") center / cover; }
+.zrc-foto { width: 158px; aspect-ratio: 1; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/crisantemo-retrato.webp") center / cover; border: 3px solid #f3ead2; box-shadow: 0 0 0 1px var(--anil), 0 3px 6px rgba(20,30,40,.35); }
+.zrc .zrc-datos > div { padding: 4px 0; font-size: 16px; line-height: 1.35; color: var(--texto) !important; }
+.zrc .zrc-datos > div + div { border-top: 1px solid rgba(29,58,85,.25); }
+.zrc .zrc-datos b { display: inline-block; min-width: 82px; font-weight: 700; color: var(--anil) !important; }
+.zrc .zrc-visado { position: absolute; right: 18px; top: 16px; width: 62px; height: 62px; display: grid; place-items: center; border: 2.5px solid var(--cinabrio); border-radius: 50%; outline: 1px solid var(--cinabrio); outline-offset: -6px; font: 400 22px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; color: var(--cinabrio) !important; background: rgba(243,234,210,.62); transform: rotate(-14deg); mix-blend-mode: multiply; }
+
+/* preguntas de la inscripción */
+.zrc-p { margin: 24px 34px 0; }
+.zrc .zrc-p h4 { margin: 0 0 9px !important; padding: 0 0 5px !important; border-bottom: 1px solid var(--oro); font: 700 21px/1.25 'Alegreya',Georgia,serif !important; color: var(--anil) !important; }
+.zrc .zrc-p h4::before { content: ""; display: inline-block; width: 12px; height: 30px; margin: -9px 9px -8px 0; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/crisantemo-farol1.webp") center / 100% 100% no-repeat; }
+.zrc .zrc-p p { margin: 0 0 11px !important; font-size: 16.5px; line-height: 1.58; color: var(--texto) !important; }
+.zrc .zrc-p p:last-child { margin-bottom: 0 !important; }
+.zrc .zrc-p p b { color: var(--malaquita) !important; }
+.zrc .zrc-p a { color: var(--cinabrio) !important; font-weight: 700; text-decoration: none; }
+.zrc-dos { display: grid; grid-template-columns: 1fr 1fr; gap: 0 26px; margin: 24px 34px 0; } .zrc-dos .zrc-p { margin: 0 0 18px; } .zrc .zrc-dos h4 { font-size: 18.5px !important; } .zrc .zrc-ema small { display: block; font-size: inherit; color: inherit !important; }
+
+/* ema: la tablilla de los deseos */
+.zrc-ema { position: relative; width: 340px; max-width: 86%; aspect-ratio: 760 / 500; margin: 22px auto 0; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/crisantemo-ema.webp") center / 100% 100% no-repeat; filter: drop-shadow(0 6px 6px rgba(40,30,10,.4)); transform-origin: 50% 4%; animation: zrcEma 6s ease-in-out infinite; }
+@keyframes zrcEma { 0%, 100% { transform: rotate(-1.2deg); } 50% { transform: rotate(1.2deg); } }
+.zrc .zrc-ema div { position: absolute; left: 11%; right: 11%; top: 47%; bottom: 9%; display: flex; flex-direction: column; justify-content: center; text-align: center; font-size: 19px; line-height: 1.25; font-style: italic; color: #1f1a14 !important; }
+.zrc .zrc-ema span { display: block; margin-top: 5px; font: 400 25px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; font-style: normal !important; color: #1f1a14 !important; }
+
+@media (max-width: 520px) {
+  .zr.zrc { width: calc(100% - 28px); padding: 22px 14px; }
+  .zr-vara { left: -4px; right: -4px; } .zr-vara::before { left: -5px; } .zr-vara::after { right: -5px; }
+  .zrc .zrc-titulo { font-size: 26px !important; } .zrc-p { margin: 22px 20px 0; }
+  .zrc-pase { grid-template-columns: 1fr; justify-items: center; margin: 18px 16px 0; } .zrc-datos { width: 100%; margin-top: 14px; } .zrc .zrc-visado { right: 14px; top: auto; bottom: 108px; }
+  .zrc-dos { grid-template-columns: 1fr; margin: 22px 20px 0; } .zrc .zrc-ema div { font-size: 15px; } .zrc .zrc-ema span { font-size: 20px !important; }
+}
+@media (prefers-reduced-motion: reduce) { .zrc *, .zrc *::before { animation: none !important; } .zrc-escena::before, .zrc-escena i::before { opacity: 1; } }
