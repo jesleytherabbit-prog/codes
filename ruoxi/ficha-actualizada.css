@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@500;700&family=Ma+Shan+Zheng&display=swap');
+
+/* =====================================================================
+   ZHANG RUÒXĪ · tablilla por Hana Park
+   Rollo colgante montado en brocado, pintura en azul y verde (qinglü).
+   Clases zr- para no chocar con otras tablillas.
+   ===================================================================== */
+.zr {
+  --seda: #ece4c8;
+  --seda2: #dfd4b0;
+  --tinta: #1f2a2a;
+  --texto: #2c3532;
+  --malaquita: #1f6654;
+  --azurita: #1f5470;
+  --cinabrio: #a5301e;
+  --oro: #c9a65c;
+  --bambu: #cdb47a;
+  position: relative; box-sizing: border-box;
+  width: 580px; max-width: 100%; margin: 26px auto;
+  padding: 34px 32px;
+  color: var(--texto) !important;
+  font-family: 'Alegreya', Georgia, serif !important;
+  font-size: 15.5px; line-height: 1.55; text-align: left; font-variant-numeric: lining-nums;
+  /* brocado: rombos con flor, en jade oscuro */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23c9a65c' stroke-opacity='.3'%3E%3Cpath d='M28 1L55 28L28 55L1 28Z'/%3E%3Cpath d='M28 8L48 28L28 48L8 28Z' stroke-opacity='.16'/%3E%3Cg fill='%23c9a65c' fill-opacity='.2' stroke='none'%3E%3Ccircle cx='28' cy='21' r='4'/%3E%3Ccircle cx='34.700' cy='25.800' r='4'/%3E%3Ccircle cx='32.100' cy='33.700' r='4'/%3E%3Ccircle cx='23.900' cy='33.700' r='4'/%3E%3Ccircle cx='21.300' cy='25.800' r='4'/%3E%3C/g%3E%3Cpath d='M0 7a7 7 0 0 0 7-7M49 0a7 7 0 0 0 7 7M56 49a7 7 0 0 0-7 7M7 56a7 7 0 0 0-7-7'/%3E%3C/svg%3E") center top / 56px 56px,
+    linear-gradient(90deg, #0c2b25, #164a3e 12%, #1a5244 50%, #164a3e 88%, #0c2b25);
+  box-shadow: 0 14px 30px rgba(0,0,0,.6);
+}
+.zr *, .zr *::before, .zr *::after { box-sizing: border-box; }
+.zr div, .zr p, .zr span, .zr label, .zr b, .zr i, .zr a { font-family: inherit; }
+.zr br { display: none; }
+.zr .zr-t br { display: inline; }
+.zr .zr-t p + br, .zr .zr-t > br:first-child { display: none; }
+.zr img { display: block; max-width: none; margin: 0; border: 0; }
+
+/* varillas de madera con remates de jade */
+.zr-vara {
+  position: absolute; left: -12px; right: -12px; height: 18px; z-index: 3;
+  background: linear-gradient(180deg, #7a4a2c, #a9704a 28%, #5a3220 62%, #2c1710);
+  box-shadow: 0 5px 9px rgba(0,0,0,.5);
+}
+.zr-vara.arriba { top: -9px; }
+.zr-vara.abajo { bottom: -9px; }
+.zr-vara::before, .zr-vara::after {
+  content: ""; position: absolute; top: -4px; width: 14px; height: 26px; border-radius: 4px;
+  background: linear-gradient(180deg, #a9cdb8, #e6f3e6 26%, #6fa58c 60%, #2f6350);
+}
+.zr-vara::before { left: -10px; } .zr-vara::after { right: -10px; }
+
+/* hoja de seda */
+.zr-hoja {
+  position: relative; border: 1px solid var(--oro);
+  outline: 1px solid rgba(201,166,92,.5); outline-offset: 5px;
+  background:
+    repeating-linear-gradient(0deg, rgba(90,74,40,.045) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(90,74,40,.04) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, var(--seda), var(--seda2));
+}
+
+.zr .zr-sello {
+  display: inline-block; writing-mode: vertical-rl; text-align: center;
+  font-family: 'Ma Shan Zheng', 'KaiTi', serif !important; font-style: normal; font-weight: 400;
+  background: var(--cinabrio); color: #f6ead0 !important; line-height: 1;
+  border-radius: 3px 5px 4px 6px; box-shadow: inset 0 0 0 2px var(--cinabrio), inset 0 0 0 3px rgba(246,234,208,.75);
+}
+.zr .zr-pie { padding: 20px 20px 22px; text-align: center; font-size: 14px; color: var(--texto) !important; }
+.zr .zr-pie a { color: var(--cinabrio) !important; text-decoration: none; font-weight: 700; }
+
+/* ══ BÓVEDA · tablillas de actualización (grageas e inventario) ══ */
+.zr.zrb { width: 500px; padding: 26px 24px; }
+.zrb-cima { position: relative; height: 128px; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/boveda-tesoro.webp") 0 62% / 100% auto no-repeat; border-bottom: 1px solid var(--oro); overflow: hidden; }
+.zrb-inv .zrb-cima { background-position: 0 38%; }
+.zr .zrb-cima > b { position: absolute; right: 24px; top: 50%; transform: translateY(-50%); white-space: nowrap; font: 400 62px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; color: var(--tinta) !important; text-shadow: 0 0 9px #ece4c8, 0 0 16px #ece4c8, 0 0 22px #ece4c8, 0 0 30px #ece4c8; }
+.zr .zrb-t { padding: 17px 18px 0; text-align: center; font: 700 27px/1.15 'Alegreya SC',Georgia,serif !important; color: var(--malaquita) !important; }
+.zr .zrb-t + div.zrb-s { padding: 1px 18px 0; text-align: center; font-size: 16px; font-style: italic; color: var(--tinta) !important; }
+
+/* sarta de monedas en cordón rojo */
+.zrb-sarta { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 18px; padding: 0 14px; }
+.zrb-sarta::before { content: ""; position: absolute; left: 0; right: 0; top: 34px; height: 24px; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/correo-cuerda.webp") center / 100% 100% no-repeat; filter: drop-shadow(0 3px 2px rgba(60,40,10,.45)) brightness(.88); }
+.zrb .zrb-m { position: relative; text-align: center; font-size: 15.5px; line-height: 1.25; color: var(--texto) !important; }
+.zrb-m::before { content: ""; display: block; width: 92px; height: 92px; margin: 0 auto 7px; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/boveda-moneda1.webp") center / 100% 100% no-repeat; filter: drop-shadow(0 4px 4px rgba(60,40,10,.5)); transition: transform 1s cubic-bezier(.3,1.3,.5,1); }
+.zrb-m:nth-of-type(2)::before { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/boveda-moneda2.webp"); transform: rotate(-9deg); } .zrb-m:nth-of-type(3)::before { background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/boveda-moneda3.webp"); transform: rotate(6deg); }
+.zrb-m:hover::before { transform: rotateY(360deg); }
+.zrb .zrb-m b { display: block; margin-top: 1px; font: 700 25px/1.2 'Alegreya',Georgia,serif !important; color: var(--malaquita) !important; }
+.zrb .zrb-m.cambio b { color: var(--cinabrio) !important; }
+
+/* renglones */
+.zrb-filas { padding: 16px 28px 0; }
+.zrb .zrb-f { padding: 12px 0; border-top: 1px solid var(--oro); font-size: 16.5px; line-height: 1.5; color: var(--texto) !important; }
+.zrb .zrb-f > span { display: block; margin-bottom: 2px; font: 700 18px/1.2 'Alegreya SC',Georgia,serif !important; color: var(--malaquita) !important; }
+.zrb .zrb-f.junto { display: flex; justify-content: space-between; align-items: baseline; } .zrb .zrb-f.junto b { font: 700 25px/1.2 'Alegreya',Georgia,serif !important; color: var(--malaquita) !important; }
+.zrb .zrb-f br { display: inline; } .zrb .zrb-f > br { display: none; }
+.zrb .zrb-f a { color: var(--cinabrio) !important; font-weight: 700; text-decoration: none; } .zrb .zrb-f a:hover { text-decoration: underline; }
+.zrb .zrb-e { display: block; margin-top: 3px; overflow-wrap: anywhere; }
+
+.zrb .zrb-m b, .zrb .zrb-f.junto b, .zrb .zrb-o, .zrb .zrb-e { font-variant-numeric: lining-nums !important; }
+
+/* objetos que entran y salen, con su sello */
+.zrb .zrb-o { position: relative; display: block; min-height: 34px; margin-top: 9px; padding: 4px 0 0 46px; font-size: 16.5px; line-height: 1.5; color: var(--texto) !important; }
+.zrb .zrb-o::before { position: absolute; left: 0; top: 0; width: 32px; height: 32px; display: grid; place-items: center; font: 400 21px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; color: #f6ead0; border-radius: 4px 6px 5px 7px; }
+.zrb .zrb-o.entra::before { content: "入"; background: var(--malaquita); box-shadow: inset 0 0 0 2px var(--malaquita), inset 0 0 0 3px rgba(246,234,208,.75); }
+.zrb .zrb-o.sale::before { content: "出"; background: var(--cinabrio); box-shadow: inset 0 0 0 2px var(--cinabrio), inset 0 0 0 3px rgba(246,234,208,.75); }
+.zr.zrb .zr-pie { padding: 10px 20px 15px; border-top: 1px solid var(--oro); margin: 4px 28px 0; }
+
+@media (max-width: 540px) {
+  .zr.zrb { width: calc(100% - 28px); padding: 22px 14px; }
+  .zr-vara { left: -4px; right: -4px; } .zr-vara::before { left: -5px; } .zr-vara::after { right: -5px; }
+  .zrb-cima { height: 96px; } .zr .zrb-cima > b { right: 14px; font-size: 44px !important; } .zr .zrb-t { font-size: 22px !important; }
+  .zrb-sarta { padding: 0 4px; } .zrb-sarta::before { top: 24px; height: 18px; } .zrb-m::before { width: 66px; height: 66px; } .zrb .zrb-m { font-size: 12.8px; white-space: nowrap; } .zrb .zrb-m b { font-size: 20px !important; }
+  .zrb-filas { padding: 14px 18px 0; } .zr.zrb .zr-pie { margin: 4px 18px 0; }
+}
+
+/* ══ FICHA ACTUALIZADA ══ */
+.zrf .zrb-cima { height: 150px; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/portada.webp") 50% 34% / 100% auto no-repeat; }
+.zr.zrf .zrb-cima > b { right: auto; left: 50%; transform: translate(-50%,-50%); font-size: 74px !important; }
+.zrf .zrf-piedras { display: grid; grid-template-columns: repeat(6,1fr); gap: 4px; margin-top: 10px; }
+.zrf .zrf-piedras > div { text-align: center; font-size: 12.8px; line-height: 1.25; color: var(--texto) !important; }
+.zrf .zrf-piedras b { display: grid; place-items: center; width: 42px; height: 42px; margin: 0 auto 5px; border-radius: 50%; font: 700 20px/1 'Alegreya',Georgia,serif !important; font-variant-numeric: lining-nums !important; color: #f3ecd2 !important; background: radial-gradient(circle at 35% 28%, #7b8580 0, #2c3532 38%, #0d1312 100%); box-shadow: 0 3px 4px rgba(40,30,10,.45); }
+.zrf .zrf-piedras > div:nth-of-type(even) b { color: #1f2a2a !important; background: radial-gradient(circle at 35% 28%, #fff 0, #f2ecd9 45%, #c9bf9f 100%); }
+.zrf .zrf-n { display: grid; grid-template-columns: 104px 1fr; gap: 2px 14px; margin-top: 6px; font-size: 16px; line-height: 1.45; color: var(--texto) !important; }
+.zrf .zrf-n i { font-size: 15px; font-style: italic; line-height: 1.55; color: #86602b !important; }
+.zrf .zrf-links { display: grid; gap: 8px; margin-top: 8px; }
+.zrf .zrf-links a { display: block; padding: 9px 14px; text-align: center; background: var(--malaquita); color: #f3ecd2 !important; box-shadow: inset 0 0 0 1px var(--malaquita), inset 0 0 0 2px rgba(233,206,140,.75); transition: background .3s ease; }
+.zrf .zrf-links a:hover { background: var(--cinabrio); text-decoration: none !important; }
+.zrf .zrf-links div { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; } .zrf .zrf-links div a { background: transparent; color: var(--malaquita) !important; box-shadow: inset 0 0 0 1px var(--malaquita); } .zrf .zrf-links div a:hover { background: var(--malaquita); color: #f3ecd2 !important; }
+@media (max-width: 540px) { .zrf .zrb-cima { height: 104px; background-size: cover; } .zr.zrf .zrb-cima > b { font-size: 54px !important; } .zrf .zrf-piedras { grid-template-columns: repeat(3,1fr); gap: 10px 4px; } .zrf .zrf-n { grid-template-columns: 1fr; gap: 0; } .zrf .zrf-n i:not(:first-child) { margin-top: 7px; } }
