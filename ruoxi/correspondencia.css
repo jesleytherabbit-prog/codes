@@ -1,0 +1,90 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@500;700&family=Ma+Shan+Zheng&display=swap');
+
+/* =====================================================================
+   ZHANG RUÒXĪ · tablilla por Hana Park
+   Rollo colgante montado en brocado, pintura en azul y verde (qinglü).
+   Clases zr- para no chocar con otras tablillas.
+   ===================================================================== */
+.zr {
+  --seda: #ece4c8;
+  --seda2: #dfd4b0;
+  --tinta: #1f2a2a;
+  --texto: #2c3532;
+  --malaquita: #1f6654;
+  --azurita: #1f5470;
+  --cinabrio: #a5301e;
+  --oro: #c9a65c;
+  --bambu: #cdb47a;
+  position: relative; box-sizing: border-box;
+  width: 580px; max-width: 100%; margin: 26px auto;
+  padding: 34px 32px;
+  color: var(--texto) !important;
+  font-family: 'Alegreya', Georgia, serif !important;
+  font-size: 15.5px; line-height: 1.55; text-align: left; font-variant-numeric: lining-nums;
+  /* brocado: rombos con flor, en jade oscuro */
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='56' fill='none' stroke='%23c9a65c' stroke-opacity='.3'%3E%3Cpath d='M28 1L55 28L28 55L1 28Z'/%3E%3Cpath d='M28 8L48 28L28 48L8 28Z' stroke-opacity='.16'/%3E%3Cg fill='%23c9a65c' fill-opacity='.2' stroke='none'%3E%3Ccircle cx='28' cy='21' r='4'/%3E%3Ccircle cx='34.700' cy='25.800' r='4'/%3E%3Ccircle cx='32.100' cy='33.700' r='4'/%3E%3Ccircle cx='23.900' cy='33.700' r='4'/%3E%3Ccircle cx='21.300' cy='25.800' r='4'/%3E%3C/g%3E%3Cpath d='M0 7a7 7 0 0 0 7-7M49 0a7 7 0 0 0 7 7M56 49a7 7 0 0 0-7 7M7 56a7 7 0 0 0-7-7'/%3E%3C/svg%3E") center top / 56px 56px,
+    linear-gradient(90deg, #0c2b25, #164a3e 12%, #1a5244 50%, #164a3e 88%, #0c2b25);
+  box-shadow: 0 14px 30px rgba(0,0,0,.6);
+}
+.zr *, .zr *::before, .zr *::after { box-sizing: border-box; }
+.zr div, .zr p, .zr span, .zr label, .zr b, .zr i, .zr a { font-family: inherit; }
+.zr br { display: none; }
+.zr .zr-t br { display: inline; }
+.zr .zr-t p + br, .zr .zr-t > br:first-child { display: none; }
+.zr img { display: block; max-width: none; margin: 0; border: 0; }
+
+/* varillas de madera con remates de jade */
+.zr-vara {
+  position: absolute; left: -12px; right: -12px; height: 18px; z-index: 3;
+  background: linear-gradient(180deg, #7a4a2c, #a9704a 28%, #5a3220 62%, #2c1710);
+  box-shadow: 0 5px 9px rgba(0,0,0,.5);
+}
+.zr-vara.arriba { top: -9px; }
+.zr-vara.abajo { bottom: -9px; }
+.zr-vara::before, .zr-vara::after {
+  content: ""; position: absolute; top: -4px; width: 14px; height: 26px; border-radius: 4px;
+  background: linear-gradient(180deg, #a9cdb8, #e6f3e6 26%, #6fa58c 60%, #2f6350);
+}
+.zr-vara::before { left: -10px; } .zr-vara::after { right: -10px; }
+
+/* hoja de seda */
+.zr-hoja {
+  position: relative; border: 1px solid var(--oro);
+  outline: 1px solid rgba(201,166,92,.5); outline-offset: 5px;
+  background:
+    repeating-linear-gradient(0deg, rgba(90,74,40,.045) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(90,74,40,.04) 0 1px, transparent 1px 3px),
+    linear-gradient(180deg, var(--seda), var(--seda2));
+}
+
+.zr .zr-sello {
+  display: inline-block; writing-mode: vertical-rl; text-align: center;
+  font-family: 'Ma Shan Zheng', 'KaiTi', serif !important; font-style: normal; font-weight: 400;
+  background: var(--cinabrio); color: #f6ead0 !important; line-height: 1;
+  border-radius: 3px 5px 4px 6px; box-shadow: inset 0 0 0 2px var(--cinabrio), inset 0 0 0 3px rgba(246,234,208,.75);
+}
+.zr .zr-pie { padding: 20px 20px 22px; text-align: center; font-size: 14px; color: var(--texto) !important; }
+.zr .zr-pie a { color: var(--cinabrio) !important; text-decoration: none; font-weight: 700; }
+
+/* ══ CORRESPONDENCIA · presentación ══ */
+.zr-buho { position: relative; aspect-ratio: 1032 / 660; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/correo-escena.webp") center / 100% 100% no-repeat; border-bottom: 1px solid var(--oro); overflow: hidden; }
+.zr .zr-buho > b { position: absolute; right: 5%; top: 6%; writing-mode: vertical-rl; white-space: nowrap; font: 400 60px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; color: var(--tinta) !important; text-shadow: 0 0 9px #ece4c8, 0 0 16px #ece4c8, 0 0 22px #ece4c8; }
+.zr .zr-buho > .zr-sello { position: absolute; right: 19%; top: 8%; font-size: 17px; padding: 6px 5px; }
+.zr-buho > i { position: absolute; left: 41.764%; top: 24.697%; width: 13.566%; height: 8.333%; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/correo-parpados.webp") center / 100% 100% no-repeat; opacity: 0; animation: zrParpado 7s linear infinite; }
+@keyframes zrParpado { 0%, 60% { opacity: 0; } 61%, 63% { opacity: 1; } 64%, 92% { opacity: 0; } 93%, 94.5% { opacity: 1; } 95.5%, 96.5% { opacity: 0; } 97.5%, 98.5% { opacity: 1; } 99.5% { opacity: 0; } }
+.zr .zr-titulo { text-align: center; padding: 20px 20px 0; font: 700 33px/1.1 'Alegreya SC',Georgia,serif !important; color: var(--malaquita) !important; }
+.zr .zr-sub { text-align: center; padding: 2px 20px 0; font-size: 18px; font-style: italic; color: var(--tinta) !important; }
+.zr-ave { margin: 20px 34px 0; padding: 18px 0 4px; border-top: 1px solid var(--oro); }
+.zr .zr-ave h4 { margin: 0; padding: 0; font: 700 25px/1.2 'Alegreya',Georgia,serif !important; color: var(--malaquita) !important; }
+.zr .zr-ave h4 span { margin-left: 10px; font: 400 25px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; color: var(--cinabrio) !important; }
+.zr .zr-ave small { display: block; margin: 2px 0 10px; font-size: 16px; font-style: italic; color: #5a4a2c !important; }
+.zr .zr-ave p { margin: 0 0 11px !important; font-size: 16.5px; line-height: 1.6; color: var(--texto) !important; }
+.zr .zr-pie small { display: block; margin-top: 4px; font-size: 12.5px; }
+@media (max-width: 520px) {
+  .zr { width: calc(100% - 28px); padding: 22px 14px; }
+  .zr-vara { left: -4px; right: -4px; } .zr-vara::before { left: -5px; } .zr-vara::after { right: -5px; }
+  .zr .zr-buho > b { font-size: 36px !important; } .zr .zr-buho > .zr-sello { font-size: 11px; padding: 4px 3px; }
+  .zr .zr-titulo { font-size: 27px !important; } .zr-ave { margin: 16px 20px 0; }
+}
+@media (prefers-reduced-motion: reduce) { .zr-buho > i { animation: none; } }

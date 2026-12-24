@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@500;700&family=Ma+Shan+Zheng&display=swap');
+
+/* =====================================================================
+   ZHANG RUÒXĪ · sobre que se abre, por Hana Park
+   Papel de jade con motas de oro, cordón rojo y disco de jade.
+   Se puede pegar en cualquier tema y repetir varias veces.
+   ===================================================================== */
+.zrs { position: relative; isolation: isolate; overflow-x: clip; box-sizing: border-box; width: 540px; max-width: 100%; margin: 24px auto; color: #2c3532 !important; font-family: 'Alegreya', Georgia, serif !important; font-size: 17px; line-height: 1.7; text-align: left; font-variant-numeric: lining-nums; }
+.zrs *, .zrs *::before, .zrs *::after { box-sizing: border-box; }
+.zrs br { display: none; } .zrs .zrs-texto br { display: inline; }
+.zrs input { display: none !important; }
+.zrs a { color: #a5301e !important; text-decoration: none; }
+
+/* ── la carta: sale del sobre y se despliega en tres ── */
+.zrs-carta { position: relative; z-index: 2; max-height: 150px; margin-bottom: -150px; overflow: hidden; clip-path: inset(0 max(0px, calc(50% - 155px))); transition: clip-path .8s ease, max-height .8s ease .5s, margin-bottom .8s ease .5s; }
+.zrs-hoja { position: relative; padding: 34px 44px 30px; border: 1px solid #c9a65c;
+  background:
+    linear-gradient(90deg, transparent calc(50% - 158px), rgba(70,55,20,.17) calc(50% - 155px), rgba(255,255,255,.35) calc(50% - 152px), transparent calc(50% - 134px), transparent calc(50% + 134px), rgba(70,55,20,.13) calc(50% + 153px), rgba(255,255,255,.35) calc(50% + 156px), transparent calc(50% + 172px)),
+    linear-gradient(180deg, #f3edd9 0, #f1ead3 calc(100% - 210px), rgba(241,234,211,.72) 100%),
+    url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/portada.webp") center bottom / 100% auto no-repeat, #f1ead3; }
+.zrs-hoja::before { content: ""; position: absolute; inset: 12px; border: 1px solid #b8402c; outline: 1px solid rgba(184,64,44,.55); outline-offset: 2px; pointer-events: none; }
+.zrs-hoja > * { position: relative; opacity: 0; transition: opacity .3s ease; }
+.zrs .zrs-fecha { margin-bottom: 14px; text-align: right; font-size: 15.5px; font-style: italic; color: #5a4a2c !important; }
+.zrs .zrs-saludo { margin-bottom: 8px; font-size: 21px; font-weight: 700; line-height: 1.3; color: #1f6654 !important; }
+.zrs .zrs-texto { max-height: 460px; overflow-y: auto; padding-right: 8px; scrollbar-width: thin; scrollbar-color: #c9a65c transparent; background: repeating-linear-gradient(180deg, transparent 0 28px, rgba(184,64,44,.28) 28px 29px) local; font-size: 17px; line-height: 29px; color: #2c3532 !important; }
+.zrs .zrs-despedida { margin-top: 18px; text-align: right; font-style: italic; }
+.zrs .zrs-firma { display: flex; justify-content: flex-end; align-items: center; gap: 14px; margin-top: 2px; }
+.zrs .zrs-firma b { font: 400 50px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; color: #1f2a2a !important; }
+.zrs .zrs-sello { writing-mode: vertical-rl; padding: 6px 4px; font: 400 16px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; background: #a5301e; color: #f6ead0 !important; border-radius: 3px 5px 4px 6px; box-shadow: inset 0 0 0 2px #a5301e, inset 0 0 0 3px rgba(246,234,208,.75); }
+.zrs .zrs-nombre { margin-top: 4px; text-align: right; font-size: 15px; color: #5a4a2c !important; }
+
+/* ── el sobre ── */
+.zrs-sobre { position: relative; display: block; width: 340px; max-width: 100%; height: 380px; margin: 0 auto; cursor: pointer; -webkit-tap-highlight-color: transparent; }
+.zrs-sobre > span { position: absolute; display: block; }
+.zrs-fondo { inset: 0; z-index: 0; background: linear-gradient(rgba(12,43,37,.35), rgba(12,43,37,.35)), url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/portada.webp") center top / 170% auto; box-shadow: 0 14px 28px rgba(0,0,0,.6); }
+.zrs-frente { inset: 0; z-index: 3; background: linear-gradient(100deg, rgba(255,255,255,.07), transparent 30%, rgba(0,0,0,.16)), url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/correo-papel.webp") center / 100% 100%; clip-path: polygon(0 0, 6% 9%, 94% 9%, 100% 0, 100% 100%, 0 100%); }
+.zrs-frente::after { content: ""; position: absolute; inset: 9px; border: 1px solid rgba(222,186,110,.55); border-top: 0; }
+.zrs-solapa { left: 0; right: 0; top: 0; height: 132px; z-index: 5; transform-origin: top; transform: perspective(900px) rotateX(0); transition: transform .6s ease .5s, z-index 0s linear .8s; filter: drop-shadow(0 4px 4px rgba(0,0,0,.45)); }
+.zrs-solapa::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(255,255,255,.06), rgba(0,0,0,.12)), url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/correo-papel.webp") center top / 100% auto; clip-path: polygon(0 0, 100% 0, 100% 34%, 60% 100%, 40% 100%, 0 34%); }
+.zrs-solapa::after { content: ""; position: absolute; inset: 0; background: #deba6e; clip-path: polygon(0 34%, 40% 100%, 60% 100%, 100% 34%, 100% 32.2%, 59.6% 98.4%, 40.4% 98.4%, 0 32.2%); }
+
+/* forro pintado: se ve cuando la solapa queda levantada */
+.zrs-solapa i { position: absolute; inset: 0; background: linear-gradient(rgba(12,43,37,.12), rgba(12,43,37,.12)), url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/portada.webp") center 38% / 150% auto; transform: scaleY(-1); clip-path: polygon(0 100%, 100% 100%, 100% 66%, 60% 0, 40% 0, 0 66%); opacity: 0; transition: opacity 0s linear .8s; }
+.zrs:has(input:checked) .zrs-solapa i { opacity: 1; transition: opacity 0s linear .98s; }
+
+/* etiqueta roja, como en las cartas chinas */
+.zrs .zrs-para { z-index: 4; left: 50%; top: 172px; width: 190px; min-height: 172px; margin-left: -95px; padding: 13px 10px 10px; text-align: center; background: #f1e8cc; border: 2px solid #b8402c; outline: 1px solid #b8402c; outline-offset: -7px; display: flex !important; flex-direction: column; justify-content: center; line-height: 1.25; }
+.zrs .zrs-para small { font-size: 14px; font-style: italic; color: #5a4a2c !important; }
+.zrs .zrs-para b { display: block; margin: 3px 0 5px; font: 700 23px/1.12 'Alegreya',Georgia,serif !important; color: #1f2a2a !important; }
+.zrs .zrs-para i { font-size: 14.5px; font-style: normal; color: #2c3532 !important; }
+.zrs .zrs-para em { margin-top: 7px; font: 400 24px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; font-style: normal !important; color: #a5301e !important; }
+.zrs .zrs-sobre > .zrs-sello { z-index: 4; left: 22px; bottom: 26px; }
+
+/* cordón y jade */
+.zrs-cordon { left: 0; right: 0; top: 99px; height: 30px; z-index: 6; filter: drop-shadow(0 3px 2px rgba(0,0,0,.5)) saturate(1.100) brightness(.86); }
+.zrs-cordon::before, .zrs-cordon::after { content: ""; position: absolute; top: 0; bottom: 0; width: 50%; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/correo-cuerda.webp") left center / 340px 30px; transition: transform .7s cubic-bezier(.5,0,.8,.4) .9s, opacity .4s ease 1.2s; }
+.zrs-cordon::before { left: 0; } .zrs-cordon::after { right: 0; background-position: right center; }
+.zrs-jade { left: 50%; top: 74px; width: 80px; height: 80px; margin-left: -40px; z-index: 7; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/boveda-jade.webp") center / 100% 100%; border-radius: 50%; filter: drop-shadow(0 5px 5px rgba(0,0,0,.55)); transition: transform .5s ease .9s, opacity .4s ease .9s; animation: zrsJade 5s ease-in-out infinite; }
+.zrs-jade::after { content: ""; position: absolute; left: 50%; top: 50%; width: 44px; height: 44px; margin: -22px 0 0 -22px; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/correo-nudo.webp") center / 100% 100%; filter: drop-shadow(0 2px 2px rgba(0,0,0,.5)) saturate(1.100) brightness(.86); }
+@keyframes zrsJade { 0%, 100% { rotate: -5deg; } 50% { rotate: 5deg; } }
+.zrs-sobre:hover .zrs-jade { filter: drop-shadow(0 5px 5px rgba(0,0,0,.55)) drop-shadow(0 0 9px rgba(180,230,200,.75)); }
+
+.zrs .zrs-pista { margin-top: 16px; text-align: center; font-size: 15.5px; font-style: italic; color: #cbbf9c !important; }
+.zrs .zrs-pista span + span { display: none; }
+.zrs .zrs-credito { text-align: center; font-size: 13.5px; line-height: 1.5; color: #a39877 !important; } .zrs .zrs-credito a { color: #dcc88f !important; }
+
+/* ── abierta ── */
+.zrs:has(input:checked) .zrs-cordon::before { transform: translateX(-100%); opacity: 0; transition: transform .6s ease-in .15s, opacity .3s ease .4s; }
+.zrs:has(input:checked) .zrs-cordon::after { transform: translateX(100%); opacity: 0; transition: transform .6s ease-in .15s, opacity .3s ease .4s; }
+.zrs:has(input:checked) .zrs-jade { transform: translateY(70px) rotate(80deg) scale(.9); opacity: 0; transition: transform .7s ease-in, opacity .45s ease .25s; }
+.zrs:has(input:checked) .zrs-solapa { transform: perspective(900px) rotateX(180deg); z-index: 1; transition: transform .7s ease .65s, z-index 0s linear 1s; }
+.zrs:has(input:checked) .zrs-carta { max-height: 1000px; margin-bottom: 44px; clip-path: inset(0 0); transition: max-height 1.5s ease 1.3s, margin-bottom 1s ease 1.3s, clip-path 1s ease 2.3s; }
+.zrs:has(input:checked) .zrs-hoja > * { opacity: 1; transition: opacity 1s ease 2.9s; }
+.zrs:has(input:checked) .zrs-pista span { display: none; } .zrs:has(input:checked) .zrs-pista span + span { display: inline; }
+
+@media (max-width: 520px) {
+  .zrs { width: calc(100% - 20px); }
+  .zrs-hoja { padding: 30px 28px 26px; } .zrs-sobre { width: 300px; } .zrs .zrs-firma b { font-size: 42px !important; }
+}
+@media (prefers-reduced-motion: reduce) { .zrs *, .zrs *::before, .zrs *::after { animation: none !important; transition-duration: .01s !important; transition-delay: 0s !important; } }
