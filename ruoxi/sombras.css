@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Gloock&family=Ma+Shan+Zheng&family=Spectral:ital,wght@0,400;0,600;1,400&display=swap');
+
+/* =====================================================================
+   VOCACIÓN DE SERVICIO · tablilla por Hana Park
+   Teatro de sombras de Shaanxi. Clases zs- para no chocar con otras.
+   Títeres del siglo XIX, Museo Lin Liu-Hsin (fotos de Hiart) y Gary Todd, CC0.
+   ===================================================================== */
+.zs {
+  --noche: #17100f; --madera: #2a1a16; --tinta: #2a1711; --granate: #7d2018; --verde: #1d5243;
+  position: relative; box-sizing: border-box; width: 590px; max-width: 100%; margin: 24px auto;
+  padding: 26px; text-align: left; color: var(--tinta) !important;
+  font-family: 'Spectral', Georgia, serif !important; font-size: 16.5px; line-height: 1.62;
+  background:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='26' height='26' fill='none' stroke='%23d08a45' stroke-opacity='.34' stroke-width='1.5'%3E%3Cpath d='M0 23H23V3H6V17H16V10H12'/%3E%3C/svg%3E") 0 0 / 26px 26px,
+    var(--madera);
+  box-shadow: 0 16px 34px rgba(0,0,0,.65), inset 0 0 0 2px #0d0807;
+}
+.zs *, .zs *::before, .zs *::after { box-sizing: border-box; }
+.zs br { display: none; }
+.zs .zs-t br { display: inline; }
+.zs .zs-t p + br, .zs .zs-t > br:first-child { display: none; }
+
+/* la tela iluminada: una sola pieza, de la función al texto */
+.zs-tela {
+  position: relative; overflow: hidden; box-shadow: 0 0 0 3px #0d0807, 0 0 26px rgba(255,170,80,.28);
+  background:
+    repeating-linear-gradient(0deg, rgba(110,60,20,.05) 0 1px, transparent 1px 3px),
+    repeating-linear-gradient(90deg, rgba(110,60,20,.045) 0 1px, transparent 1px 3px),
+    linear-gradient(90deg, rgba(150,75,20,.32), transparent 9%, transparent 91%, rgba(150,75,20,.32)),
+    linear-gradient(180deg, #f0b765, #f3cf90 430px, #f4deb2 640px, #f4deb2 calc(100% - 200px), #ecbc72);
+}
+
+/* ── la función ── */
+.zs-escena { position: relative; aspect-ratio: 538 / 400; overflow: hidden; }
+.zs-escena::before { content: ""; position: absolute; inset: 0;
+  background: radial-gradient(ellipse 52% 60% at 42% 52%, #fff3cd, rgba(255,226,160,.75) 42%, transparent 78%);
+  animation: zsLlama 5s ease-in-out infinite; }
+.zs-escena::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(ellipse 76% 80% at 46% 54%, transparent 56%, rgba(70,24,8,.62)); -webkit-mask: linear-gradient(#000 60%, transparent); mask: linear-gradient(#000 60%, transparent); }
+@keyframes zsLlama { 0%,100% { opacity: .92; } 22% { opacity: 1; } 31% { opacity: .84; } 38% { opacity: .98; } 70% { opacity: .88; } 78% { opacity: 1; } }
+.zs-escena i { position: absolute; display: block; background: center bottom / contain no-repeat; }
+.zs-escena .casa { right: 1%; bottom: -9%; width: 53%; height: 96%; background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/sombras-casa.webp"); }
+.zs-escena .dama, .zs-escena .dragon, .zs-escena .caballo { transform-origin: 50% 100%; opacity: 0; }
+.zs-escena .dama { left: 5%; bottom: 4%; width: 44%; height: 86%; background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/sombras-dama.webp"); animation: zsDama 34s ease-in-out infinite; }
+.zs-escena .dragon { left: 1%; bottom: 4%; width: 50%; height: 76%; background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/sombras-dragon.webp"); animation: zsOtro 34s ease-in-out infinite; }
+.zs-escena .caballo { left: 3%; bottom: 4%; width: 45%; height: 62%; background-image: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/sombras-caballo.webp"); animation: zsOtro 34s 8.5s ease-in-out infinite; }
+/* una sombra es borrosa lejos de la tela y se define al apoyarse */
+@keyframes zsDama {
+  0% { opacity: 0; filter: blur(9px); transform: translateX(26%) scale(1.14); }
+  5%, 44% { opacity: 1; filter: blur(0); }
+  5% { transform: rotate(0); } 11% { transform: rotate(-4deg) translateX(-2%); } 17% { transform: rotate(3deg) translateX(2%); }
+  23% { transform: rotate(-3deg) translateY(-2%); } 29% { transform: rotate(4deg); } 36% { transform: rotate(-3deg) translateX(-2%); } 44% { transform: rotate(0); }
+  49%, 98% { opacity: 0; filter: blur(9px); transform: translateX(-24%) scale(1.14); }
+  100% { opacity: 0; filter: blur(9px); transform: translateX(26%) scale(1.14); }
+}
+@keyframes zsOtro {
+  0%, 49% { opacity: 0; filter: blur(9px); transform: translateX(26%) scale(1.14); }
+  53%, 69% { opacity: 1; filter: blur(0); }
+  53% { transform: rotate(0); } 57% { transform: rotate(-3deg) translateY(-3%); } 61% { transform: rotate(2deg); } 65% { transform: rotate(-3deg) translateY(-3%); } 69% { transform: rotate(0); }
+  74%, 100% { opacity: 0; filter: blur(9px); transform: translateX(-24%) scale(1.14); }
+}
+
+/* ── título ── */
+.zs-titulo { position: relative; display: flex; align-items: center; gap: 18px; margin: 14px 34px 0; padding-bottom: 18px; border-bottom: 2px solid var(--tinta); }
+.zs .zs-titulo b { flex: none; font: 400 62px/.95 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; writing-mode: vertical-rl; color: var(--granate) !important; }
+.zs .zs-titulo h3 { margin: 0 !important; padding: 0 !important; font: 400 40px/1.04 'Gloock',Georgia,serif !important; color: var(--tinta) !important; }
+.zs .zs-titulo span { display: block; margin-top: 8px; font: italic 400 16px/1.35 'Spectral',Georgia,serif !important; color: #5b3520 !important; }
+
+/* ── hoja de inscripción ── */
+.zs-hoja { margin: 28px 34px 0; border-top: 1px solid var(--tinta); }
+.zs .zs-hoja div { display: grid; grid-template-columns: 150px 1fr; gap: 14px; padding: 7px 0; border-bottom: 1px solid rgba(42,23,17,.38); line-height: 1.4; color: var(--tinta) !important; }
+.zs .zs-hoja b { font-weight: 600; color: var(--verde) !important; }
+.zs .zs-hoja em { font: italic 400 17px/1.35 'Spectral',Georgia,serif; }
+.zs .zs-hoja u { text-decoration: none; margin-left: 6px; font: 400 21px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; }
+
+/* ── texto ── */
+.zs .zs-t { padding: 26px 34px 8px; color: var(--tinta) !important; }
+.zs .zs-t p { margin: 0 0 15px !important; color: var(--tinta) !important; }
+
+/* ── pie ── */
+.zs .zs-pie { padding: 14px 34px 20px; text-align: center; font-size: 14px; line-height: 1.45; color: #4b2816 !important; }
+.zs .zs-pie a { color: var(--granate) !important; font-weight: 600; text-decoration: none; }
+.zs .zs-pie small { display: block; font-size: 12.5px; }
+
+@media (max-width: 520px) {
+  .zs { width: calc(100% - 12px); padding: 13px; font-size: 16px; background-size: 13px 13px, auto; }
+  .zs-titulo, .zs-hoja { margin-left: 18px; margin-right: 18px; } .zs-titulo { gap: 12px; }
+  .zs .zs-titulo b { font-size: 46px !important; } .zs .zs-titulo h3 { font-size: 29px !important; }
+  .zs .zs-t { padding: 22px 18px 6px; }
+  .zs .zs-hoja div { grid-template-columns: 1fr; gap: 0; } .zs .zs-pie { padding: 12px 18px 18px; }
+}
+@media (prefers-reduced-motion: reduce) { .zs-escena *, .zs-escena::before { animation: none !important; } .zs-escena .dama { opacity: 1; } }
