@@ -63,7 +63,7 @@
 /* ── título ── */
 .zs-titulo { position: relative; display: flex; align-items: center; gap: 18px; margin: 14px 34px 0; padding-bottom: 18px; border-bottom: 2px solid var(--tinta); }
 .zs .zs-titulo b { flex: none; font: 400 62px/.95 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; writing-mode: vertical-rl; color: var(--granate) !important; }
-.zs .zs-titulo h3 { margin: 0 !important; padding: 0 !important; font: 400 40px/1.04 'Gloock',Georgia,serif !important; color: var(--tinta) !important; }
+.zs .zs-titulo h3 { margin: 0 !important; padding: 0 !important; text-transform: none !important; letter-spacing: normal !important; font: 400 40px/1.04 'Gloock',Georgia,serif !important; color: var(--tinta) !important; }
 .zs .zs-titulo span { display: block; margin-top: 8px; font: italic 400 16px/1.35 'Spectral',Georgia,serif !important; color: #5b3520 !important; }
 
 /* ── hoja de inscripción ── */
@@ -75,7 +75,9 @@
 
 /* ── texto ── */
 .zs .zs-t { padding: 26px 34px 8px; color: var(--tinta) !important; }
-.zs .zs-t p { margin: 0 0 15px !important; color: var(--tinta) !important; }
+.zs .zs-t p { margin: 0 0 15px !important; color: var(--tinta) !important; font-size: inherit !important; line-height: inherit !important; }
+/* el foro fuerza verdana en los párrafos */
+.zs .zs-t p, .zs .zs-t p * { font-family: 'Spectral', Georgia, serif !important; }
 
 /* ── pie ── */
 .zs .zs-pie { padding: 14px 34px 20px; text-align: center; font-size: 14px; line-height: 1.45; color: #4b2816 !important; }
