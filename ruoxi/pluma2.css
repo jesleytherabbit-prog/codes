@@ -1,0 +1,80 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Alegreya+SC:wght@500;700&family=Ma+Shan+Zheng&display=swap');
+
+/* =====================================================================
+   ZHANG RUÒXĪ · tablilla de relato (Pluma Mágica), por Hana Park
+   Noche en Xi'an, mesa de té y tablero de go. Las cartas usan sobre.css.
+   ===================================================================== */
+.zrg { box-sizing: border-box; width: 580px; max-width: 100%; margin: 26px auto; font-family: 'Alegreya', Georgia, serif !important; }
+.zrg *, .zrg *::before, .zrg *::after { box-sizing: border-box; }
+.zrg br { display: none; } .zrg .zrs .zrs-texto br { display: inline; }
+
+/* ── tablilla: marco de madera de tablero ── */
+.zrg-tabla { position: relative; padding: 10px; border-radius: 4px; background: linear-gradient(135deg, #a9743c, #7d4f26 30%, #9b6732 62%, #5e3919); box-shadow: 0 14px 30px rgba(0,0,0,.55), inset 0 0 0 1px rgba(255,226,170,.35); }
+.zrg-dentro { position: relative; overflow: hidden; background: #0c1b19; box-shadow: 0 0 0 1px #2b1a0c, inset 0 0 40px rgba(0,0,0,.45); }
+
+/* escena */
+.zrg-escena { position: relative; width: 100%; aspect-ratio: 1280 / 840; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/pluma-escena.webp") center / 100% 100%; }
+.zrg-farol { position: absolute; left: 3.2%; top: -3%; width: 17.5%; aspect-ratio: 232 / 360; background: url("https://cdn.jsdelivr.net/gh/jesleytherabbit-prog/codes@main/ruoxi/pluma-linterna.webp") center / 100% 100%; transform-origin: 50% -30%; animation: zrgFarol 7s ease-in-out infinite; filter: drop-shadow(0 6px 8px rgba(0,0,0,.45)); }
+.zrg-farol::after { content: ""; position: absolute; inset: -45%; background: radial-gradient(circle, rgba(255,190,96,.15), rgba(255,160,70,.13) 38%, transparent 68%); animation: zrgLuz 4.5s ease-in-out infinite; }
+.zrg-vapor { position: absolute; left: 11.4%; top: 38%; width: 9%; height: 21%; }
+.zrg-vapor::before, .zrg-vapor::after { content: ""; position: absolute; left: 20%; bottom: 0; width: 34%; height: 78%; border-radius: 50%; background: linear-gradient(0deg, transparent, rgba(226,240,230,.34) 35%, transparent); filter: blur(6px); animation: zrgVapor 6s ease-in infinite; }
+.zrg-vapor::after { left: 38%; width: 26%; animation-delay: 3s; }
+.zrg-titulo { position: absolute; left: 21%; top: 13%; width: 39%; text-align: center; }
+.zrg .zrg-titulo b { display: block; font: 400 104px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif !important; letter-spacing: 4px; color: #f4ecd2 !important; text-shadow: 0 2px 14px rgba(4,14,13,.95), 0 0 34px rgba(4,14,13,.8); }
+.zrg .zrg-titulo i { display: block; margin-top: 8px; font: 700 22px/1.15 'Alegreya SC','Alegreya',Georgia,serif !important; letter-spacing: 1px; color: #e6c98a !important; text-shadow: 0 1px 6px #04100f, 0 0 14px #04100f; }
+
+/* texto */
+.zrg-texto { position: relative; padding: 6px 46px 34px; color: #e6e1cd !important; font-size: 18px; line-height: 1.7; text-align: left; }
+.zrg-sola .zrg-texto { padding-top: 38px; }
+.zrg .zrg-texto p { margin: 0 0 16px; font-family: 'Alegreya', Georgia, serif !important; font-weight: 400; font-size: 18px; line-height: 1.7; color: #e6e1cd !important; }
+.zrg .zrg-texto p:last-of-type { margin-bottom: 0; }
+.zrg .zrg-fecha { margin: 0 0 20px; text-align: center; font-size: 16px; font-style: italic; color: #a9c4b4 !important; }
+/* dialogos: cada voz con su color */
+.zrg .zrg-texto .v-ruoxi { font-family: 'Alegreya', Georgia, serif !important; font-weight: 700; color: #2F6B55 !important; }
+.zrg .zrg-texto .v-abuelo { font-family: 'Alegreya', Georgia, serif !important; font-weight: 700; color: #9a4a1c !important; }
+
+.zrg .zrg-capital::first-letter { float: left; margin: 7px 10px 0 0; font: 700 62px/.78 'Alegreya', Georgia, serif; color: #d9604a; }
+
+/* separador: una linea del tablero con dos piedras */
+.zrg-piedras { position: relative; height: 24px; margin: 22px 0 22px; background: linear-gradient(90deg, transparent, #c9a65c 22%, #c9a65c 78%, transparent) center / 100% 1px no-repeat; }
+.zrg-piedras::before, .zrg-piedras::after { content: ""; position: absolute; top: 2px; width: 20px; height: 20px; border-radius: 50%; }
+.zrg-piedras::before { left: calc(50% - 21px); background: radial-gradient(circle at 34% 28%, #7d8684, #20282a 40%, #06090a 78%); box-shadow: 0 3px 5px rgba(0,0,0,.6), 0 0 0 .5px rgba(201,166,92,.5); }
+.zrg-piedras::after { left: calc(50% + 1px); background: radial-gradient(circle at 34% 28%, #fff, #ece7d8 48%, #b5ae99 88%); box-shadow: 0 3px 5px rgba(0,0,0,.6); }
+.zrg .zrg-credito { padding: 0 20px 18px; text-align: center; font-size: 13.5px; line-height: 1.5; color: #a39877 !important; } .zrg .zrg-credito a { color: #dcc88f !important; text-decoration: none; }
+.zrg .zrg-credito small { display: block; margin-top: 6px; font-size: 11.5px; line-height: 1.45; color: #857c62 !important; } .zrg .zrg-credito small a { color: #9c9170 !important; }
+
+/* ── ajustes a las cartas dentro del relato ── */
+.zrg .zrs { margin: 34px auto; }
+.zrg .zrs .zrs-texto { max-height: none; overflow: visible; padding-right: 0; }
+.zrg .zrs:has(input:checked) .zrs-carta { max-height: 1900px; }
+.zrg .zrs-firma { position: relative; min-height: 118px; }
+.zrg .zrs-pd { margin-top: 16px; font-size: 16px; line-height: 1.55; font-style: italic; color: #2c3532 !important; }
+
+/* tablerito dibujado a tinta, con la posicion despues de cada jugada */
+.zrg-go { position: absolute; left: 0; top: 0; width: 118px; height: 118px; transform: rotate(-1.6deg); background:
+  linear-gradient(#5a4a2c, #5a4a2c) 5px 5px / 108px 1px no-repeat, linear-gradient(#5a4a2c, #5a4a2c) 5px 113px / 109px 1px no-repeat,
+  linear-gradient(#5a4a2c, #5a4a2c) 5px 5px / 1px 108px no-repeat, linear-gradient(#5a4a2c, #5a4a2c) 113px 5px / 1px 109px no-repeat,
+  repeating-linear-gradient(90deg, rgba(70,55,30,.42) 0 1px, transparent 1px 6px) 5px 5px / 108px 108px no-repeat,
+  repeating-linear-gradient(0deg, rgba(70,55,30,.42) 0 1px, transparent 1px 6px) 5px 6px / 108px 108px no-repeat; }
+.zrg-go u { position: absolute; left: calc(var(--x) * 6px - 1.5px); top: calc(var(--y) * 6px - 1.5px); width: 14px; height: 14px; border-radius: 50%; text-decoration: none; background: radial-gradient(circle at 34% 28%, #7d8684, #20282a 42%, #06090a); box-shadow: 0 1px 2px rgba(0,0,0,.45); }
+.zrg-go u.b { background: radial-gradient(circle at 34% 28%, #fff, #f3efe2 55%, #cfc8b2); box-shadow: 0 0 0 1px #6b5a38, 0 1px 2px rgba(0,0,0,.35); }
+.zrg-go u.ya { outline: 2px solid #b8402c; outline-offset: 2px; }
+
+@keyframes zrgFarol { 0%, 100% { transform: rotate(-1.8deg); } 50% { transform: rotate(1.8deg); } }
+@keyframes zrgLuz { 0%, 100% { opacity: .75; } 45% { opacity: 1; } 60% { opacity: .85; } }
+@keyframes zrgVapor { 0% { transform: translateY(14px) scaleX(.7); opacity: 0; } 35% { opacity: 1; } 100% { transform: translate(8px, -34px) scaleX(1.5); opacity: 0; } }
+@media (max-width: 560px) {
+  .zrg .zrg-titulo b { white-space: nowrap; letter-spacing: 0; } .zrg .zrg-titulo i { white-space: nowrap; letter-spacing: 0; }
+  .zrg-texto { padding: 6px 22px 26px; } .zrg .zrg-titulo b { font-size: 15.5vw !important; } .zrg .zrg-titulo i { font-size: 3.5vw !important; }
+  .zrg .zrs-firma { min-height: 118px; }
+}
+@media (prefers-reduced-motion: reduce) { .zrg-farol, .zrg-farol::after, .zrg-vapor::before, .zrg-vapor::after { animation: none; } }
+
+/* ── cuerpo de papel: la escena queda de noche y se lee sobre claro ── */
+.zrg-papel .zrg-dentro { background: #efe7cd; box-shadow: 0 0 0 1px #2b1a0c, inset 0 0 46px rgba(120,84,36,.28); }
+.zrg-papel .zrg-escena { margin-bottom: 20px; border-bottom: 1px solid #c9a65c; box-shadow: 0 4px 10px rgba(60,40,12,.35); aspect-ratio: 1280 / 770; background-size: 100% auto; background-position: top; }
+.zrg-papel .zrg-vapor { top: 41%; }
+.zrg-papel .zrg-texto, .zrg.zrg-papel .zrg-texto p { color: #2c3532 !important; }
+.zrg.zrg-papel .zrg-fecha { color: #6b5a34 !important; }
+.zrg.zrg-papel .zrg-capital::first-letter { color: #a5301e; }
+.zrg.zrg-papel .zrg-credito, .zrg.zrg-papel .zrg-credito small, .zrg.zrg-papel .zrg-credito small a { color: #6b5f42 !important; } .zrg.zrg-papel .zrg-credito a { color: #1f6654 !important; }
