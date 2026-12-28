@@ -364,3 +364,9 @@ html,body#mpage-body-modern{background:#151829!important;color:var(--tx)!importa
 #mpage-body-modern .mobi-breadcrumbs .nav>i{display:none}
 #mpage-body-modern .mobi-breadcrumbs .nav{white-space:nowrap}
 #mpage-body-modern .page-desc-btn{color:var(--ac)!important}
+#mpage-body-modern .post-info .h3,#mpage-body-modern .post-info .h3 *,#mpage-body-modern a:has(>.usr_grp_clr){background:none!important;text-shadow:none!important;box-shadow:none!important}
+#mpage-body-modern .cp-sidebar,#mpage-body-modern .cp-sidebar *{scrollbar-width:none!important}
+#mpage-body-modern .cp-sidebar::-webkit-scrollbar{display:none!important}
+#mpage-body-modern #page-desc .foff_img,#mpage-body-modern #page-desc :is(a.opacity){display:none!important}
+#mpage-body-modern #page-desc :is(.desc,.desc3,.desc>div,.frol,center){all:unset;display:block!important;font:14px/1.5 var(--ui)!important;color:var(--mu)!important}
+#mpage-body-modern #page-desc a{color:var(--ac)!important;font-weight:600}
