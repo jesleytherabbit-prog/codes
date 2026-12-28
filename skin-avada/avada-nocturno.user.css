@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.1.2
+@version      3.1.3
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
@@ -707,6 +707,54 @@ body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(
 .post .postprofile #tabs_content_container{grid-row:1/4;width:170px}
 .post .postprofile #pestanas{margin-top:8px!important}
 }
+
+/* ===== DETALLES DE LA COLUMNA Y EL TABLÓN ===== */
+/* posteadores: barra fina con el color del grupo de cada quien */
+#left td img[src*="PPpOtw1"]{display:block;height:6px!important;object-position:-999px;border-radius:6px;background:linear-gradient(90deg,color-mix(in srgb,var(--b,#d6bd8f) 45%,var(--n1)),var(--b,#d6bd8f))}
+#left table:has(>tbody>tr>td>img[src*="PPpOtw1"]){background:linear-gradient(rgba(241,234,223,.09),rgba(241,234,223,.09)) center/100% 6px no-repeat;border-radius:6px}
+#left table:has(>tbody>tr>td>img[src*="PPpOtw1"]) td{padding:0!important}
+#left table:has(>tbody>tr>td>img[src*="PPpOtw1"]) td:has(img[src*="empty.gif"]){width:0!important}
+#left table:has(>tbody>tr>td>img[src*="PPpOtw1"]) img[src*="empty.gif"]{display:none}
+#left tr:has(>td>a>.group-1){--b:#b39ac9}
+#left tr:has(>td>a>.group-2){--b:#a398c6}
+#left tr:has(>td>a>.group-3){--b:#c27880}
+#left tr:has(>td>a>.group-4){--b:#cda95f}
+#left tr:has(>td>a>.group-5){--b:#7c9ac4}
+#left tr:has(>td>a>.group-6){--b:#4f8a6c}
+#left tr:has(>td>a>.group-7){--b:#cda39f}
+#left tr:has(>td>a>.group-8){--b:#d8cfaa}
+#left tr:has(>td>a>.group-9){--b:#a3bac8}
+#left tr:has(>td>a>.group-10){--b:#98c2ab}
+#left tr:has(>td>a>.group-11){--b:#b8917a}
+#left tr:has(>td>a>.group-12){--b:#a9abb8}
+#left tr:has(>td>a>.group-13){--b:#b59d8c}
+#left tr:has(>td>a>.group-14){--b:#ab9cdb}
+/* censo */
+#left #censo{opacity:1!important;filter:none!important;padding:2px 0!important;width:42px}
+#left #censo a{color:#141726!important;font:700 12.5px/1.35 var(--ui)!important}
+#left #censo[style*="#A3000D" i]{background:#c27880!important}
+#left #censo[style*="#DAA515" i]{background:#cda95f!important}
+#left #censo[style*="#316996" i]{background:#7c9ac4!important}
+#left #censo[style*="#005C1F" i]{background:#4f8a6c!important}
+#left #censo[style*="#B25228" i]{background:#a398c6!important}
+#left #censo[style*="#803E3A" i]{background:#cda39f!important}
+#left #censo[style*="#D1CB9E" i]{background:#d8cfaa!important}
+#left #censo[style*="#769AAF" i]{background:#a3bac8!important}
+#left #censo[style*="#4CA07D" i]{background:#98c2ab!important}
+#left #censo[style*="#AE7952" i]{background:#b8917a!important}
+/* escudos */
+#bnd>div:has(>img[src*="wqQEt"]){margin:14px 0 8px!important;font-size:0!important;white-space:nowrap}
+#bnd img:is([src*="wqQEt"],[src*="755II"],[src*="LU6v8"],[src*="bgYuR"]){box-sizing:border-box;width:44px!important;height:46px!important;object-position:-999px;background:center/38px 46px no-repeat}
+#bnd img[src*="wqQEt"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 92'%3E%3Cpath d='M38 3C28 9 17 11 6 11v32c0 21 12 35 32 46 20-11 32-25 32-46V11C59 11 48 9 38 3z' fill='%23c27880' fill-opacity='.16' stroke='%23c27880' stroke-width='2.6'/%3E%3Cpath d='M38 9.500C29 14.500 20 16.300 11.500 16.700V43c0 18 10 30 26.500 39.500C54.500 73 64.500 61 64.500 43V16.700C56 16.300 47 14.500 38 9.500z' fill='none' stroke='%23c27880' stroke-width='1' stroke-opacity='.5'/%3E%3Cg transform='translate(16 20) scale(.0859)' color='%23c27880'%3E%3Cpath fill='%23c27880' d='M123.885 20.447c-10.348.467-21.337 3.146-32.194 5.366l62.492 65.628l-21.645.188c-29.376.187-75.695 6.154-103.555 22.303l31.756 51.576l-40.625 21.098v56.577l46.54 26.32l-46.54 40.076v32.268c28.217-1.233 60.63.636 89.135-8.907l31.902-10.658l-21.828 25.586c-18.76 22-29.782 55.133-50.736 87.713c31.91-2.394 63.352-7.65 96.8-25.81l16.026-8.683l-9.746 77.124c26.333-12.19 52.103-28.923 71.178-49.055c22.683-23.94 35.713-50.49 33.36-72.71l-.074-.75c-18.488-12.687-32.26-31.173-39.236-54.18c-8.414-27.753-5.867-62.33 6.643-101.145c-26.406-4.04-46.536-14.637-57.307-30.11c-12.33-17.716-14.222-39.26-7.738-57.018s22.29-32.165 43.437-33.4c20.558-1.195 44.48 10.033 69.972 36.102c11.368 4.11 21.73 8.034 31.14 11.94c2.434-21.395-1.46-38.033-10.408-52.9c-8.41-13.975-23.217-26.43-41.1-38.582l4.27 42.888l-16.425-10.985C222.37 43.57 168.973 18.49 123.885 20.597l.002-.225zm100.387 77.997c-.436.008-.866 0-1.29 0h-.002c-13.54.785-22.545 9.105-26.937 21.135c-4.393 12.03-3.243 27.353 5.51 39.93c8.755 12.576 25.128 23.158 53.548 24.784l12.595.69l-4.344 11.827c-14.837 40.46-16.242 73.928-8.577 99.212c7.66 25.267 24.04 42.795 47.305 52.56h.037l108.59 38.474c5.65-11.9 11.672-23.813 17.988-35.71a40.6 40.6 0 0 1-16.32 3.41c-22.52 0-40.78-18.262-40.78-40.782c0-22.518 18.26-40.78 40.78-40.78c20.66 0 37.697 15.373 40.373 35.3c10.666-18.062 21.885-36 33.48-53.683l-103.224-52.377l-4.746-5.732c-3.93-13.556-11.515-23.32-26.39-33.324c-14.876-10.002-37.034-19.57-67.784-30.623l-2.08-.767l-1.53-1.607c-23.283-24.532-42.7-32.278-56.202-32.024zm119.04 89.93c8.272 0 14.657 6.387 14.657 14.657c0 8.274-6.387 14.688-14.658 14.688c-8.27 0-14.687-6.414-14.687-14.687c0-8.27 6.416-14.655 14.687-14.655z'/%3E%3C/g%3E%3C/svg%3E")!important}#bnd span[style*="148, 35, 35"]{color:#c27880!important}
+#bnd img[src*="755II"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 92'%3E%3Cpath d='M38 3C28 9 17 11 6 11v32c0 21 12 35 32 46 20-11 32-25 32-46V11C59 11 48 9 38 3z' fill='%23cda95f' fill-opacity='.16' stroke='%23cda95f' stroke-width='2.6'/%3E%3Cpath d='M38 9.500C29 14.500 20 16.300 11.500 16.700V43c0 18 10 30 26.500 39.500C54.500 73 64.500 61 64.500 43V16.700C56 16.300 47 14.500 38 9.500z' fill='none' stroke='%23cda95f' stroke-width='1' stroke-opacity='.5'/%3E%3Cg transform='translate(16 20) scale(.0859)' color='%23cda95f'%3E%3Cpath fill='%23cda95f' d='M104 66.5c-19.49-.86-36.65 3.7-49.18 11.8c-14.94 9.7-24.41 24.2-26.23 41.5c-1.66 15.8 3.26 34.5 18.44 53.9l22.98-17.9c-9.37-12-13.44-23.2-12.41-33c.88-8.4 5.79-15.3 13.07-20c10.69-6.9 25.97-9.3 43.03-6.2c20.3 3.6 42.6 15 63.8 36.1c59.8 80.6 56.4 198.2 56.4 198.2c-49.4 21.9-62.4 85.1-48.2 116.1l70.3 20l70.3-20c14.2-31 1.2-94.2-48.2-116.1c0 0-3.4-117.6 56.4-198.2c21.2-21.1 43.5-32.5 63.8-36.1c17.1-3.1 32.3-.7 43 6.2c7.3 4.7 12.2 11.6 13.1 20c1 9.8-3 21-12.4 33l23 17.9c15.1-19.4 20.1-38.1 18.4-53.9c-1.8-17.3-11.3-31.8-26.2-41.5c-33.4-21.6-99.8-18-154.9 46.2h-92.6c-34.4-40.12-73.3-56.58-105.7-58m-10 109L20.05 299.6l15.8 11.7l-13.48 31c47.66 9.8 93.13 25.5 129.23 68c9.7-68.9-79.86-105.6-79.86-105.6zm323.6 0l22.3 129.2s-89.6 36.7-79.9 105.6c36.1-42.5 81.6-58.2 129.2-68l-13.5-31l15.9-11.7zm-262 68.5c-14.1.3-27.4 8.6-32.9 26.2c.3 28.7 40.6 48.9 66.5 41.2c-6-7.5-19.4-19-48.7-25.6l5.5-24.4c26.3 6 43 15.5 53.7 24.8c-3.2-21-15.8-34.6-30.1-39.8c-4.6-1.7-9.4-2.5-14-2.4m200.8 0c-4.6-.1-9.4.7-14 2.4c-14.3 5.2-26.9 18.8-30.1 39.8c10.7-9.3 27.4-18.8 53.7-24.8l5.5 24.4c-29.3 6.6-42.7 18.1-48.7 25.6c25.9 7.7 66.2-12.5 66.5-41.2c-5.5-17.6-18.8-25.9-32.9-26.2M256 384.6c72.6 0 32.9 51.4 0 51.4c-16.5 0-34.6-13-39.6-26c-4.9-12.6 3.3-25.4 39.6-25.4'/%3E%3C/g%3E%3C/svg%3E")!important}#bnd span[style*="218, 165, 21"]{color:#cda95f!important}
+#bnd img[src*="LU6v8"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 92'%3E%3Cpath d='M38 3C28 9 17 11 6 11v32c0 21 12 35 32 46 20-11 32-25 32-46V11C59 11 48 9 38 3z' fill='%237c9ac4' fill-opacity='.16' stroke='%237c9ac4' stroke-width='2.6'/%3E%3Cpath d='M38 9.500C29 14.500 20 16.300 11.500 16.700V43c0 18 10 30 26.500 39.500C54.500 73 64.500 61 64.500 43V16.700C56 16.300 47 14.500 38 9.500z' fill='none' stroke='%237c9ac4' stroke-width='1' stroke-opacity='.5'/%3E%3Cg transform='translate(16 20) scale(.0859)' color='%237c9ac4'%3E%3Cpath fill='%237c9ac4' d='M343.313 22.22c-57.33 0-61.26 36.153-91.125 54.874C154.782 42.52 133.115 221.496 169.844 330c-15.396 31.924-30.736 75.9-43.813 134.906c56.828 30.66 119.124 38.655 182.22 9.906c-6.2-37.715-14.18-68.858-21.97-95.375c25.025-12.63 59.594-14.573 86.5 14.407c.24-28.626-19.022-40.956-40.53-42.25l-22.03-47.313c42.606-45.056 74.38-100.18 57.905-157.06c-10.303-38.45 58.203-62.225 122.344-53.75c-24.523-21.164-55.99-30.482-85.845-33.876c-8.843-21.763-32.616-37.375-61.313-37.375zm10.968 21.936c9.808 0 17.783 7.944 17.783 17.75s-7.974 17.75-17.782 17.75s-17.75-7.943-17.75-17.75c0-9.806 7.945-17.75 17.75-17.75zm-58.092 274.25l16.28 34.938c-11.62 2.698-22.325 8.217-29.312 15.687c-3.298-10.84-6.498-20.903-9.47-30.28a500 500 0 0 0 22.502-20.344z'/%3E%3C/g%3E%3C/svg%3E")!important}#bnd span[style*="49, 105, 150"]{color:#7c9ac4!important}
+#bnd img[src*="bgYuR"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 76 92'%3E%3Cpath d='M38 3C28 9 17 11 6 11v32c0 21 12 35 32 46 20-11 32-25 32-46V11C59 11 48 9 38 3z' fill='%234f8a6c' fill-opacity='.16' stroke='%234f8a6c' stroke-width='2.6'/%3E%3Cpath d='M38 9.500C29 14.500 20 16.300 11.500 16.700V43c0 18 10 30 26.500 39.500C54.500 73 64.500 61 64.500 43V16.700C56 16.300 47 14.500 38 9.500z' fill='none' stroke='%234f8a6c' stroke-width='1' stroke-opacity='.5'/%3E%3Cg transform='translate(16 20) scale(.0859)' color='%234f8a6c'%3E%3Cpath fill='%234f8a6c' d='M301.563 20.22c-8.64-.033-17.075.304-25.22.968c-200.737 0-184.708 197.468 0 226c184.71 28.53 137.485 190.906 9.907 190.906c-84.162 0-140.85-19.887-181.03-64.156c-42.064-46.34-12.496-99.594 44.28-51.938c57.026 47.867 100.32 83.576 171.813 28c-89.54 29.698-124.626-42.73-188.313-81.875c-60.388-37.117-138.036 38.746-86 121.25c43.402 68.815 152.713 107.78 243.344 107.78c220.645 0 259.324-271.296 63.094-301.936c-69.28-10.818-119.376-23.398-143.688-61.907c-17.817-28.226 32.672-85.843 97.656-59.688c9.406 15.75 13.877 35.578 15.375 65.47l83.5 39.53l3.22-5.438l.063.125c8.535-4.49 14.952-14.657 20.906-26.03c-10.923 4.674-23.103 4.475-34.69 1.468a85 85 0 0 1-8.092-6c-23.392-19.585-28.737-45.978-11.938-58.97c12.435-9.615 33.52-9.19 53.125-.374c8.603 18.074 9.702 35.265 11.188 52.5c10.24-14.024 15.704-29.453 18.562-45.656l10.72-18.063C421.43 35.528 357.307 20.423 301.56 20.22zm42.812 22.06c13.64.758 28.504 1.625 41.72 9.407l-9.47 16.126c-8.187-4.822-19.96-6.137-33.28-6.876l1.03-18.656z'/%3E%3C/g%3E%3C/svg%3E")!important}#bnd span[style*="0, 92, 31"]{color:#6fa98a!important}
+#blackestnight #bnd span[style*="font-size: 10px"]{display:inline-block;width:44px;margin:4px 0 0!important;text-align:center;filter:none!important;font:700 13px/1.3 var(--ui)!important}
+/* pestañas del tablón */
+#blackestnight .bnboton.bnboton{filter:none!important;-webkit-filter:none!important;background-color:rgba(214,189,143,.08)!important;box-shadow:inset 0 0 0 1px var(--aro)!important;transition:.2s}
+#blackestnight .bnboton #bnbot{background:none!important;color:var(--ac)!important}
+#blackestnight .bnboton.bnboton:hover{background-color:rgba(214,189,143,.2)!important}
+#blackestnight .bnboton:hover #bnbot{color:var(--cr)!important}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
