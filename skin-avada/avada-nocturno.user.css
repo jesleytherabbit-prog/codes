@@ -796,11 +796,12 @@ body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(
 #phpbb #main a[href$="privmsg?mode=post"]>img{display:none!important}
 #phpbb #main a[href$="privmsg?mode=post"]:has(>img)::after{content:"Nueva lechuza"}
 #phpbb #main .panel:not(.introduction)>.inner{padding-top:7px;padding-bottom:7px}
-#phpbb :is(#smiley-box,.smile-status-box,#smiley-box-wysiwyg){background:none!important}
+#phpbb :is(#smiley-box,.smile-status-box,#smiley-box-wysiwyg):not(#z#z){background:none!important}
 #phpbb :is(#smiley-box,.smile-status-box,#smiley-box-wysiwyg) iframe{border-radius:8px;background:var(--n1)!important;box-shadow:0 0 0 1px var(--ln)}
 /* la ventanita de emoticonos es una página aparte dentro del editor */
 html>body:not(#phpbb):not(#mpage-body-modern){background:var(--n1)!important;color:var(--tx)!important;font-family:var(--ui)}
 body:not(#phpbb):not(#mpage-body-modern) :is(table,tr,td,.row1,.row2,.row3,.panel,#smiley-box,.smile-status-box){background:none!important;border-color:var(--ln)!important}
+html:has(>body:not(#phpbb):not(#mpage-body-modern)){background:var(--n1)!important}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
