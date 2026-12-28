@@ -500,7 +500,7 @@ ul.topiclist.forums::before,ul.topiclist.forums::after{display:none!important}
 .forums dd.dterm{grid-column:1/-1;align-self:start;padding:0 0 12px!important}
 .forums dd.dterm>div{grid-template-columns:50px minmax(0,1fr)!important;column-gap:14px!important}
 .forums dd.dterm>div::before{width:48px;height:48px;border-radius:5px;background-color:rgba(18,21,36,.75)!important;background-size:60%}
-.forums dl.icon[style*="nuevo-10"] dd.dterm>div::before{background-color:var(--c)!important;box-shadow:0 0 18px -2px var(--c)}
+.forums dl.icon[style*="nuevo-10"] dd.dterm>div::before{box-shadow:0 0 0 2px var(--c),0 0 20px -1px var(--c)}
 a.forumtitle{font:italic 400 27px/1.1 var(--tit)!important;margin-bottom:4px!important}
 a.forumtitle::before{position:absolute;z-index:-1;right:10px;top:-26px;font:italic 400 210px/1 var(--tit);color:transparent;background:linear-gradient(var(--c),transparent 92%);-webkit-background-clip:text;background-clip:text;opacity:.42;padding:0 14px 0 20px;transition:opacity .3s}
 li.row:hover a.forumtitle::before{opacity:.7}
@@ -509,7 +509,7 @@ li.row:hover a.forumtitle::before{opacity:.7}
 .forums dd.lastpost>span>a:first-child{display:block;font:italic 400 17px/1.3 var(--tit);color:var(--cr);text-decoration:none}
 .forums dd.topics,.forums dd.posts{grid-row:2;align-self:end;text-align:right!important;font:12.5px/1.45 var(--ui)!important;color:var(--mu)!important}
 
-.forums dd.lastpost *{text-align:left!important}
+.forums dd.lastpost *,.forums dd.dterm *{text-align:left!important}
 .forums dd.lastpost br:last-of-type~strong::before{content:""}
 .forums dd.lastpost .last-post-icon{display:inline!important}
 .forums dd.lastpost .last-post-icon img{display:none}
@@ -527,19 +527,31 @@ li.row:hover a.forumtitle::before{opacity:.7}
 .forums li.row:has(a.forumtitle[href*="/f83-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-off.webp")}
 .forums li.row:has(a.forumtitle[href*="/f171-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-hogsmeade.webp")}
 .forums li.row:has(a.forumtitle[href*="/f205-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-muggle.webp")}
-body:has(#es-cuerpo) .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f83-"],[href*="/f171-"],[href*="/f205-"])){background:linear-gradient(90deg,var(--n1) 30%,rgba(30,34,54,.35) 62%,rgba(30,34,54,.1)),var(--art) right 30%/min(100%,560px) auto no-repeat,var(--n1)!important}
-body:has(#es-cuerpo) .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f83-"],[href*="/f171-"],[href*="/f205-"])) dd.lastpost{max-width:none}
-.forums li.row:is(:first-child,:last-child:nth-child(even)){min-height:214px}
-.forums li.row:is(:first-child,:last-child:nth-child(even))>dl.icon{min-height:212px}
-.forums li.row:is(:first-child,:last-child:nth-child(even)) dd.dterm>div{max-width:64%}
-body:has(#es-cuerpo) .forums li.row:first-child a.forumtitle::before{right:auto;left:0;top:-18px;opacity:.3}
+body:has(#es-cuerpo) .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f83-"],[href*="/f171-"],[href*="/f205-"])){background:linear-gradient(90deg,var(--n1) 30%,rgba(30,34,54,.35) 62%,rgba(30,34,54,.1)),var(--art) right 35%/min(100%,620px) auto no-repeat,var(--n1)!important}
+body:has(#es-cuerpo) .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f83-"],[href*="/f171-"],[href*="/f205-"])){grid-column:1/-1;min-height:224px}
+body:has(#es-cuerpo) .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f83-"],[href*="/f171-"],[href*="/f205-"]))>dl.icon{min-height:222px;width:66%}
+body:has(#es-cuerpo) .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f83-"],[href*="/f171-"],[href*="/f205-"])) a.forumtitle::before{right:auto;left:0;top:-18px;opacity:.3}
 
 /* columna derecha */
 #left>center,#left .module{border-radius:6px!important;background:rgba(30,34,54,.82)!important}
 #left div:has(>img[src*="6piGCPA"])::after,#left :has(>img)::after{font-weight:400}
 
+#main,#main-content{overflow:visible!important}
+#main-content>*{display:flow-root}
+#main-content>:is(ul.linklist,script,style,br){display:revert}
+body:has(#es-cuerpo) #picture_legend{display:none!important}
+
 /* pie: grupos como fichas */
-#es-leye{display:grid!important;grid-template-columns:repeat(5,1fr);gap:8px;border:0!important;padding:0!important;margin-top:14px!important}
+#es-cuerpo{box-sizing:border-box;padding:18px!important}
+#es-cuerpo table{width:100%!important;table-layout:fixed;border-spacing:0}
+#es-cuerpo td{vertical-align:top;padding:0 6px!important}
+#es-rec{box-sizing:border-box;width:100%!important;margin:0!important;padding:14px 16px!important;height:260px!important;overflow:auto!important;font:13.5px/1.6 var(--ui)!important;text-align:left!important;background:rgba(18,21,36,.35)!important}
+#es-tit::first-letter{text-transform:uppercase}
+#es-recp{height:auto!important;padding:7px 10px!important}
+#es-esta{display:flex;gap:8px;margin:10px 6px 0!important;width:auto!important}
+#es-esta p.page-bottom{flex:1;float:none!important;width:auto!important;height:auto!important;margin:0!important;padding:9px 6px!important;text-align:center}
+#es-leye{width:auto!important;margin:10px 6px 0!important}
+#es-leye{display:grid!important;grid-template-columns:repeat(5,1fr);gap:8px;border:0!important;padding:0!important;height:auto!important}
 #es-leye #leye-tit{display:none}
 #es-leye>div[id^=ley]:not(#leye-tit){--g:#a7a1b6;float:none!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;border:1px solid var(--ln)!important;border-radius:6px;background:linear-gradient(160deg,color-mix(in srgb,var(--g) 26%,transparent),transparent 75%),var(--n2)!important;transition:transform .2s}
 #es-leye>div[id^=ley]:not(#leye-tit):hover{transform:translateY(-2px)}
