@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.0.2
+@version      3.0.3
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
@@ -647,6 +647,12 @@ ul.topiclist.forums{gap:8px}
 }
 }
 @keyframes riel{from{transform:translateY(540px)}to{transform:none}}
+
+/* botón Borrar */
+.profile-icons .i_icon_delete{display:none!important}
+.profile-icons a:has(.i_icon_delete){padding:4px 12px;font:600 12px var(--ui);color:var(--mu)!important;box-shadow:inset 0 0 0 1px var(--ln)}
+.profile-icons a:has(.i_icon_delete)::after{content:"Borrar"}
+.profile-icons a:has(.i_icon_delete):hover{color:#e0a3ae!important;box-shadow:inset 0 0 0 1px rgba(194,120,128,.6)}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
