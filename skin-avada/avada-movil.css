@@ -370,3 +370,8 @@ html,body#mpage-body-modern{background:#151829!important;color:var(--tx)!importa
 #mpage-body-modern #page-desc .foff_img,#mpage-body-modern #page-desc :is(a.opacity){display:none!important}
 #mpage-body-modern #page-desc :is(.desc,.desc3,.desc>div,.frol,center){all:unset;display:block!important;font:14px/1.5 var(--ui)!important;color:var(--mu)!important}
 #mpage-body-modern #page-desc a{color:var(--ac)!important;font-weight:600}
+#mpage-body-modern #header h1.mobile_title_content{padding:0 4px!important;font-size:20px!important;overflow-wrap:break-word}
+#mpage-body-modern #header:has(>#mSearchBtn) h1.mobile_title_content{padding-right:58px!important}
+#mpage-body-modern:has(.forum-header) #header h1.mobile_title_content{margin-left:0!important;font-size:0!important}
+#mpage-body-modern #page-desc .page-desc-content *{width:auto!important;max-width:100%!important;height:auto!important;white-space:normal!important}
+#mpage-body-modern #page-desc br{display:none}
