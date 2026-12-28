@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.1.0
+@version      3.1.1
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
@@ -13,7 +13,7 @@
 /* Íconos: game-icons.net (Lorc, Delapouite y colaboradores), licencia CC BY 3.0 */
 /* Castillo y Hogsmeade: fotos de HarshLight (flickr / Wikimedia Commons), CC BY 2.0, editadas. Copas: Snowman Guy, dominio publico. */
 /* Mundo magico: Gringotts, HarshLight (CC BY 2.0); cartel de Knockturn, Eliedion (CC BY-SA 4.0, y esa imagen editada tambien); Ministerio, Martin Lewison (CC BY 2.0); castillo Eilean Donan, krb&nah (CC BY 2.0); Expreso, The Conmunity - Pop Culture Geek (CC BY 2.0); callejon Diagon, Troy Jarrell (CC0). Todas de Wikimedia Commons y editadas. */
-/* Resto de fotos: Pixabay (1483681, 3303888, 5347676, 4730128, 1869579, 7612415, 5137269, 2324875, 694730, 4387886, 6853130, 1262034, 3603190, 6858400), editadas. Letra: IM Fell Double Pica y Nunito (SIL OFL) */
+/* Resto de fotos: Pixabay (1483681, 3303888, 5347676, 4730128, 1869579, 7612415, 5137269, 2324875, 694730, 4387886, 6853130, 3603190, 6858400), editadas. Letra: IM Fell Double Pica y Nunito (SIL OFL) */
 @-moz-document domain("hp-avada-kedavra.foroactivo.com") {
 @font-face{font-family:"IM Fell Double Pica";font-style:italic;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/s/imfelldoublepica/v14/3XF0EqMq_94s9PeKF7Fg4gOKINyMtZ8rf0aPU5ZE-J6W8w.woff2") format("woff2")}
 @font-face{font-family:"IM Fell Double Pica";font-style:normal;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/s/imfelldoublepica/v14/3XF2EqMq_94s9PeKF7Fg4gOKINyMtZ8rf0O_UZxD2pw.woff2") format("woff2")}
@@ -537,7 +537,7 @@ li.row:hover a.forumtitle::before{opacity:.7}
 .forums li.row:has(a.forumtitle[href*="/f73-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-knockturn.webp");--py:40%}
 .forums li.row:has(a.forumtitle[href*="/f74-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-ministerio.webp");--py:12%}
 .forums li.row:has(a.forumtitle[href*="/f75-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-gringotts.webp");--py:55%}
-.forums li.row:has(a.forumtitle[href*="/f76-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-mungo.webp");--py:72%}
+.forums li.row:has(a.forumtitle[href*="/f76-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-mungo.webp");--py:42%}
 .forums li.row:has(a.forumtitle[href*="/f77-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-azkaban.webp");--py:48%}
 .forums li.row:has(a.forumtitle[href*="/f83-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-off.webp")}
 .forums li.row:has(a.forumtitle[href*="/f171-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-hogsmeade.webp")}
