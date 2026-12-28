@@ -97,7 +97,9 @@ img[src*="Q6Nsezd"]{box-sizing:border-box;width:420px!important;max-width:100%;h
 /* ventana angosta */
 @media (max-width:1000px){
 #wrap{width:96vw!important;min-width:0!important}
-#left{display:none!important}
+#content-container #left{float:none!important;width:0!important;height:0!important;margin:0!important;overflow:visible!important}
+#left>*:not(#rep-mail-bar):not(a){display:none!important}
+.post .postbody{width:calc(100% - 215px)!important}
 }
 
 /* ===== CAJAS ===== */
