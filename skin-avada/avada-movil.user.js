@@ -31,10 +31,10 @@
       var cs = getComputedStyle(p), libre = p.clientWidth, real = p.scrollWidth;
       if (libre > 0 && real > libre + 4) {
         [].forEach.call(p.children, function (h) {
-          if (/^(BR|SCRIPT|STYLE)$/.test(h.tagName)) return;
+          if (/^(BR|SCRIPT|STYLE|INS|IFRAME)$/.test(h.tagName) || h.matches('.google-auto-placed,.google-anno,.google-anno-skip,[id^=taboola]')) return;
           h.style.zoom = '';
           var a = libre - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight), w = Math.max(h.scrollWidth, h.offsetWidth);
-          if (w > a + 4) h.style.zoom = Math.max(0.4, a / w);
+          if (w > a * 1.06) h.style.zoom = Math.max(0.4, a / w);
         });
       }
     });

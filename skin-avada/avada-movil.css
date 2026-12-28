@@ -356,3 +356,11 @@ html,body#mpage-body-modern{background:#151829!important;color:var(--tx)!importa
 #mpage-body-modern .forum-lastpost-wrap>a>i{grid-row:1/3;float:none!important;margin:2px 0 0!important}
 #mpage-body-modern .forum-lastpost-wrap>a>div{float:none!important;margin:0!important;padding:0!important;text-align:left;line-height:1.4!important}
 #mpage-body-modern #chatbox_ret_cont{bottom:64px!important}
+#mpage-body-modern #header h1.mobile_title_content{display:flex!important;align-items:center;justify-content:center;box-sizing:border-box;height:76px!important;padding:0 60px!important;white-space:normal!important;overflow:hidden;text-align:center;font-size:21px!important}
+#mpage-body-modern:has(.forum-header) #header h1.mobile_title_content{justify-content:flex-start;padding-left:18px!important;font-size:0!important}
+#mpage-body-modern .usr_grp_clr,#mpage-body-modern .usr_grp_clr *{background:none!important;text-shadow:none!important;box-shadow:none!important;padding:0!important}
+#mpage-body-modern .cp-sidebar *{scrollbar-width:none}
+#mpage-body-modern .cp-sidebar ::-webkit-scrollbar{display:none}
+#mpage-body-modern .mobi-breadcrumbs .nav>i{display:none}
+#mpage-body-modern .mobi-breadcrumbs .nav{white-space:nowrap}
+#mpage-body-modern .page-desc-btn{color:var(--ac)!important}
