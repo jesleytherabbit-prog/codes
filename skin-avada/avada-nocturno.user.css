@@ -600,6 +600,7 @@ body:has(#es-cuerpo) .forabg li.header::before{font-size:140px}
 #es-leye{grid-template-columns:repeat(3,1fr)}
 .forums a.forumtitle{font-size:24px!important}
 }
+.forumbg li.header dl.icon>:first-child,.forumbg li.header dl.icon>:first-child *{font:italic 400 26px/1.2 var(--tit)!important;color:var(--ac)!important;text-transform:capitalize!important}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
