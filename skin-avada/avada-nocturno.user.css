@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.1.3
+@version      3.1.4
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
@@ -78,7 +78,8 @@ a.mainmenu:has(#i_icon_mini_login)::after{content:"Entrar"}
 #fa_toolbar #fa_right #notif_list li,#fa_toolbar #fa_right #fa_menulist li{background:none!important;border:0!important;color:var(--mu)!important;font-family:var(--ui)!important;font-size:13.5px!important}
 #fa_toolbar #fa_right #notif_list{left:auto!important;right:8px!important;max-width:96vw}
 #fa_toolbar #fa_right #notif_list li:hover{background:var(--n2)!important}
-#fa_toolbar #fa_right #notif_list li.unread{background:rgba(180,151,104,.13)!important;box-shadow:inset 3px 0 0 var(--oro)}
+#fa_toolbar #fa_right #notif_list li.unread{background:var(--n2)!important;box-shadow:inset 3px 0 0 var(--oro)}
+#fa_toolbar #fa_right #notif_list li.unread:hover{background:var(--n3)!important}
 #fa_toolbar #fa_right #notif_list hr{border:0!important;border-top:1px solid var(--ln)!important;background:none!important;color:transparent!important}
 #fa_toolbar #fa_right #notif_list li .contentText{color:var(--mu)!important;font-family:var(--ui)!important}
 #fa_toolbar #fa_right #notif_list li .contentText a{color:var(--cr)!important;text-decoration:none!important}
@@ -89,7 +90,7 @@ a.mainmenu:has(#i_icon_mini_login)::after{content:"Entrar"}
 #fa_toolbar #fa_right #notif_list li a.delete::before{content:"\00d7";position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:400 22px/1 var(--ui);color:var(--mu);text-indent:0}
 #fa_toolbar #fa_right #notif_list li a.delete:hover{opacity:1}
 #fa_toolbar #fa_right #notif_list li a.delete:hover::before{color:#cf94a3}
-#fa_toolbar #fa_right #notif_list li.see_all{background:var(--n2)!important}
+#fa_toolbar #fa_right #notif_list li.see_all{background:var(--n0)!important}
 #fa_toolbar #fa_right #notif_list li.see_all a,#fa_toolbar #fa_right #fa_menulist li a{font-family:var(--ui)!important;color:var(--tx)!important;text-decoration:none!important}
 #fa_toolbar #fa_right #fa_menulist li:hover{background:var(--n2)!important}
 #fa_toolbar #fa_right #fa_menulist li a:hover,#fa_toolbar #fa_right #notif_list li.see_all a:hover{color:var(--ac)!important}
