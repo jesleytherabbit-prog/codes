@@ -661,6 +661,12 @@ ul.topiclist.forums{gap:8px}
 /* los mismos huecos de publicidad, también sin sesión y dentro de los temas */
 body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(p,script,h1)):not(:has(form,input,table,ul,h1,h2,h3)),body:has(.post,ul.topics) #main-content>div:nth-last-child(2):has(+div:last-child):not(.topic-actions,.h3,:has(form,input,table,ul,a,h1,h2,h3)){background:none!important;border:0!important;box-shadow:none!important}
 body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(p,script,h1)):not(:has(form,input,table,ul,h1,h2,h3)):not(:has(iframe:not([style*="1px"]))),body:has(.post,ul.topics) #main-content>div:nth-last-child(2):has(+div:last-child):not(.topic-actions,.h3,:has(form,input,table,ul,a,h1,h2,h3)):not(:has(iframe:not([style*="1px"]))){box-sizing:border-box;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}
+#main-content>div[style*="overflow:visible"]{background:none!important;border:0!important;box-shadow:none!important}
+#main-content>div[style*="overflow:visible"]:not(:has(iframe:not([style*="1px"]),img)){box-sizing:border-box;height:0!important;min-height:0!important;margin:0!important;padding:0!important;overflow:hidden!important}
+
+/* formularios: entrar, registrarse y similares */
+.panel .content,.panel fieldset,.panel fieldset :is(dt,dd,label,div,p){font-family:var(--ui)!important;color:var(--tx)!important}
+.panel fieldset :is(dt,dd,label,div,p){font-size:14px!important}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
