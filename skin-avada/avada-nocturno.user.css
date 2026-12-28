@@ -511,6 +511,7 @@ li.row:hover a.forumtitle::before{opacity:.7}
 
 .forums dd.lastpost *,.forums dd.dterm *{text-align:left!important}
 .forums dd.lastpost br:last-of-type~strong::before{content:""}
+.forums dd.lastpost strong,.forums dd.lastpost strong *{display:inline!important}
 .forums dd.lastpost .last-post-icon{display:inline!important}
 .forums dd.lastpost .last-post-icon img{display:none}
 .forums dd.lastpost .last-post-icon::after{content:"\2192";font:700 14px var(--ui)}
@@ -538,7 +539,9 @@ body:has(#es-cuerpo) .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/
 
 #main,#main-content{overflow:visible!important}
 #main-content>*{display:flow-root}
-#main-content>:is(ul.linklist,script,style,br){display:revert}
+#main-content>:is(script,style,br){display:revert}
+body:not(:has(.post)) #main-content>*{clear:none!important}
+html{overflow-x:clip}
 body:has(#es-cuerpo) #picture_legend{display:none!important}
 
 /* pie: grupos como fichas */
@@ -550,7 +553,8 @@ body:has(#es-cuerpo) #picture_legend{display:none!important}
 #es-recp{height:auto!important;padding:7px 10px!important}
 #es-esta{display:flex;gap:8px;margin:10px 6px 0!important;width:auto!important}
 #es-esta p.page-bottom{flex:1;float:none!important;width:auto!important;height:auto!important;margin:0!important;padding:9px 6px!important;text-align:center}
-#es-leye{width:auto!important;margin:10px 6px 0!important}
+#es-recp{width:auto!important;margin-left:0!important;margin-right:0!important}
+#es-leye{overflow:visible!important;width:auto!important;margin:10px 6px 0!important}
 #es-leye{display:grid!important;grid-template-columns:repeat(5,1fr);gap:8px;border:0!important;padding:0!important;height:auto!important}
 #es-leye #leye-tit{display:none}
 #es-leye>div[id^=ley]:not(#leye-tit){--g:#a7a1b6;float:none!important;width:auto!important;height:auto!important;margin:0!important;padding:0!important;border:1px solid var(--ln)!important;border-radius:6px;background:linear-gradient(160deg,color-mix(in srgb,var(--g) 26%,transparent),transparent 75%),var(--n2)!important;transition:transform .2s}
