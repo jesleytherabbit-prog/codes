@@ -529,7 +529,7 @@ li.row:hover a.forumtitle::before{opacity:.7}
 .forums li.row:has(a.forumtitle[href*="/f12-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-hogwarts.webp")}
 .forums li.row:has(a.forumtitle[href*="/f21-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-personaje.webp")}
 .forums li.row:has(a.forumtitle[href*="/f24-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-tramas.webp")}
-.forums li.row:has(a.forumtitle[href*="/f39-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-trama.webp")}
+.forums li.row:has(a.forumtitle[href*="/f39-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-trama.webp");--py:0%}
 .forums li.row:has(a.forumtitle[href*="/f56-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-retos.webp")}
 .forums li.row:has(a.forumtitle[href*="/f70-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-aldea.webp");--py:60%}
 .forums li.row:has(a.forumtitle[href*="/f71-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-bastion.webp");--py:4%}
