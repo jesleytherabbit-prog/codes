@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.1.4
+@version      3.1.5
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
@@ -756,6 +756,33 @@ body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(
 #blackestnight .bnboton #bnbot{background:none!important;color:var(--ac)!important}
 #blackestnight .bnboton.bnboton:hover{background-color:var(--n3)!important;box-shadow:inset 0 0 0 1px var(--ac)!important}
 #blackestnight .bnboton:hover #bnbot{color:var(--cr)!important}
+
+/* ===== RESTO DEL FORO: panel de usuario, mensajes, tablas, calendario, búsquedas ===== */
+#phpbb input:is([type=checkbox],[type=radio]){accent-color:#b49768;color-scheme:dark}
+#phpbb #cp-main :is(h1,h1 a){font-family:var(--tit)!important;color:var(--cr)!important}
+#phpbb #cp-main,#phpbb #cp-main .panel,#phpbb dl.details :is(dt,dd),#phpbb dl.faq dt,#phpbb fieldset :is(dt,dd,label),#phpbb fieldset dl:hover dt label,#phpbb .copyright{color:var(--tx)!important}
+#phpbb #cp-main .panel{background:var(--n1)!important}
+#phpbb #cp-main .panel li.header :is(dt,dd){color:var(--mu)!important}
+/* pestañas */
+#phpbb #tabs a{background:var(--n2)!important;margin:0 5px 5px 0!important;padding:0!important;border:0!important;border-radius:7px;box-shadow:inset 0 0 0 1px var(--ln)}
+#phpbb #tabs a span{display:block;float:none!important;background:none!important;padding:8px 13px!important;font:600 13px/1.3 var(--ui)!important;color:var(--tx)!important}
+#phpbb #tabs a:hover{background:var(--n3)!important}
+#phpbb #tabs .activetab a{background:var(--ac)!important;box-shadow:none}
+#phpbb #tabs .activetab a span,#phpbb #tabs .activetab a:hover span{color:#141726!important}
+#phpbb #tabs{height:auto!important;overflow:visible!important}
+#phpbb #tabs::after{content:"";display:block;clear:both}
+/* tablas */
+#phpbb table:is(.table1,.forumline){background:var(--n1)!important;border-radius:8px;font-family:var(--ui)}
+#phpbb table.table1 :is(thead,tbody) th,#phpbb table.forumline th{background:var(--n0)!important;border-color:var(--ln)!important;padding:10px 9px!important;font:700 12.5px/1.3 var(--ui)!important;color:var(--ac)!important;text-transform:none!important}
+#phpbb table.table1 tbody tr{border-color:var(--ln)!important;background:none!important}
+#phpbb #main-content table:is(.table1,.forumline) td{border-color:var(--ln)!important;color:var(--mu)!important}
+#phpbb #main :is(.row1,.row2,.row3),#phpbb :is(.memberlist_row_1,.chatbox_row_1,.chatbox_row_2,.chatbox_row_3){background:var(--n1)!important}
+#phpbb #main table tbody tr:nth-child(even)>:is(.row1,.row2,.row3),#phpbb #main table.table1 tbody tr:nth-child(even)>td{background:rgba(48,53,79,.38)!important}
+#phpbb #main table:is(.table1,.forumline) tbody tr:hover>td{background:var(--n3)!important}
+/* cajas sueltas */
+#phpbb :is(#profile-advanced-details .message-header,#calendar ul,#mini-calendar ul,.chatbox,#chatbox_header,.chatbox .forabg,#chatbox_members .member-title,#chatbox_channels .member-title,#chatbox_contextmenu,#chatbox_contextmenu p,#login_popup,#like_popup,#inactive_popup,#push-answer,.blog_cal-border,.resizebox,.fb_or,.module-advert,.AD_Thumb,.AD_ListDesc li,.AD_ListOptions li,.AD_SearchBox,.AD_PreviewContent,.filter_ads,.EV_ListOptions li,.EV_ListMonth,.EV_ListMonth span,.EV_Item,.container-imgs-list,#footer_widgets,.activity-feed,.attachbox,#sceditor_smilies,#smiley-box,.smile-status-box,#smiley-box-wysiwyg,.fa_like_list,.fa_dislike_list,.option_voters_list,.jqmWindow){background-color:var(--n2)!important;border-color:var(--ln)!important;color:var(--tx)!important}
+#phpbb :is(#calendar ul,#mini-calendar ul,#calendar .hover-td,#mini-calendar .hover-td,.gallery,.gallery-avatar,#chatbox_contextmenu p):hover{background-color:var(--n3)!important}
+#phpbb :is(.EV_MainInfosTitle,.AD_NbPhoto,.AD_StatusLabel,.topic-card .description){color:var(--mu)!important}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
