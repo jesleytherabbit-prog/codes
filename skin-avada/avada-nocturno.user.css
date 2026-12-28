@@ -411,8 +411,7 @@ body#phpbb:has(#page-header)::after{content:"";position:absolute;inset:0 0 auto 
 @keyframes nieve{to{background-position:640px 1280px,-500px 1000px}}
 @media(prefers-reduced-motion:reduce){body#phpbb::after{animation:none!important}}
 #wrap{width:var(--w)!important;box-sizing:border-box;padding-left:92px!important}
-#page-header{margin-left:-87px}
-#logo{height:520px!important;background:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nombre.webp") center bottom/min(840px,92%) auto no-repeat!important}
+#logo{margin-left:-87px!important;height:520px!important;background:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nombre.webp") center bottom/min(840px,92%) auto no-repeat!important}
 
 /* riel de navegación */
 #page-header .navbar{position:fixed;z-index:60;box-sizing:border-box;left:max(4px,calc(50% - var(--w)/2));top:40px;bottom:14px;height:fit-content;margin:auto 0!important;width:78px;padding:10px 0!important;border-radius:14px!important;background:rgba(18,21,36,.82)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
@@ -446,7 +445,7 @@ body:has(.post) #left>*:not(#rep-mail-bar):not(a){display:none!important}
 /* portada: tablón */
 .panel.introduction{position:relative;margin:64px 0 26px!important;padding:26px 24px 20px 244px!important;border-radius:4px 16px 16px 4px!important;overflow:visible!important}
 .panel.introduction::before{content:"";position:absolute;left:18px;top:-34px;bottom:18px;width:200px;border-radius:100px 100px 4px 4px;background:linear-gradient(transparent 55%,rgba(30,34,54,.9)),url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/tarjeta.webp") 30% 0/cover;box-shadow:0 0 0 1px var(--aro),0 24px 40px -18px #000}
-.panel.introduction::after{content:"";position:absolute;left:-26px;top:78px;width:270px;aspect-ratio:560/341;background:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/lechuza.webp") center/contain no-repeat;filter:drop-shadow(0 14px 14px rgba(8,10,20,.55));pointer-events:none}
+.panel.introduction::after{content:"";position:absolute;left:2px;top:84px;width:238px;aspect-ratio:560/341;background:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/lechuza.webp") center/contain no-repeat;filter:drop-shadow(0 14px 14px rgba(8,10,20,.55));pointer-events:none}
 .mes-txt{margin:0!important}
 .mes-txt>center:has(img[src*="WpIBpyI"]){text-align:left;line-height:1}
 .mes-txt>center:has(img[src*="WpIBpyI"])::before{content:"Tablón de anuncios";display:block;font:italic 400 46px/1 var(--tit);color:var(--cr);margin-bottom:6px}
@@ -466,6 +465,10 @@ body:has(.post) #left>*:not(#rep-mail-bar):not(a){display:none!important}
 #blackestnight #h1+br{display:none}
 #blackestnight #h3{position:static!important;width:auto!important;margin-top:4px!important;font:11.5px/1.4 var(--ui)!important;text-transform:none!important;color:var(--mu)!important}
 #blackestnight span[style*="937449"]{color:var(--ac)!important}
+
+#blackestnight .box1 #bnder{max-height:none}
+#blackestnight #bnd span[style*="font-size: 10px"]{filter:brightness(2.1) saturate(.55);font-size:12px!important}
+#left>div[class=""] *,#left>div:not([class]) div[style*="font-size"],#left>div:not([class]) span[style*="font-size"]{font-size:13px!important}
 
 /* secciones del índice */
 body:has(#es-cuerpo) #main-content .forabg{counter-increment:cat;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;margin:0 0 34px;overflow:visible}
@@ -501,10 +504,16 @@ ul.topiclist.forums::before,ul.topiclist.forums::after{display:none!important}
 a.forumtitle{font:italic 400 27px/1.1 var(--tit)!important;margin-bottom:4px!important}
 a.forumtitle::before{position:absolute;z-index:-1;right:10px;top:-26px;font:italic 400 210px/1 var(--tit);color:transparent;background:linear-gradient(var(--c),transparent 92%);-webkit-background-clip:text;background-clip:text;opacity:.42;padding:0 14px 0 20px;transition:opacity .3s}
 li.row:hover a.forumtitle::before{opacity:.7}
-.forums dd.lastpost{align-self:end;padding:9px 0 0!important;border-top:1px solid var(--ln)!important;grid-column:1;font-size:13px!important;line-height:1.45!important}
+.forums dd.lastpost{grid-row:2;align-self:end;padding:0!important;text-align:left!important;grid-column:1;font-size:13px!important;line-height:1.45!important}
 .forums dd.lastpost br:first-of-type{display:none}
 .forums dd.lastpost>span>a:first-child{display:block;font:italic 400 17px/1.3 var(--tit);color:var(--cr);text-decoration:none}
-.forums dd.topics,.forums dd.posts{align-self:end;text-align:right!important;font:12.5px/1.45 var(--ui)!important;color:var(--mu)!important}
+.forums dd.topics,.forums dd.posts{grid-row:2;align-self:end;text-align:right!important;font:12.5px/1.45 var(--ui)!important;color:var(--mu)!important}
+
+.forums dd.lastpost *{text-align:left!important}
+.forums dd.lastpost br:last-of-type~strong::before{content:""}
+.forums dd.lastpost .last-post-icon{display:inline!important}
+.forums dd.lastpost .last-post-icon img{display:none}
+.forums dd.lastpost .last-post-icon::after{content:"\2192";font:700 14px var(--ui)}
 
 /* arte de cada sección */
 .forums li.row:has(a.forumtitle[href*="/f2-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-admin.webp")}
@@ -561,8 +570,7 @@ img[src*="Q6Nsezd"]{height:34px!important;background-image:url("data:image/svg+x
 @media (max-width:1000px){
 :root{--w:96vw}
 #wrap{padding-left:5px!important}
-#page-header{margin-left:0}
-#logo{height:430px!important}
+#logo{height:430px!important;margin-left:0!important}
 body#phpbb:has(#page-header)::before{height:500px;background-size:auto 500px}
 #page-header .navbar{position:relative;inset:auto;width:auto;margin:10px 0!important;padding:4px!important}
 #page-header div.navbar ul.linklist.navlinks{flex-direction:row;flex-wrap:wrap;justify-content:center}
