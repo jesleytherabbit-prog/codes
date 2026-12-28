@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.1.5
+@version      3.1.6
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
@@ -783,6 +783,24 @@ body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(
 #phpbb :is(#profile-advanced-details .message-header,#calendar ul,#mini-calendar ul,.chatbox,#chatbox_header,.chatbox .forabg,#chatbox_members .member-title,#chatbox_channels .member-title,#chatbox_contextmenu,#chatbox_contextmenu p,#login_popup,#like_popup,#inactive_popup,#push-answer,.blog_cal-border,.resizebox,.fb_or,.module-advert,.AD_Thumb,.AD_ListDesc li,.AD_ListOptions li,.AD_SearchBox,.AD_PreviewContent,.filter_ads,.EV_ListOptions li,.EV_ListMonth,.EV_ListMonth span,.EV_Item,.container-imgs-list,#footer_widgets,.activity-feed,.attachbox,#sceditor_smilies,#smiley-box,.smile-status-box,#smiley-box-wysiwyg,.fa_like_list,.fa_dislike_list,.option_voters_list,.jqmWindow){background-color:var(--n2)!important;border-color:var(--ln)!important;color:var(--tx)!important}
 #phpbb :is(#calendar ul,#mini-calendar ul,#calendar .hover-td,#mini-calendar .hover-td,.gallery,.gallery-avatar,#chatbox_contextmenu p):hover{background-color:var(--n3)!important}
 #phpbb :is(.EV_MainInfosTitle,.AD_NbPhoto,.AD_StatusLabel,.topic-card .description){color:var(--mu)!important}
+
+/* ===== LECHUZAS (mensajes privados) Y CAJA DE EMOTICONOS ===== */
+#phpbb #main img:is([alt="Bandeja de Entrada"],[title="Bandeja de Entrada"],[alt="Elementos Enviados"],[title="Elementos Enviados"],[alt="Bandeja de envío"],[title="Bandeja de envío"],[alt="Elementos Guardados"],[title="Elementos Guardados"]){box-sizing:border-box;width:34px!important;height:34px!important;object-position:-999px;border-radius:7px;background:var(--n2) center/60% no-repeat;box-shadow:0 0 0 1px var(--aro);vertical-align:middle}
+#phpbb #main img:is([alt="Bandeja de Entrada"],[title="Bandeja de Entrada"]){background-image:var(--i-envelope)}
+#phpbb #main img:is([alt="Elementos Enviados"],[title="Elementos Enviados"]){background-image:var(--i-owl)}
+#phpbb #main img:is([alt="Bandeja de envío"],[title="Bandeja de envío"]){background-image:var(--i-hourglass)}
+#phpbb #main img:is([alt="Elementos Guardados"],[title="Elementos Guardados"]){background-image:var(--i-locked-chest)}
+#phpbb #main a[href*="folder="]:hover img{background-color:var(--n3);box-shadow:0 0 0 1px var(--ac)}
+#phpbb #main a[href$="privmsg?mode=post"]:has(>img){display:inline-flex!important;width:auto!important;height:auto!important;margin:4px 0 8px;padding:8px 18px;border-radius:999px;background:var(--oro);font:700 15px/1.2 var(--ui);color:#141726!important;text-decoration:none!important}
+#phpbb #main a[href$="privmsg?mode=post"]:has(>img):hover{background:var(--ac)}
+#phpbb #main a[href$="privmsg?mode=post"]>img{display:none!important}
+#phpbb #main a[href$="privmsg?mode=post"]:has(>img)::after{content:"Nueva lechuza"}
+#phpbb #main .panel:not(.introduction)>.inner{padding-top:7px;padding-bottom:7px}
+#phpbb :is(#smiley-box,.smile-status-box,#smiley-box-wysiwyg){background:none!important}
+#phpbb :is(#smiley-box,.smile-status-box,#smiley-box-wysiwyg) iframe{border-radius:8px;background:var(--n1)!important;box-shadow:0 0 0 1px var(--ln)}
+/* la ventanita de emoticonos es una página aparte dentro del editor */
+html>body:not(#phpbb):not(#mpage-body-modern){background:var(--n1)!important;color:var(--tx)!important;font-family:var(--ui)}
+body:not(#phpbb):not(#mpage-body-modern) :is(table,tr,td,.row1,.row2,.row3,.panel,#smiley-box,.smile-status-box){background:none!important;border-color:var(--ln)!important}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
