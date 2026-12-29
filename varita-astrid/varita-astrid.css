@@ -1,0 +1,41 @@
+/* ===== La Varita de Astrid · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,600&family=Source+Serif+4:wght@600&family=Noto+Sans+Runic&display=swap');
+
+.vas{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;
+  font-family:'Bodoni Moda',Didot,Georgia,serif;font-weight:600}
+.vas *{box-sizing:border-box}
+
+/* --- la tirita --- */
+.vas>summary{display:flex;align-items:center;gap:12px;height:36px;padding:0 12px;cursor:pointer;list-style:none;user-select:none;
+  color:#f1ede5;font-size:18px;border:1px solid #b09a72;border-radius:2px;
+  background:linear-gradient(90deg,#0e1922,#22405a 50%,#0e1922)}
+.vas>summary::-webkit-details-marker{display:none}
+.vas>summary::marker{content:""}
+.vas>summary::before{content:"\16C5\16CB\16CF\16B1\16C1\16A6";flex:none;font:400 15px/1 'Noto Sans Runic',serif;letter-spacing:.12em;color:#d8c49b}
+.vas>summary::after{content:"abrir";margin-left:auto;font:600 13px/1 'Source Serif 4',Georgia,serif;color:#9fd0f5}
+.vas[open]>summary::after{content:"cerrar"}
+.vas>summary:hover{border-color:#d8c49b;color:#fff}
+.vas>summary:focus-visible{outline:2px solid #9fd0f5;outline-offset:2px}
+.vas[open]>summary{border-radius:2px 2px 0 0;border-bottom-color:#0e1922}
+.vas>br{display:none}
+
+/* --- el cofre abierto --- */
+.vas a.vase{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;border-radius:0 0 2px 2px;
+  text-decoration:none!important;background:#0e1922 url(caja.webp) 0 0/100% 100%}
+.vase br{display:none}
+.vase b,.vase i,.vase u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* varita: tira de 48 vistas renderizadas en Blender */
+.vase i{left:4.5%;top:41%;width:91%;aspect-ratio:900/72;background:url(giro.webp) 0 0/100% 4800%;transform:rotate(-7deg);
+  animation:vasGiro 6s steps(48,jump-none) infinite;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+@keyframes vasGiro{from{background-position:0 0}to{background-position:0 100%}}
+
+/* escudo de escamas del hocicorto al pasar el mouse */
+.vase b{inset:-6% 0;background:url(escudo.webp) center/contain no-repeat;opacity:0;transform:scale(.3);
+  transition:transform .8s cubic-bezier(.2,1.3,.4,1),opacity .3s}
+.vase:hover b,.vase:focus-visible b{opacity:1;transform:none}
+
+.vase u{right:22px;bottom:22px;padding:6px 10px;border-radius:2px;font:600 13px/1 'Source Serif 4',Georgia,serif;color:#f1ede5;background:rgba(14,25,34,.9)}
+.vase:hover u{background:#22506f}
+@media (prefers-reduced-motion:reduce){.vase i{animation:none}.vase *{transition:none!important}}
