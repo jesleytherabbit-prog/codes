@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.1.8
+@version      3.1.9
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
@@ -835,6 +835,26 @@ html:has(>body:not(#phpbb):not(#mpage-body-modern)){background:var(--n1)!importa
 #phpbb :is(#followBtn,.followBtn):hover{background:var(--n2)!important;color:var(--cr)!important}
 #phpbb :is(#followBtn,.followBtn)::before{margin-right:7px!important;filter:invert(84%) sepia(18%) saturate(700%) hue-rotate(356deg)}
 #phpbb .follower-card{padding:8px;border-radius:8px;background:var(--n2)}
+
+/* ===== PLANTILLAS DEL FORO (scaja y familia). Sin !important: si alguien puso colores a mano en su post, ganan los suyos ===== */
+#phpbb .scaja{background-color:var(--n1);border-left:3px solid var(--aro);border-right:3px solid var(--aro);color:var(--tx);font-family:var(--ui);line-height:1.6}
+#phpbb :is(.scaja-content,.scaja-resumen){background-color:var(--n2);border-left:4px solid var(--aro);color:var(--tx);text-shadow:none;border-radius:14px}
+#phpbb .scaja-resumen{background-color:var(--n0);border-left-color:var(--oro)}
+#phpbb :is(.scaja-title,.scaja-subtitle,.scaja-subtitulo,.scaja-form,.scaja-content em){color:var(--ac);text-shadow:none}
+#phpbb .scaja-credit{background-color:var(--n0);border:1px solid var(--ln);color:var(--mu);text-shadow:none;font-family:var(--ui)}
+#phpbb .scaja-avisos{background-color:var(--n0);border:1px solid var(--G);color:var(--G);text-shadow:none}
+#phpbb .contenedor{background-color:var(--n1)}
+#phpbb .tituloa{background-color:var(--n0);color:var(--ac)}
+#phpbb :is(.contenidoa,.capitulo1,.capitulos,.contento,.tabregistros){background-color:var(--n1);border-color:var(--ln);outline-color:transparent;color:var(--tx);font-family:var(--ui)}
+#phpbb :is(.capitulo1,.capitulos,.contento,.tabregistros){font-size:13px;line-height:1.55}
+#phpbb .anuncio{background:var(--n2);border-bottom-color:var(--n0);color:var(--tx);opacity:1;font-family:var(--ui);font-size:13px}
+#phpbb .botoncito{background-color:var(--n2);color:var(--ac)}
+#phpbb .botoncito:hover{background-color:var(--n3)}
+#phpbb ul.tabs li a{background:var(--n2);color:var(--tx);opacity:1}
+#phpbb ul.tabs li a:hover{background:var(--n3);color:var(--ac)}
+#phpbb .formdesc{background-color:var(--n2);text-shadow:none}
+#phpbb .formdesc a{color:var(--ac)}
+#phpbb .postbody .topic-title,#phpbb .postbody .topic-title a{text-shadow:none!important}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */

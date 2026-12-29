@@ -375,3 +375,22 @@ html,body#mpage-body-modern{background:#151829!important;color:var(--tx)!importa
 #mpage-body-modern:has(.forum-header) #header h1.mobile_title_content{margin-left:0!important;font-size:0!important}
 #mpage-body-modern #page-desc .page-desc-content *{width:auto!important;max-width:100%!important;height:auto!important;white-space:normal!important}
 #mpage-body-modern #page-desc br{display:none}
+
+/* ===== PLANTILLAS DEL FORO (scaja y familia). Sin !important: si alguien puso colores a mano en su post, ganan los suyos ===== */
+#mpage-body-modern .scaja{background-color:var(--n1);border-left:3px solid var(--aro);border-right:3px solid var(--aro);color:var(--tx);font-family:var(--ui);line-height:1.6}
+#mpage-body-modern :is(.scaja-content,.scaja-resumen){background-color:var(--n2);border-left:4px solid var(--aro);color:var(--tx);text-shadow:none;border-radius:14px}
+#mpage-body-modern .scaja-resumen{background-color:var(--n0);border-left-color:var(--oro)}
+#mpage-body-modern :is(.scaja-title,.scaja-subtitle,.scaja-subtitulo,.scaja-form,.scaja-content em){color:var(--ac);text-shadow:none}
+#mpage-body-modern .scaja-credit{background-color:var(--n0);border:1px solid var(--ln);color:var(--mu);text-shadow:none;font-family:var(--ui)}
+#mpage-body-modern .scaja-avisos{background-color:var(--n0);border:1px solid var(--G);color:var(--G);text-shadow:none}
+#mpage-body-modern .contenedor{background-color:var(--n1)}
+#mpage-body-modern .tituloa{background-color:var(--n0);color:var(--ac)}
+#mpage-body-modern :is(.contenidoa,.capitulo1,.capitulos,.contento,.tabregistros){background-color:var(--n1);border-color:var(--ln);outline-color:transparent;color:var(--tx);font-family:var(--ui)}
+#mpage-body-modern :is(.capitulo1,.capitulos,.contento,.tabregistros){font-size:13px;line-height:1.55}
+#mpage-body-modern .anuncio{background:var(--n2);border-bottom-color:var(--n0);color:var(--tx);opacity:1;font-family:var(--ui);font-size:13px}
+#mpage-body-modern .botoncito{background-color:var(--n2);color:var(--ac)}
+#mpage-body-modern .botoncito:hover{background-color:var(--n3)}
+#mpage-body-modern .post-content ul.tabs li a{background:var(--n2);color:var(--tx);opacity:1}
+#mpage-body-modern .post-content ul.tabs li a:hover{background:var(--n3);color:var(--ac)}
+#mpage-body-modern .formdesc{background-color:var(--n2);text-shadow:none}
+#mpage-body-modern .formdesc a{color:var(--ac)}
