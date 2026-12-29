@@ -823,7 +823,8 @@ html:has(>body:not(#phpbb):not(#mpage-body-modern)){background:var(--n1)!importa
 #phpbb #profile-advanced-right .module :is(dt,dd,p,div,span:not(.usr_grp_clr)){color:var(--mu)}
 #phpbb #profile-advanced-right .module :is(h3,.h3){background:none!important;color:var(--ac)!important}
 #phpbb #profile-advanced-right .module img{border-radius:8px}
-#phpbb :is(#profile-advanced-left,#profile-advanced-layout,#main) :is(h1,h2,h3,.h3){color:var(--cr)}
+#phpbb #profile-advanced-left :is(h1,h2){font-family:var(--tit);color:var(--cr)!important}
+#phpbb #profile-advanced-left{margin-right:312px}
 #phpbb #main .panel:not(.introduction)>.inner{display:flow-root}
 #phpbb #profile-tab-field-profil div.separator{border-color:var(--ln)!important}
 #phpbb #profile-tab-field-profil dl dt{color:var(--mu)!important}
