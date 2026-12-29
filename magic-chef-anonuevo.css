@@ -1,0 +1,54 @@
+/* =========================================================
+   MAGIC CHEF · Año Nuevo
+   Se importa después de magic-chef-prologo.css y magic-chef-turnos.css
+   en los posts de turno de Año Nuevo, en lugar de magic-chef-navidad.css. Solo decora: no cambia el texto.
+   ========================================================= */
+
+/* Guirnalda con relojes arriba y confeti abajo */
+.mcz .mcz-page { padding-top: 82px; padding-bottom: 56px; }
+.mcz .mcz-page::before {
+  content: "";
+  position: absolute;
+  top: -6px; left: -10px; right: -10px;
+  height: 84px;
+  background: url('https://jesleytherabbit-prog.github.io/magic-chef/anonuevo/guirnalda-tira.png') center top / auto 84px repeat-x;
+  pointer-events: none;
+  z-index: 2;
+}
+.mcz .mcz-page::after {
+  content: "";
+  position: absolute;
+  bottom: -4px; left: 0; right: 0;
+  height: 32px;
+  background: url('https://jesleytherabbit-prog.github.io/magic-chef/anonuevo/confeti-tira.png') left bottom / auto 32px repeat-x;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Los destellos dorados se vuelven fuegos artificiales */
+.mcz .mcz-spark {
+  width: 26px; height: 26px;
+  background: url('https://jesleytherabbit-prog.github.io/magic-chef/anonuevo/destello.png') center / contain no-repeat;
+}
+.mcz .mcz-s2, .mcz .mcz-s5 { background-image: url('https://jesleytherabbit-prog.github.io/magic-chef/anonuevo/fuego-oro.png'); }
+.mcz .mcz-s3, .mcz .mcz-s6 { background-image: url('https://jesleytherabbit-prog.github.io/magic-chef/anonuevo/fuego-bordo.png'); }
+
+/* Un brindis en la esquina de cada caja de reglas */
+.mcz .mct-box::after {
+  content: "";
+  position: absolute;
+  top: -26px; right: 12px;
+  width: 40px; height: 44px;
+  background: url('https://jesleytherabbit-prog.github.io/magic-chef/anonuevo/copas.png') center / contain no-repeat;
+  pointer-events: none;
+}
+
+/* Línea de la cabecera en azul medianoche */
+.mcz .mcz-mast { border-bottom-color: #2B355C; }
+.mcz .mcz-mast-rule { border-bottom-color: #2B355C; }
+
+@media (max-width: 600px) {
+  .mcz .mcz-page { padding-top: 62px; padding-bottom: 44px; }
+  .mcz .mcz-page::before { height: 60px; background-size: auto 60px; }
+  .mcz .mcz-page::after { height: 24px; background-size: auto 24px; }
+}
