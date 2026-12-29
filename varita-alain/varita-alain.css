@@ -1,0 +1,48 @@
+/* ===== La Varita de Alain · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@600&family=Cormorant+Garamond:wght@700&family=UnifrakturMaguntia&display=swap');
+
+.vab{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;
+  font-family:Cinzel,Georgia,serif;font-weight:600}
+.vab *{box-sizing:border-box}
+
+/* --- la tirita --- */
+.vab>summary{display:flex;align-items:center;gap:10px;height:36px;padding:0 12px;cursor:pointer;list-style:none;user-select:none;
+  color:#f0e8db;font-size:16px;border:1px solid #b9975b;border-radius:4px;
+  background:linear-gradient(90deg,#1c0d10,#5a1a25 50%,#1c0d10)}
+.vab>summary::-webkit-details-marker{display:none}
+.vab>summary::marker{content:""}
+.vab>summary::before{content:"A";flex:none;font:400 24px/1 UnifrakturMaguntia,'Cormorant Garamond',serif;color:#e2bd6e}
+.vab>summary::after{content:"abrir";margin-left:auto;font:700 15px/1 'Cormorant Garamond',Georgia,serif;color:#e2bd6e}
+.vab[open]>summary::after{content:"cerrar"}
+.vab>summary:hover{border-color:#e2bd6e;color:#fff}
+.vab>summary:focus-visible{outline:2px solid #e2bd6e;outline-offset:2px}
+.vab[open]>summary{border-radius:4px 4px 0 0;border-bottom-color:#1c0d10}
+.vab>br{display:none}
+
+/* --- la caja abierta --- */
+.vab a.vae{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;border-radius:0 0 4px 4px;
+  text-decoration:none!important;background:#150b0e url(caja.webp) 0 0/100% 100%}
+.vae br{display:none}
+.vae b,.vae i,.vae u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* varita: tira de 48 vistas renderizadas en Blender */
+.vae i{left:4.5%;top:42%;width:91%;aspect-ratio:900/64;background:url(giro.webp) 0 0/100% 4800%;transform:rotate(-7deg);
+  animation:vabGiro 6s steps(48,jump-none) infinite;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+@keyframes vabGiro{from{background-position:0 0}to{background-position:0 100%}}
+.vae:hover i,.vae:focus-visible i{transform:translateY(60%) rotate(-5deg) scale(1.02)}
+
+/* plumas que se abren como alas al pasar el mouse */
+.vae b{left:50%;top:57%;width:var(--t);aspect-ratio:844/164;background:url(pluma.webp) 0 0/100% 100%;transform-origin:0 78.7%;
+  opacity:0;transform:var(--m) rotate(30deg) scale(.1);transition:transform .7s cubic-bezier(.25,1.25,.4,1),opacity .25s}
+.vae b:nth-of-type(-n+4){--m:translateX(2px)}
+.vae b:nth-of-type(n+5){--m:translateX(-2px) scaleX(-1)}
+.vae b:nth-of-type(4n+1){--t:23%;--r:-2deg}
+.vae b:nth-of-type(4n+2){--t:27%;--r:-17deg;transition-delay:.07s}
+.vae b:nth-of-type(4n+3){--t:28%;--r:-33deg;transition-delay:.14s}
+.vae b:nth-of-type(4n+4){--t:25%;--r:-51deg;transition-delay:.21s}
+.vae:hover b,.vae:focus-visible b{opacity:1;transform:var(--m) rotate(var(--r))}
+
+.vae u{right:20px;bottom:20px;padding:6px 10px;border-radius:3px;font:700 15px/1 'Cormorant Garamond',Georgia,serif;color:#f0e8db;background:rgba(21,11,14,.88)}
+.vae:hover u{background:#6a1f2e}
+@media (prefers-reduced-motion:reduce){.vae i{animation:none}.vae *{transition:none!important}}
