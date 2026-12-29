@@ -1,0 +1,42 @@
+/* ===== La Varita de Woojin · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Stardos+Stencil:wght@700&family=Kalam&display=swap');
+
+.vwj{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;
+  font-family:'Stardos Stencil',Impact,sans-serif;font-weight:700}
+.vwj *{box-sizing:border-box}
+
+/* --- la tirita: lona del cuaderno con costura --- */
+.vwj>summary{position:relative;display:flex;align-items:center;gap:10px;height:36px;padding:0 14px;cursor:pointer;list-style:none;user-select:none;
+  color:#efe4cc;font-size:18px;border:1px solid #2a1a0e;border-radius:4px;
+  background:repeating-linear-gradient(0deg,rgba(255,255,255,.04) 0 1px,transparent 1px 3px),repeating-linear-gradient(90deg,rgba(0,0,0,.09) 0 1px,transparent 1px 3px),#4d5440}
+.vwj>summary::-webkit-details-marker{display:none}
+.vwj>summary::marker{content:""}
+.vwj>summary::before{content:"";position:absolute;inset:3px;border:1.5px dashed rgba(233,220,185,.42);border-radius:3px;pointer-events:none}
+.vwj>summary::after{content:"abrir";margin-left:auto;padding:3px 9px 1px;font:400 14px/1.2 Kalam,cursive;color:#3d3a34;background:#e8dab4;transform:rotate(-2deg)}
+.vwj[open]>summary::after{content:"cerrar"}
+.vwj>summary:hover{color:#fff}
+.vwj>summary:focus-visible{outline:2px solid #d9be7c;outline-offset:2px}
+.vwj[open]>summary{border-radius:4px 4px 0 0}
+.vwj>br{display:none}
+
+/* --- el arcón abierto --- */
+.vwj a.vwe{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;border-radius:0 0 4px 4px;
+  text-decoration:none!important;background:#2a1a0e url(caja.webp) 0 0/100% 100%}
+.vwe br{display:none}
+.vwe b,.vwe i,.vwe u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* varita: tira de 48 vistas renderizadas en Blender */
+.vwe i{left:3%;top:40%;width:94%;aspect-ratio:900/68;background:url(giro.webp) 0 0/100% 4800%;transform:rotate(-7deg);
+  animation:vwGiro 6s steps(48,jump-none) infinite;transition:transform .8s cubic-bezier(.3,1.2,.5,1)}
+@keyframes vwGiro{from{background-position:0 0}to{background-position:0 100%}}
+.vwe:hover i,.vwe:focus-visible i{transform:translateY(120%) rotate(-3deg)}
+
+/* el tigre se asoma al pasar el mouse */
+.vwe b{left:30%;top:9%;width:52%;aspect-ratio:900/686;background:url(tigre.webp) 0 0/100% 100%;clip-path:inset(0 0 17% 0);transform:translateY(125%);
+  transition:transform .9s cubic-bezier(.3,1.15,.4,1)}
+.vwe:hover b,.vwe:focus-visible b{transform:none}
+
+.vwe u{right:22px;bottom:22px;padding:5px 10px 3px;font:400 15px/1.2 Kalam,cursive;color:#3d3a34;background:#e8dab4}
+.vwe:hover u{background:#d9be7c}
+@media (prefers-reduced-motion:reduce){.vwe i{animation:none}.vwe *{transition:none!important}}
