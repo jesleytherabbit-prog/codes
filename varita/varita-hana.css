@@ -1,0 +1,47 @@
+/* ===== La Varita de Hana · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&display=swap');
+
+.vhn{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;
+  font-family:'Gowun Batang',Georgia,serif;font-weight:700}
+.vhn *{box-sizing:border-box}
+
+/* --- la tirita --- */
+.vhn>summary{display:flex;align-items:center;gap:10px;height:36px;padding:0 12px;cursor:pointer;list-style:none;user-select:none;
+  color:#f4e6f6;font-size:17px;border:1px solid #c9973f;border-radius:5px;
+  background:linear-gradient(90deg,#170a1f,#3a1a52 50%,#170a1f)}
+.vhn>summary::-webkit-details-marker{display:none}
+.vhn>summary::marker{content:""}
+.vhn>summary::before{content:"\D558\B098";flex:none;padding:4px 5px;border-radius:3px;font-size:12px;line-height:1;color:#f6e2c0;background:#a3231a}
+.vhn>summary::after{content:"abrir";margin-left:auto;font-size:13px;color:#f2b92c}
+.vhn[open]>summary::after{content:"cerrar"}
+.vhn>summary:hover{border-color:#f6d48a;color:#fff}
+.vhn>summary:focus-visible{outline:2px solid #f2b92c;outline-offset:2px}
+.vhn[open]>summary{border-radius:5px 5px 0 0;border-bottom-color:#170a1f}
+.vhn>br{display:none}
+
+/* --- la caja abierta --- */
+.vhn a.vhe{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;border-radius:0 0 5px 5px;
+  text-decoration:none!important;background:#170a1f url(caja.webp) 0 0/100% 100%}
+.vhe br{display:none}
+.vhe b,.vhe i,.vhe u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* sombra y varita: tira de 48 vistas renderizadas en Blender */
+.vhe i{left:4.5%;top:41%;width:91%;aspect-ratio:900/76;background:url(giro.webp) 0 0/100% 4800%;transform:rotate(-7deg);
+  animation:vhGiro 6s steps(48,jump-none) infinite;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+@keyframes vhGiro{from{background-position:0 0}to{background-position:0 100%}}
+.vhe:hover i,.vhe:focus-visible i{transform:translateY(-14%) rotate(-9deg) scale(1.03)}
+
+/* mugunghwas que brotan al pasar el mouse */
+.vhe b{width:var(--t);aspect-ratio:1;margin:calc(var(--t)/-2) 0 0 calc(var(--t)/-2);background:url(flor.webp) center/contain no-repeat;
+  opacity:0;transform:scale(0) rotate(-140deg);transition:transform .7s cubic-bezier(.2,1.6,.4,1),opacity .2s}
+.vhe b:nth-of-type(1){left:50%;top:45%;--t:46px;transition-delay:.05s}
+.vhe b:nth-of-type(2){left:58%;top:47%;--t:40px;transition-delay:.13s}
+.vhe b:nth-of-type(3){left:66%;top:37%;--t:44px;transition-delay:.21s}
+.vhe b:nth-of-type(4){left:75%;top:39%;--t:36px;transition-delay:.29s}
+.vhe b:nth-of-type(5){left:84%;top:29%;--t:32px;transition-delay:.37s}
+.vhe:hover b,.vhe:focus-visible b{opacity:1;transform:none}
+
+.vhe u{right:20px;bottom:20px;padding:6px 10px;border-radius:3px;font-size:13px;line-height:1;color:#f4e6f6;background:rgba(23,10,31,.86)}
+.vhe:hover u{background:#a3231a}
+@media (prefers-reduced-motion:reduce){.vhe i{animation:none}.vhe *{transition:none!important}}
