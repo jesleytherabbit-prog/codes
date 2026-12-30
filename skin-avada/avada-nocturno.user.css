@@ -1,7 +1,7 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.1.9
+@version      3.2.0
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
@@ -855,6 +855,19 @@ html:has(>body:not(#phpbb):not(#mpage-body-modern)){background:var(--n1)!importa
 #phpbb .formdesc{background-color:var(--n2);text-shadow:none}
 #phpbb .formdesc a{color:var(--ac)}
 #phpbb .postbody .topic-title,#phpbb .postbody .topic-title a{text-shadow:none!important}
+
+/* pestañas: que contengan sus botones y lo de abajo no se ponga al costado */
+#phpbb #tabs{display:flow-root;margin-bottom:0!important}
+#phpbb #tabs+.panel,#phpbb #tabs~.panel{clear:both}
+#phpbb #profile-advanced-left :is(.h3,h3){color:var(--ac)!important}
+#phpbb #profile-advanced-details{min-width:0}
+
+/* scaja: si el post no trae fondo propio, o trae copiado el negro del foro, va el azul */
+#phpbb :is(.scaja-content,.scaja):is(:not([style*="background"]),[style*="0d0d0d" i],[style*="13, 13, 13"],[style*="13,13,13"],[style*="#000"]){background-color:var(--n2)!important}
+#phpbb .scaja:is(:not([style*="background"]),[style*="0d0d0d" i],[style*="#000"]){background-color:var(--n1)!important}
+#phpbb .scaja-content:not([style*="border"]){border-left-color:var(--aro)!important}
+#phpbb :is(.scaja-content,.scaja,.scaja-resumen) :is([style*="937449"],[style*="6d5737" i],[style*="574a29" i],[style*="736134"]){color:var(--ac)!important}
+#phpbb :is(.scaja-content,.scaja,.scaja-resumen) em:not([style*="color"]){color:var(--ac)!important}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
