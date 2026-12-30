@@ -1,0 +1,34 @@
+/* ===== La Varita de Allison · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,wght@0,700;1,400&display=swap');
+
+.vam{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1}
+.vam *{box-sizing:border-box}
+.vam>br{display:none}
+
+/* --- la tirita: tapa de la caja, con su moño --- */
+.vam>summary{position:relative;display:flex;align-items:center;height:36px;padding:0 8px 0 66px;cursor:pointer;list-style:none;user-select:none;
+  font:700 19px/1 'Bodoni Moda',Didot,serif!important;letter-spacing:-.01em;color:#2b1a21;
+  border:1px solid #c98797;background:#e4a5b1 url(tira.webp) 0 0/100% 100%}
+.vam>summary::-webkit-details-marker{display:none}
+.vam>summary::marker{content:""}
+.vam>summary::after{content:"Abrir";margin-left:auto;padding:4px 11px 6px;font:italic 400 14px/1 'Bodoni Moda',Didot,serif!important;letter-spacing:0;color:#2b1a21;background:#fffaf4;border:1px solid #2b1a21}
+.vam[open]>summary::after{content:"Cerrar"}
+.vam>summary:hover::after{background:#b22c5c;border-color:#b22c5c;color:#fff6ef}
+.vam>summary:focus-visible{outline:2px solid #0d5a3a;outline-offset:2px}
+
+/* --- la caja abierta sobre la tela de Jouy --- */
+.vam a.vam-e{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;text-decoration:none!important;background:#f3cdd2 url(caja.webp) 0 0/100% 100%}
+.vam-e br{display:none}
+.vam-e b,.vam-e i,.vam-e u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* varita: tira de 48 vistas renderizadas en Blender */
+.vam-e i{z-index:2;left:4%;top:42%;width:92%;aspect-ratio:900/58;transform:rotate(-2deg);background:url(giro.webp) 0 0/100% 4800%;animation:vamGiro 7s steps(48,jump-none) infinite}
+@keyframes vamGiro{from{background-position:0 0}to{background-position:0 100%}}
+
+/* al pasar el mouse aparece el Val sans Retour */
+.vam-e b{inset:0;background:url(valle.webp) 0 0/100% 100%;opacity:0;transform:scale(1.12);transition:opacity .5s,transform 1.4s cubic-bezier(.2,.8,.3,1)}
+.vam-e:hover b,.vam-e:focus-visible b{opacity:1;transform:none;transition:opacity 1.1s,transform 2.4s cubic-bezier(.2,.8,.3,1)}
+.vam-e u{z-index:3;right:14px;bottom:12px;padding:6px 11px 8px;font:italic 400 14px/1 'Bodoni Moda',Didot,serif!important;color:#2b1a21!important;background:#fffaf4;border:1px solid #2b1a21}
+.vam-e:hover u{background:#0d5a3a;border-color:#0d5a3a;color:#fff6ef!important}
+@media (prefers-reduced-motion:reduce){.vam-e i,.vam-e b{animation:none!important;transition:none!important}}
