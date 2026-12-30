@@ -1,0 +1,40 @@
+/* ===== La Varita de Robin · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=UnifrakturMaguntia&family=Cormorant+Garamond:ital,wght@1,600&display=swap');
+
+.vrb{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1}
+.vrb *{box-sizing:border-box}
+.vrb>br{display:none}
+
+/* --- la tirita: el ébano del cofre --- */
+.vrb>summary{position:relative;display:flex;align-items:center;height:36px;padding:0 14px;cursor:pointer;list-style:none;user-select:none;
+  font:400 21px/1 'UnifrakturMaguntia','Old English Text MT',serif!important;color:#d5c9b8;text-shadow:0 1px 1px #000;
+  border:1px solid #77704e;border-radius:2px;background:#17151c url(tira.webp) 0 0/100% 100%}
+.vrb>summary::-webkit-details-marker{display:none}
+.vrb>summary::marker{content:""}
+.vrb>summary::after{content:"abrir";margin-left:auto;padding:3px 10px 4px;font:italic 600 15px/1 'Cormorant Garamond',Garamond,serif!important;color:#2a242a;text-shadow:none;background:#d5c9b8;box-shadow:inset 0 0 0 2px #17151c,0 0 0 1px #d5c9b8}
+.vrb[open]>summary::after{content:"cerrar"}
+.vrb>summary:hover{color:#fff}
+.vrb>summary:focus-visible{outline:2px solid #a7aaa5;outline-offset:2px}
+.vrb[open]>summary{border-radius:2px 2px 0 0}
+
+/* --- el cofre abierto, visto de arriba --- */
+.vrb a.vrb-e{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;border-radius:0 0 2px 2px;text-decoration:none!important;background:#17151c url(caja.webp) 0 0/100% 100%}
+.vrb-e br{display:none}
+.vrb-e b,.vrb-e i,.vrb-e u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* varita: tira de 48 vistas renderizadas en Blender */
+.vrb-e i,.vrb-e b{left:4%;top:37%;width:92%;aspect-ratio:900/117;transform:rotate(-6deg)}
+.vrb-e i{background:url(giro.webp) 0 0/100% 4800%;animation:vrbGiro 7s steps(48,jump-none) infinite;transition:opacity .35s}
+@keyframes vrbGiro{from{background-position:0 0}to{background-position:0 100%}}
+
+/* al pasar el mouse: el encaje carmesí nace en la espina y llega una polilla */
+.vrb-e b{background:url(encaje.webp) 0 0/100% 100%;opacity:0;clip-path:circle(0 at 20.6% 66%);transition:clip-path .3s,opacity .3s}
+.vrb-e:hover i,.vrb-e:focus-visible i{opacity:0}
+.vrb-e:hover b,.vrb-e:focus-visible b{opacity:1;clip-path:circle(130% at 20.6% 66%);transition:clip-path 1.8s ease-out .15s,opacity .3s}
+.vrb-e::after{content:"";position:absolute;left:67%;top:8%;width:92px;aspect-ratio:520/368;background:url(polilla.webp) 0 0/100% 100%;filter:drop-shadow(0 6px 5px #0b070d99);opacity:0;transform:translate(150px,-90px) rotate(-60deg) scale(.5);transition:transform 1.4s cubic-bezier(.3,.9,.4,1),opacity .4s}
+.vrb-e:hover::after,.vrb-e:focus-visible::after{opacity:1;transform:rotate(-24deg);transition-delay:.7s;animation:vrbAla .5s ease-in-out .7s 5 alternate}
+@keyframes vrbAla{to{scale:.55 1}}
+.vrb-e u{right:20px;bottom:18px;padding:5px 11px 6px;font:italic 600 16px/1 'Cormorant Garamond',Garamond,serif!important;color:#2a242a!important;background:#d5c9b8;box-shadow:inset 0 0 0 2px #17151c,0 0 0 1px #d5c9b8}
+.vrb-e:hover u{background:#fff4e2}
+@media (prefers-reduced-motion:reduce){.vrb-e i,.vrb-e::after{animation:none!important}.vrb-e *,.vrb-e::after{transition:none!important}}
