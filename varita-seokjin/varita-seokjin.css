@@ -1,0 +1,37 @@
+/* ===== La Varita de Seokjin · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&display=swap');
+
+.vsj{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1}
+.vsj *{box-sizing:border-box}
+.vsj>br{display:none}
+
+/* --- la tirita: cuero de la valija con tachas --- */
+.vsj>summary{position:relative;display:flex;align-items:center;height:36px;padding:0 12px 0 34px;cursor:pointer;list-style:none;user-select:none;
+  font:400 19px/1 'Permanent Marker',cursive!important;color:#f1ead6;text-shadow:0 2px 2px #000;
+  border:1px solid #34363a;border-radius:5px;background:#17181a url(tira.webp) 0 0/100% 100%}
+.vsj>summary::-webkit-details-marker{display:none}
+.vsj>summary::marker{content:""}
+.vsj>summary::after{content:"ABRIR";margin-left:auto;padding:5px 9px 4px;font:400 13px/1 'Anton',Impact,sans-serif!important;letter-spacing:.04em;color:#f1ead6;text-shadow:none;background:#b8262d;transform:rotate(-2deg);box-shadow:2px 2px 0 #000a}
+.vsj[open]>summary::after{content:"CERRAR"}
+.vsj>summary:hover{color:#fff}
+.vsj>summary:focus-visible{outline:2px solid #c3c8ce;outline-offset:2px}
+.vsj[open]>summary{border-radius:5px 5px 0 0}
+
+/* --- la valija abierta, vista de arriba --- */
+.vsj a.vsj-e{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;border-radius:0 0 8px 8px;text-decoration:none!important;background:#17181a url(caja.webp) 0 0/100% 100%}
+.vsj-e br{display:none}
+.vsj-e b,.vsj-e i,.vsj-e u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* varita: tira de 48 vistas renderizadas en Blender */
+.vsj-e i{left:4%;top:42%;width:92%;aspect-ratio:900/54;transform:rotate(-7deg);background:url(giro.webp) 0 0/100% 4800%;animation:vsjGiro 6s steps(48,jump-none) infinite;transition:opacity .12s}
+@keyframes vsjGiro{from{background-position:0 0}to{background-position:0 100%}}
+
+/* al pasar el mouse se disfraza, pero se le escapa la cola */
+.vsj-e b{left:10%;top:8%;width:86%;aspect-ratio:860/336;background:url(disfraz.webp) 0 0/100% 100%;opacity:0;transform:scale(.6) rotate(9deg);transition:transform .4s cubic-bezier(.3,1.7,.5,1),opacity .12s}
+.vsj-e:hover i,.vsj-e:focus-visible i{opacity:0}
+.vsj-e:hover b,.vsj-e:focus-visible b{opacity:1;transform:none;animation:vsjRisa .28s ease-in-out .5s 6 alternate}
+@keyframes vsjRisa{to{transform:rotate(1.6deg) translateY(-2px)}}
+.vsj-e u{right:20px;bottom:18px;padding:7px 10px 6px;font:400 14px/1 'Anton',Impact,sans-serif!important;letter-spacing:.03em;color:#15131a!important;background:#f1ead6;transform:rotate(-2deg);box-shadow:2px 2px 0 #000a}
+.vsj-e:hover u{background:#b8262d;color:#fff!important}
+@media (prefers-reduced-motion:reduce){.vsj-e i,.vsj-e b{animation:none!important;transition:none!important}}
