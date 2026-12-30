@@ -1,0 +1,34 @@
+/* ===== La Varita de Max · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Besley:ital,wght@0,800;1,500&display=swap');
+
+.vmx{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1}
+.vmx *{box-sizing:border-box}
+.vmx>br{display:none}
+
+/* --- la tirita: la puerta del casillero, con los guantes --- */
+.vmx>summary{position:relative;display:flex;align-items:center;height:36px;padding:0 8px 0 62px;cursor:pointer;list-style:none;user-select:none;
+  font:800 17px/1 'Besley',Georgia,serif!important;letter-spacing:.01em;color:#ffe9c9;text-shadow:0 1px 2px #2a0503;
+  border:1px solid #3a0c0a;background:#94201a url(tira.webp) 0 0/100% 100%}
+.vmx>summary::-webkit-details-marker{display:none}
+.vmx>summary::marker{content:""}
+.vmx>summary::after{content:"Abrir";margin-left:auto;padding:4px 11px 6px;font:italic 500 13px/1 'Besley',Georgia,serif!important;letter-spacing:0;text-shadow:none;color:#241612;background:#e9d3ab;border:1px solid #241612}
+.vmx[open]>summary::after{content:"Cerrar"}
+.vmx>summary:hover::after{background:#241612;color:#ffe9c9}
+.vmx>summary:focus-visible{outline:2px solid #d0a765;outline-offset:2px}
+
+/* --- el casillero abierto --- */
+.vmx a.vmx-e{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;text-decoration:none!important;background:#3a2a26 url(caja.webp) 0 0/100% 100%}
+.vmx-e br{display:none}
+.vmx-e b,.vmx-e i,.vmx-e u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* varita: tira de 48 vistas renderizadas en Blender */
+.vmx-e i{z-index:2;left:4%;top:42%;width:92%;aspect-ratio:900/50.4;transform:rotate(-2deg);filter:brightness(1.24);background:url(giro.webp) 0 0/100% 4800%;animation:vmxGiro 7s steps(48,jump-none) infinite}
+@keyframes vmxGiro{from{background-position:0 0}to{background-position:0 100%}}
+
+/* al pasar el mouse cae la tormenta y aparece Leo */
+.vmx-e b{inset:0;background:url(leon.webp) 0 0/100% 100%;opacity:0;transform:scale(1.12);transition:opacity .5s,transform 1.4s cubic-bezier(.2,.8,.3,1)}
+.vmx-e:hover b,.vmx-e:focus-visible b{opacity:1;transform:none;transition:opacity 1.1s,transform 2.4s cubic-bezier(.2,.8,.3,1)}
+.vmx-e u{z-index:3;right:14px;bottom:12px;padding:6px 11px 8px;font:italic 500 13px/1 'Besley',Georgia,serif!important;color:#241612!important;background:#e9d3ab;border:1px solid #241612}
+.vmx-e:hover u{background:#94201a;color:#ffe9c9!important}
+@media (prefers-reduced-motion:reduce){.vmx-e i,.vmx-e b{animation:none!important;transition:none!important}}
