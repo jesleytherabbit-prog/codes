@@ -1,0 +1,42 @@
+/* ===== La Varita de Claire · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cormorant+Garamond:wght@600&display=swap');
+
+.vcl{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;
+  font-family:'Cormorant Garamond',Georgia,serif;font-weight:600}
+.vcl *{box-sizing:border-box}
+
+/* --- la tirita: lomo de papel jaspeado con su etiqueta --- */
+.vcl>summary{position:relative;display:flex;align-items:center;gap:10px;height:36px;padding:0 10px;cursor:pointer;list-style:none;user-select:none;
+  color:#1f3566;font-size:0;border:1px solid #c9a45c;border-radius:3px;background:#1f3566 url(tira.webp) 50% 50%/cover}
+.vcl>summary::-webkit-details-marker{display:none}
+.vcl>summary::marker{content:""}
+.vcl>summary::before{content:"La Varita de Claire";padding:3px 16px 0;font:400 23px/26px 'Great Vibes',cursive;color:#1f3566;background:#f4ecd9;border:1px solid #b08a45;border-radius:1px;box-shadow:0 1px 3px rgba(0,0,0,.5)}
+.vcl>summary::after{content:"abrir";margin-left:auto;padding:2px 9px 3px;font:600 15px/1.2 'Cormorant Garamond',Georgia,serif;color:#33291f;background:#f4ecd9;border:1px solid #b08a45;border-radius:1px}
+.vcl[open]>summary::after{content:"cerrar"}
+.vcl>summary:hover{filter:brightness(1.12)}
+.vcl>summary:focus-visible{outline:2px solid #ffd98a;outline-offset:2px}
+.vcl[open]>summary{border-radius:3px 3px 0 0}
+.vcl>br{display:none}
+
+/* --- la caja blanca abierta --- */
+.vcl a.vce{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;border-radius:0 0 3px 3px;
+  text-decoration:none!important;background:#e2ddd0 url(caja.webp) 0 0/100% 100%}
+.vce br{display:none}
+.vce b,.vce i,.vce u{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+/* varita: tira de 48 vistas renderizadas en Blender */
+.vce i{left:3%;top:40%;width:94%;aspect-ratio:900/68;background:url(giro.webp) 0 0/100% 4800%;transform:rotate(-7deg);
+  animation:vclGiro 6s steps(48,jump-none) infinite;transition:transform .8s cubic-bezier(.3,1.2,.5,1)}
+@keyframes vclGiro{from{background-position:0 0}to{background-position:0 100%}}
+.vce:hover i,.vce:focus-visible i{transform:translateY(95%) rotate(-3deg)}
+
+/* Bubo, ya curado, entra volando al pasar el mouse */
+.vce b{left:32%;top:8%;width:34%;aspect-ratio:440/265;transform:translate(230%,-60%) rotate(-8deg) scale(.7);transition:transform 1.5s cubic-bezier(.2,.7,.3,1);filter:drop-shadow(6px 14px 7px rgba(3,6,14,.6))}
+.vce b::before{content:"";position:absolute;inset:0;background:url(bubo.webp) 0 0/100% 100%;animation:vclAlas .62s ease-in-out infinite alternate}
+@keyframes vclAlas{from{transform:none}to{transform:scaleY(.7) translateY(-6%)}}
+.vce:hover b,.vce:focus-visible b{transform:none}
+
+.vce u{right:32px;bottom:30px;padding:4px 11px 5px;font:600 15px/1.2 'Cormorant Garamond',Georgia,serif;color:#33291f;background:#f4ecd9;border:1px solid #b08a45}
+.vce:hover u{background:#fff8e6}
+@media (prefers-reduced-motion:reduce){.vce i,.vce b::before{animation:none}.vce *{transition:none!important}}
