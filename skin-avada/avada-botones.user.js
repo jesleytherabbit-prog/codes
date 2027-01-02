@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Avada Nocturno: botones de tema
 // @namespace    hana-park
-// @version      1.1.0
+// @version      1.2.0
 // @description  Botones para cambiar de tema (Año Nuevo Chino, Nocturno, Clasico) y para probar tu post en Avada clasico
 // @author       Hana Park
 // @match        https://hp-avada-kedavra.foroactivo.com/*
@@ -29,24 +29,37 @@
     ['clasico', 'Avada clásico', '<path d="M5.500 21V10.500L12 3l6.500 7.500V21M9 21v-7.500a3 3 0 0 1 6 0V21M3.500 21h17"/>']
   ];
   function botonera(actual, alElegir) {
-    var c = document.createElement('div'), s = document.createElement('style');
-    c.id = 'avada-temas';
-    s.textContent = '#avada-temas{position:fixed;z-index:9998;left:14px;bottom:78px;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(20,16,26,.86);box-shadow:0 0 0 1px rgba(227,184,104,.4),0 6px 18px rgba(0,0,0,.35)}' +
-      '#avada-temas button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:7px;height:34px;padding:0 8px;border-radius:999px;cursor:pointer;color:#cdbfae;font:600 13px/1 Nunito,Verdana,sans-serif}' +
-      '#avada-temas svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}' +
-      '#avada-temas span{display:none!important}#avada-temas button:hover{color:#fff}#avada-temas button:focus-visible{box-shadow:0 0 0 2px #e3b868}' +
-      '#avada-temas button[aria-pressed=true]{background:#e3b868;color:#1a0c12}' +
+    var c = document.createElement('div'), s = document.createElement('style'), lista = document.createElement('div'), abre = document.createElement('button');
+    c.id = 'avada-temas'; lista.id = 'avada-temas-lista'; lista.hidden = true;
+    s.textContent = '#avada-temas{position:fixed;z-index:9998;left:14px;bottom:78px;font:600 14px/1 Nunito,Verdana,sans-serif}' +
+      '#avada-temas button{all:unset;box-sizing:border-box;display:flex;align-items:center;cursor:pointer;color:#d9ccba;-webkit-tap-highlight-color:transparent}' +
+      '#avada-temas svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}' +
+      '#avada-temas>button{justify-content:center;width:42px;height:42px;border-radius:50%;background:rgba(20,16,26,.88);box-shadow:0 0 0 1px rgba(227,184,104,.45),0 4px 14px rgba(0,0,0,.35);color:#e3b868}' +
+      '#avada-temas-lista{position:absolute;left:0;bottom:50px;padding:5px;border-radius:12px;background:#17131c;box-shadow:0 0 0 1px rgba(227,184,104,.4),0 10px 26px rgba(0,0,0,.5)}' +
+      '#avada-temas-lista[hidden]{display:none}' +
+      '#avada-temas-lista button{gap:10px;width:100%;height:42px;padding:0 16px 0 11px;border-radius:8px;white-space:nowrap}' +
+      '#avada-temas-lista button:hover{background:rgba(255,255,255,.07);color:#fff}#avada-temas button:focus-visible{box-shadow:0 0 0 2px #e3b868}' +
+      '#avada-temas-lista button[aria-pressed=true]{background:#e3b868;color:#1a0c12}' +
       '#mpage-body-modern #avada-temas{bottom:138px}' +
       '@media print{#avada-temas{display:none}}';
-    function pinta(v) { [].forEach.call(c.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b.value === v); }); }
+    function dibujo(d) { return '<svg viewBox="0 0 24 24" aria-hidden="true">' + d + '</svg>'; }
+    function pinta(v) {
+      [].forEach.call(lista.children, function (b) { b.setAttribute('aria-pressed', b.value === v); });
+      var o = OPC.filter(function (x) { return x[0] === v; })[0] || OPC[0];
+      abre.innerHTML = dibujo(o[2]); abre.title = 'Tema: ' + o[1]; abre.setAttribute('aria-label', 'Cambiar tema. Ahora: ' + o[1]);
+    }
+    function mostrar(si) { lista.hidden = !si; abre.setAttribute('aria-expanded', si); }
     OPC.forEach(function (o) {
       var b = document.createElement('button');
-      b.type = 'button'; b.value = o[0]; b.title = 'Tema: ' + o[1];
-      b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + o[2] + '</svg><span>' + o[1] + '</span>';
-      b.addEventListener('click', function () { alElegir(o[0]); pinta(o[0]); });
-      c.appendChild(b);
+      b.type = 'button'; b.value = o[0]; b.innerHTML = dibujo(o[2]) + '<span>' + o[1] + '</span>';
+      b.addEventListener('click', function () { alElegir(o[0]); pinta(o[0]); mostrar(false); abre.focus(); });
+      lista.appendChild(b);
     });
-    c.appendChild(s); document.body.appendChild(c); pinta(actual);
+    abre.type = 'button'; abre.setAttribute('aria-controls', lista.id);
+    abre.addEventListener('click', function () { mostrar(lista.hidden); });
+    document.addEventListener('click', function (e) { if (!c.contains(e.target)) mostrar(false); });
+    c.addEventListener('keydown', function (e) { if (e.key === 'Escape') { mostrar(false); abre.focus(); } });
+    c.appendChild(s); c.appendChild(lista); c.appendChild(abre); document.body.appendChild(c); pinta(actual); mostrar(false);
   }
   // Probador: muestra el mensaje que estas escribiendo como lo ve el resto, en el Avada clasico.
   // Usa la misma vista previa del foro: no publica ni guarda nada.
