@@ -1,18 +1,19 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.3.0
+@version      3.4.0
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
 @license      CC-BY-3.0
 @preprocessor default
 @var color acento "Color de acento" #d6bd8f
-@var select tema "Tema" {"chino:Año Nuevo Chino 2034*": "chino", "noche:Nocturno (original)": "noche"}
+@var select tema "Tema" {"chino:Año Nuevo Chino 2034*": "chino", "noche:Nocturno (original)": "noche", "clasico:Avada Clásico": "clasico"}
 @var range texto "Tamaño del texto de los posts" [15, 12, 20, 1, 'px']
 ==/UserStyle== */
 /* Íconos: game-icons.net (Lorc, Delapouite y colaboradores), licencia CC BY 3.0 */
 /* Castillo y Hogsmeade: fotos de HarshLight (flickr / Wikimedia Commons), CC BY 2.0, editadas. Copas: Snowman Guy, dominio publico. */
+/* Avada clásico: callejón Diagon, Troy Jarrell (CC0); Hogwarts en el espejo, HarshLight (CC BY 2.0); espejo, Pixabay. */
 /* Año Nuevo 2034: todas las imágenes nuevas son de dominio público o CC0 (Wikimedia Commons, The Met). Portada: Wang Ximeng, Mil li de ríos y montañas (1113); emperador Huizong, Grullas auspiciosas (1112); Jin Nong, Ciruelos en flor (1757, The Met); faroles, foto de Alisa Anton (CC0). Tablón: insignia militar con tigre, s. XVIII (The Met). Secciones: Yelü Chucai (caligrafía), Huizong (reunión elegante), Chen Rong (Nueve dragones, 1244), Zhang Zeduan (Festival Qingming), Yao Wenhan (Año Nuevo), emperador Xuande (Gatitos), Doce bellezas y cacería del tigre (corte Qing). */
 /* Mundo magico: Gringotts, HarshLight (CC BY 2.0); cartel de Knockturn, Eliedion (CC BY-SA 4.0, y esa imagen editada tambien); Ministerio, Martin Lewison (CC BY 2.0); castillo Eilean Donan, krb&nah (CC BY 2.0); Expreso, The Conmunity - Pop Culture Geek (CC BY 2.0); callejon Diagon, Troy Jarrell (CC0). Todas de Wikimedia Commons y editadas. */
 /* Resto de fotos: Pixabay (1483681, 3303888, 5347676, 4730128, 1869579, 7612415, 5137269, 2324875, 694730, 4387886, 6853130, 3603190, 6858400), editadas. Letra: IM Fell Double Pica y Nunito (SIL OFL) */
@@ -928,6 +929,41 @@ a:hover{color:#fff3d6}
 
 }
 
+/* ===== TEMA: AVADA CLÁSICO ===== */
+@keyframes chispas{to{background-position:-640px -1280px,500px -1000px}}
+@container style(--tema: clasico){
+body#phpbb{ --r0:8 8 8;--r1:13 13 13;--r3:36 34 32;--rf:147 116 73;--ra:165 131 79;--n0:#060606;--n1:#0d0d0d;--n2:#161513;--n3:#242220;--n4:#3a3632;--ln:rgba(170,166,145,.14);--aro:rgba(147,116,73,.5);--tx:#b3b09e;--mu:#918f7c;--cr:#d8d5c9;--ac:#b8945c;--oro:#a5834f;--acento:#b8945c; background:#060606 url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/fondo-cl.webp") center/cover fixed!important}
+body#phpbb:has(#page-header)::before{background-image:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/cab-cl.webp")}
+body#phpbb:has(#page-header)::after{background-image:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/chispas2.webp"),url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/chispas1.webp");animation:chispas 30s linear infinite}
+#logo{background-image:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/nombre-cl.webp")!important}
+.panel.introduction::before{background:linear-gradient(transparent 55%,rgb(var(--r1)/.9)),url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/tarjeta-cl.webp") 30% 0/cover}
+.panel.introduction::after{filter:sepia(.35) brightness(.86) drop-shadow(0 14px 14px rgba(0,0,0,.6))}
+::selection{background:#937449;color:#fff}
+a:hover{color:#ded9ca}
+.forums li.row:has(a.forumtitle[href*="/f2-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-admin-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f3-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-normas-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f4-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-usuario-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f12-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-hogwarts-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f21-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-personaje-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f24-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-tramas-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f39-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-trama-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f56-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-retos-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f70-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-aldea-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f71-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-bastion-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f72-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-diagon-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f73-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-knockturn-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f74-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-ministerio-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f75-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-gringotts-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f76-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-mungo-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f77-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-azkaban-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f83-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-off-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f171-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-hogsmeade-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f180-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-expreso-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f205-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-muggle-cl.webp")}
+.forums li.row:has(a.forumtitle[href*="/f294-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-reserva-cl.webp")}
+
+}
+
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
 :root{
@@ -1042,6 +1078,7 @@ a:hover{color:#fff3d6}
 @font-face{font-family:"Nunito";font-style:normal;font-weight:400 700;font-display:swap;src:url("https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofINeaBTMnFcQ.woff2") format("woff2")}
 html{--n0:#141726;--n1:#1e2236;--n2:#262a42;--n4:#454b6b;--tx:#e6dfd6;--mu:#a7a1b6;--ac:#d6bd8f;--oro:#b49768;background:none}
 @container style(--tema: chino){body{--r0:26 12 18;--r1:44 19 25;--r3:84 38 42;--rf:226 120 84;--ra:227 184 104;--n0:#1a0c12;--n1:#2c1319;--n2:#3a1a20;--n3:#54262a;--n4:#6e3436;--ln:rgba(248,226,190,.13);--aro:rgba(214,158,82,.5);--tx:#f0e2d0;--mu:#c6a598;--cr:#f9ecd2;--ac:#e3b868;--oro:#cb9a4a;--acento:#e3b868;}}
+@container style(--tema: clasico){body{--r0:8 8 8;--r1:13 13 13;--r3:36 34 32;--rf:147 116 73;--ra:165 131 79;--n0:#060606;--n1:#0d0d0d;--n2:#161513;--n3:#242220;--n4:#3a3632;--ln:rgba(170,166,145,.14);--aro:rgba(147,116,73,.5);--tx:#b3b09e;--mu:#918f7c;--cr:#d8d5c9;--ac:#b8945c;--oro:#a5834f;--acento:#b8945c;}}
 body.mnbdy,body.fmbdy{background:var(--n1)!important;scrollbar-width:thin;scrollbar-color:var(--n4) var(--n1)}
 td{font:12px/1.45 Nunito,Verdana,sans-serif!important;color:var(--tx)!important}
 td.stxt,td.stxt2{background:var(--n1)!important;padding:7px 8px!important;border-bottom:1px solid rgba(241,234,223,.1)}
