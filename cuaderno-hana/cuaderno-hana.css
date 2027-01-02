@@ -1,0 +1,61 @@
+/* ===== Cuaderno de Hana · spoiler para la firma =====
+   Cerrado mide 500x36. Abierto suma una escena de 500x200. */
+@import url('https://fonts.googleapis.com/css2?family=Jersey+15&display=swap');
+
+.cdh{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;font-family:'Jersey 15',monospace;font-weight:400}
+.cdh *{box-sizing:border-box}
+.cdh br{display:none}
+
+/* --- la tirita: un botón del juego --- */
+.cdh>summary{position:relative;display:flex;align-items:center;height:36px;padding:0 16px 3px 46px;cursor:pointer;list-style:none;user-select:none;
+  font-size:22px;line-height:1;color:#fffaf3;text-shadow:0 2px 0 #2a2145;border:0;border-image:url(btn.webp) 28 fill/12px}
+.cdh>summary::-webkit-details-marker{display:none}
+.cdh>summary::marker{content:""}
+.cdh>summary::before{content:"";position:absolute;left:8px;bottom:5px;width:34px;height:27px;background:url(carita.webp) 50% 100%/auto 27px no-repeat}
+.cdh>summary::after{content:"Abrir";margin-left:auto;font-size:18px;color:#f3cf7a}
+.cdh[open]>summary::after{content:"Cerrar"}
+.cdh>summary:hover{color:#f3cf7a;border-image-source:url(btn_on.webp)}
+.cdh>summary:focus-visible{outline:2px solid #f3cf7a;outline-offset:1px}
+
+/* --- el invernadero (1cqw = 5px) --- */
+.cdh .cde{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;container-type:inline-size;background:#2a2145 url(escena.webp) 0 0/100% 100%;border-radius:0 0 4px 4px}
+.cde::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,22,54,.72),rgba(30,22,54,.5) 40%,rgba(30,22,54,0) 56%)}
+/* las luces del invernadero */
+.cde::after{content:"";position:absolute;left:44%;top:4%;width:54%;height:78%;background:radial-gradient(closest-side,rgba(255,206,110,.55),rgba(255,180,90,.2) 60%,transparent);mix-blend-mode:screen;opacity:.15;transition:opacity .9s steps(6);pointer-events:none}
+.cde:hover::after{opacity:1}
+
+/* título y menú */
+.cde a{position:absolute;z-index:4;margin:0;padding:0;text-align:center;text-decoration:none!important;font-family:'Jersey 15',monospace;font-weight:400}
+.cde a:nth-of-type(1){left:3cqw;top:2.6cqw;text-align:left;font-size:9.6cqw;line-height:.72;color:#fffaf3!important;text-shadow:0 .5cqw 0 #85536b,0 .9cqw 0 #2a2145,.4cqw 0 0 #2a2145,-.4cqw 0 0 #2a2145,0 -.4cqw 0 #2a2145}
+.cde a:nth-of-type(1)::before{content:"Cuaderno de";display:block;font-size:4.5cqw;line-height:.9;color:#f3cf7a}
+.cde a:nth-of-type(n+2){width:21.6cqw;height:6.6cqw;font-size:3.9cqw;line-height:5.7cqw;white-space:nowrap;color:#fffaf3!important;text-shadow:0 .3cqw 0 #2a2145;border-image:url(btn.webp) 28 fill/2cqw}
+.cde a:nth-of-type(even){left:2.4cqw}
+.cde a:nth-of-type(odd):not(:first-of-type){left:24.6cqw}
+.cde a:nth-of-type(2),.cde a:nth-of-type(3){top:16.6cqw}
+.cde a:nth-of-type(4),.cde a:nth-of-type(5){top:23.8cqw}
+.cde a:nth-of-type(6),.cde a:nth-of-type(7){top:31cqw}
+.cde a:nth-of-type(5){font-size:3.3cqw}
+.cde a:nth-of-type(7){border-image-source:url(btnm.webp)}
+.cde a:nth-of-type(n+2):hover,.cde a:nth-of-type(n+2):focus-visible{color:#f3cf7a!important;border-image-source:url(btn_on.webp)}
+.cde a:nth-of-type(7):hover,.cde a:nth-of-type(7):focus-visible{border-image-source:url(btnm_on.webp)}
+.cde a:nth-of-type(1):hover{color:#f3cf7a!important}
+.cde a:focus-visible{outline:2px solid #f3cf7a}
+
+/* Hana parpadea; al pasar el mouse, saluda */
+.cde i{position:absolute;z-index:3;left:57.5%;bottom:2.5%;width:19.2cqw;height:24cqw;margin:0;font-size:0;background:url(hana.webp) 0 0/300% 100%;animation:cdhOjos 4.6s steps(1) infinite}
+.cde:hover i{animation:cdhChau .9s steps(1) infinite}
+@keyframes cdhOjos{0%,94%{background-position:0 0}95%,98%{background-position:50% 0}99%{background-position:0 0}}
+@keyframes cdhChau{0%{background-position:100% 0;transform:none}50%{background-position:100% 0;transform:translateY(-.8cqw)}}
+
+/* flores que brotan y luciérnagas */
+.cde b{position:absolute;z-index:2;width:5cqw;height:5cqw;margin:0;font-size:0;background:url(flores.webp) 0 0/300% 100%;opacity:0}
+.cde:hover b{animation:cdhBrota 1.1s steps(1) var(--d) both}
+@keyframes cdhBrota{0%{opacity:0}5%{opacity:1;background-position:0 0}45%{opacity:1;background-position:50% 0}90%,100%{opacity:1;background-position:100% 0}}
+.cde b:nth-of-type(1){left:53%;top:80%;--d:.1s}
+.cde b:nth-of-type(2){left:77%;top:78%;--d:.3s}
+.cde b:nth-of-type(3){left:57.5%;top:87%;--d:.5s}
+.cde b:nth-of-type(4){left:73%;top:87%;--d:.7s}
+.cde u{position:absolute;z-index:5;left:52%;top:62%;width:.8cqw;height:.8cqw;font-size:0;text-decoration:none;color:#ffe9a6;background:currentColor;pointer-events:none;
+  box-shadow:0 0 0 .5cqw rgba(243,207,122,.25),9cqw -13cqw 0 0 #ffe9a6,28cqw 3cqw 0 0 #ffe9a6,41cqw -4cqw 0 0 #ffe9a6,36cqw 9cqw 0 0 #ffe9a6;animation:cdhVuela 6s steps(12) infinite alternate}
+@keyframes cdhVuela{0%{transform:none;opacity:1}35%{opacity:.45}60%{opacity:1}100%{transform:translate(3cqw,-5cqw);opacity:.7}}
+@media (prefers-reduced-motion:reduce){.cde i,.cde u,.cde:hover i,.cde:hover b{animation:none}.cde:hover i{background-position:100% 0}.cde:hover b{opacity:1;background-position:100% 0}}
