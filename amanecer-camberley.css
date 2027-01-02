@@ -1,0 +1,33 @@
+/* Amanecer en Camberley | casa de los Park, 25 de diciembre de 2033
+   Pintura: "Knostrop Hall, Early Morning", John Atkinson Grimshaw (1836-1893), dominio publico */
+@import url('https://fonts.googleapis.com/css2?family=IM+Fell+English:ital@0;1&display=swap');
+.cam-escena,.cam-escena *{box-sizing:border-box!important}
+.cam-escena{--cam-t:26s;position:relative;width:100%;max-width:660px;margin:18px auto;padding:9px;background:#e9dfc8;border:1px solid #b9a77f;box-shadow:0 8px 24px rgba(20,18,30,.35)}
+.cam-cuadro{position:relative;overflow:hidden;width:100%;height:0;padding-top:57%;background:#141b30;box-shadow:inset 0 0 0 1px rgba(0,0,0,.4)}
+.cam-casa{position:absolute;left:0;top:0;width:100%;height:0;padding-top:64.96%;background:url(camberley-amanecer.jpg) 0 0/100% 100% no-repeat}
+.cam-noche,.cam-alba,.cam-viento{position:absolute;left:0;top:0;right:0;bottom:0;pointer-events:none}
+.cam-noche{background:linear-gradient(#131c3d 0,#27345f 45%,#1b2340 100%);mix-blend-mode:multiply;animation:cam-noche var(--cam-t) ease-in-out infinite}
+.cam-alba{background:linear-gradient(#6d6ba6 0,#e39a93 42%,#ffcf8f 62%,#8d7f86 100%);mix-blend-mode:soft-light;opacity:0;animation:cam-alba var(--cam-t) ease-in-out infinite}
+/* la luz de la cocina, que Hana dejo encendida */
+.cam-cocina{position:absolute;left:68.9%;top:42.6%;width:6.6%;height:8.9%;background:linear-gradient(rgba(58,32,16,.8),rgba(58,32,16,.8)) 0 48%/100% 2px no-repeat,repeating-linear-gradient(90deg,rgba(58,32,16,.75) 0,rgba(58,32,16,.75) 4%,transparent 4%,transparent 20%),radial-gradient(circle at 45% 65%,#ffe2a0,#f2a548 75%,#d9852f);animation:cam-luz var(--cam-t) ease-in-out infinite}
+.cam-cocina:after{content:"";position:absolute;left:-170%;right:-170%;top:-190%;bottom:-230%;background:radial-gradient(closest-side,rgba(255,186,88,.6),rgba(255,170,70,.18) 50%,rgba(255,170,70,0))}
+/* humo de la chimenea */
+.cam-humo{position:absolute;left:61.2%;top:17%;width:5%;height:12%}
+.cam-humo:before,.cam-humo:after{content:"";position:absolute;bottom:0;left:0;width:60%;height:42%;border-radius:50%;background:#f3ead9;filter:blur(5px);opacity:0;animation:cam-humo 7s linear infinite}
+.cam-humo:after{animation-delay:-3.5s}
+.cam-nieve{position:absolute;left:0;right:0;top:-240px;bottom:0;pointer-events:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='240'%3E%3Cg fill='%23fff'%3E%3Ccircle cx='22' cy='31' r='1.3' opacity='.8'/%3E%3Ccircle cx='97' cy='12' r='.9' opacity='.6'/%3E%3Ccircle cx='151' cy='66' r='1.6' opacity='.8'/%3E%3Ccircle cx='213' cy='40' r='1' opacity='.6'/%3E%3Ccircle cx='61' cy='104' r='1.1' opacity='.7'/%3E%3Ccircle cx='128' cy='139' r='.8' opacity='.6'/%3E%3Ccircle cx='190' cy='121' r='1.4' opacity='.8'/%3E%3Ccircle cx='36' cy='177' r='1.5' opacity='.7'/%3E%3Ccircle cx='104' cy='213' r='1' opacity='.7'/%3E%3Ccircle cx='171' cy='196' r='.9' opacity='.6'/%3E%3Ccircle cx='226' cy='224' r='1.3' opacity='.8'/%3E%3C/g%3E%3C/svg%3E");animation:cam-nieve 17s linear infinite}
+.cam-nieve+.cam-nieve{background-size:150px 150px;opacity:.6;animation:cam-nieve2 24s linear infinite}
+.cam-texto{position:absolute;left:5.5%;top:9%;text-align:left}
+.cam-escena .cam-dia,.cam-escena .cam-fecha,.cam-escena .cam-pie{display:block;font-family:"IM Fell English",Georgia,serif!important;letter-spacing:0!important;text-transform:none}
+.cam-escena .cam-dia{font-size:46px!important;line-height:46px!important;animation:cam-tinta var(--cam-t) ease-in-out infinite}
+.cam-escena .cam-fecha{font-size:17px!important;line-height:22px!important;font-style:italic;margin-top:5px;animation:cam-tinta var(--cam-t) ease-in-out infinite}
+.cam-escena .cam-pie{padding:9px 4px 1px;font-size:15px!important;line-height:19px!important;font-style:italic;text-align:center;color:#4b3f2a!important}
+@keyframes cam-noche{0%,14%{opacity:1}48%{opacity:.42}68%,92%{opacity:0}100%{opacity:1}}
+@keyframes cam-alba{0%,18%{opacity:0}46%{opacity:1}74%,92%{opacity:.35}100%{opacity:0}}
+@keyframes cam-luz{0%,44%{opacity:.95}70%,92%{opacity:0}100%{opacity:.95}}
+@keyframes cam-tinta{0%,48%{color:#fbf3df;text-shadow:0 1px 6px rgba(30,24,50,.75)}60%,92%{color:#33291c;text-shadow:0 0 0 rgba(30,24,50,0)}100%{color:#fbf3df;text-shadow:0 1px 6px rgba(30,24,50,.75)}}
+@keyframes cam-humo{0%{opacity:0;transform:translate(0,0) scale(.5)}20%{opacity:.5}100%{opacity:0;transform:translate(-70%,-190%) scale(2.1)}}
+@keyframes cam-nieve{to{transform:translateY(240px)}}
+@keyframes cam-nieve2{to{transform:translateY(150px)}}
+@media (max-width:480px){.cam-escena .cam-dia{font-size:32px!important;line-height:33px!important}.cam-escena .cam-fecha{font-size:14px!important;line-height:18px!important}}
+@media (prefers-reduced-motion:reduce){.cam-escena *,.cam-escena *:before,.cam-escena *:after{animation-play-state:paused!important;animation-delay:-20s!important}}
