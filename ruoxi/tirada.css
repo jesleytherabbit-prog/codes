@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,400;0,700;1,400&family=Ma+Shan+Zheng&display=swap');
+
+/* Zhang Ruoxi: spoiler para las tiradas, por Hana Park. Clase rxt. */
+.rxt{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:14px auto;padding:0;text-align:left;line-height:1.3;font-family:'Alegreya',Georgia,serif!important;font-variant-numeric:lining-nums}
+.rxt *,.rxt *::before,.rxt *::after{box-sizing:border-box}
+.rxt br{display:none}
+.rxt summary,.rxt p,.rxt b,.rxt i,.rxt u,.rxt small,.rxt em{font-family:'Alegreya',Georgia,serif!important}
+
+/* barra */
+.rxt>summary{display:flex;align-items:center;gap:10px;height:40px;padding:0 14px 0 10px;cursor:pointer;list-style:none;user-select:none;color:#f3ecd6!important;font-size:18px;font-weight:700;border:1px solid #c9a65c;border-radius:5px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='28' fill='none' stroke='%23c9a65c' stroke-opacity='.22'%3E%3Cpath d='M14 1L27 14L14 27L1 14Z'/%3E%3C/svg%3E") center/28px,linear-gradient(90deg,#0c2b25,#1a5244 50%,#0c2b25)}
+.rxt>summary::-webkit-details-marker{display:none}
+.rxt>summary::marker{content:""}
+.rxt>summary::before{content:"\82E5\66E6";flex:none;padding:4px 6px;border-radius:3px 5px 4px 6px;font:400 17px/1 'Ma Shan Zheng','KaiTi','STKaiti',serif;color:#f6ead0;background:#a5301e;box-shadow:inset 0 0 0 1px #a5301e,inset 0 0 0 2px rgba(246,234,208,.6)}
+.rxt>summary::after{content:"abrir";margin-left:auto;font-size:15px;font-weight:400;font-style:italic;color:#e8cf92}
+.rxt[open]>summary::after{content:"cerrar"}
+.rxt>summary:hover{border-color:#f0d9a0;color:#fff!important}
+.rxt>summary:focus-visible{outline:2px solid #e8cf92;outline-offset:2px}
+.rxt[open]>summary{border-radius:5px 5px 0 0}
+
+/* escena: el tablero de go */
+.rxt>div{overflow:hidden;border:1px solid #c9a65c;border-top:0;border-radius:0 0 5px 5px;background:#ece4c8}
+.rxt .rxt-go{display:flex;justify-content:center;align-items:flex-start;gap:3.6%;margin:0;padding:22px 2% 0;aspect-ratio:500/262;background:linear-gradient(rgba(240,232,205,.5),rgba(240,232,205,.15) 60%,transparent 75%),url(go.webp) 50% 100%/cover}
+.rxt .rxt-go>*{position:relative;display:flex;flex:none;align-items:center;justify-content:center;width:74px;height:74px;border-radius:50%;font-size:34px;font-weight:700;font-style:normal;text-decoration:none;line-height:1;animation:rxtCae .65s cubic-bezier(.3,1.5,.5,1) both}
+.rxt .rxt-go b{color:#1f2a2a!important;background:radial-gradient(circle at 35% 28%,#fff 0 12%,#f6f2e6 45%,#cfc6ac 100%);box-shadow:0 8px 12px rgba(20,35,30,.45),inset 0 -4px 7px rgba(120,100,60,.3)}
+.rxt .rxt-go i{color:#f6ead0!important;background:radial-gradient(circle at 35% 28%,#7d8a87 0 5%,#36423f 26%,#121a19 75%);box-shadow:0 8px 12px rgba(20,35,30,.5);animation-delay:.18s}
+.rxt .rxt-go i+i{animation-delay:.36s}
+.rxt .rxt-go u{width:106px;height:106px;margin-top:-10px;color:#fff6dc!important;font-size:30px;text-shadow:0 1px 3px #000;background:radial-gradient(circle,#123f34 0 24px,transparent 25px),url(boveda-jade.webp) 0 0/100% 100%;filter:drop-shadow(0 7px 8px rgba(20,35,30,.5));animation:rxtJade .9s .65s cubic-bezier(.2,.8,.3,1) both}
+.rxt .rxt-go small{position:absolute;top:calc(100% + 9px);left:50%;transform:translateX(-50%);padding:3px 8px;white-space:nowrap;font-size:14px;font-weight:700;line-height:1.1;color:#1f2a2a;text-shadow:none;background:#f3ecd6;border:1px solid #c9a65c;border-radius:3px}
+.rxt .rxt-go u small{top:calc(100% - 3px);color:#f6ead0;background:#a5301e;border-color:#a5301e}
+
+/* las piedras protestan si las tocan */
+.rxt .rxt-go b:hover,.rxt .rxt-go i:hover{animation:rxtQueja .35s linear 2}
+
+/* tira de seda con el detalle */
+.rxt .rxt-txt{margin:0;padding:12px 18px 14px;border-top:1px solid #c9a65c;font-size:16px;line-height:1.45;color:#2c3532!important;background:repeating-linear-gradient(0deg,rgba(90,74,40,.05) 0 1px,transparent 1px 3px),linear-gradient(#f1ead3,#e4dab8)}
+.rxt .rxt-txt b{color:#1f6654!important}
+.rxt .rxt-txt em{display:block;margin-bottom:4px;font-style:normal;font-weight:700;font-size:18px;color:#a5301e!important}
+.rxt .rxt-txt span{display:block}
+
+@keyframes rxtCae{0%{opacity:0;transform:translateY(-70px) scale(1.15)}60%{opacity:1}100%{opacity:1;transform:none}}
+@keyframes rxtJade{0%{opacity:0;transform:rotate(-160deg) scale(.4)}100%{opacity:1;transform:none}}
+@keyframes rxtQueja{0%,100%{transform:none}25%{transform:translateX(-3px) rotate(-5deg)}75%{transform:translateX(3px) rotate(5deg)}}
+@media (max-width:480px){.rxt .rxt-go{gap:2%;padding-top:16px;aspect-ratio:auto;height:210px}.rxt .rxt-go>*{width:54px;height:54px;font-size:25px}.rxt .rxt-go u{width:82px;height:82px;font-size:23px;background:radial-gradient(circle,#123f34 0 19px,transparent 20px),url(boveda-jade.webp) 0 0/100% 100%}.rxt .rxt-go small{font-size:12px;padding:3px 5px}}
+@media (prefers-reduced-motion:reduce){.rxt *{animation:none!important}}
