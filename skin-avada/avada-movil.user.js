@@ -56,6 +56,7 @@
       '#avada-temas svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}' +
       '#avada-temas span{display:none!important}#avada-temas button:hover{color:#fff}#avada-temas button:focus-visible{box-shadow:0 0 0 2px #e3b868}' +
       '#avada-temas button[aria-pressed=true]{background:#e3b868;color:#1a0c12}' +
+      '#mpage-body-modern #avada-temas{bottom:138px}' +
       '@media print{#avada-temas{display:none}}';
     function pinta(v) { [].forEach.call(c.querySelectorAll('button'), function (b) { b.setAttribute('aria-pressed', b.value === v); }); }
     OPC.forEach(function (o) {
