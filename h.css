@@ -1,0 +1,123 @@
+/* ===== Firma de Hana, versión corta: varita (.hv), cuaderno (.hc) y moodboard (.hm) ===== */
+@import url('https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@700&family=Jersey+15&display=swap');
+
+/* ===== IMÁGENES DEL MOODBOARD: para cambiarlas, reemplazá los links =====
+   La proporción es ancho/alto de cada imagen. */
+.hm{--img1:url(https://2img.net/i.imgur.com/vsYzcUp.gif);--prop1:750/750;--img2:url(https://2img.net/i.imgur.com/BlUNd8p.jpeg);--prop2:1536/1024}
+
+/* --- varita --- */
+
+.hv{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;
+  font-family:'Gowun Batang',Georgia,serif;font-weight:700}
+.hv *{box-sizing:border-box}
+
+.hv>summary{display:flex;align-items:center;gap:10px;height:36px;padding:0 12px;cursor:pointer;list-style:none;user-select:none;
+  color:#f4e6f6;font-size:17px;border:1px solid #c9973f;border-radius:5px;
+  background:linear-gradient(90deg,#170a1f,#3a1a52 50%,#170a1f)}
+.hv>summary::-webkit-details-marker{display:none}
+.hv>summary::marker{content:""}
+.hv>summary::before{content:"\D558\B098";flex:none;padding:4px 5px;border-radius:3px;font-size:12px;line-height:1;color:#f6e2c0;background:#a3231a}
+.hv>summary::after{content:"abrir";margin-left:auto;font-size:13px;color:#f2b92c}
+.hv[open]>summary::after{content:"cerrar"}
+.hv>summary:hover{border-color:#f6d48a;color:#fff}
+.hv>summary:focus-visible{outline:2px solid #f2b92c;outline-offset:2px}
+.hv[open]>summary{border-radius:5px 5px 0 0;border-bottom-color:#170a1f}
+.hv>br{display:none}
+
+.hv a{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;border-radius:0 0 5px 5px;
+  text-decoration:none!important;background:#170a1f url(varita/caja.webp) 0 0/100% 100%}
+.hv a br{display:none}
+.hv a i{position:absolute;display:block;margin:0;padding:0;border:0;font-size:0;font-style:normal;text-decoration:none}
+
+.hv a i{left:4.5%;top:41%;width:91%;aspect-ratio:900/76;background:url(varita/giro.webp) 0 0/100% 4800%;transform:rotate(-7deg);
+  animation:vhGiro 6s steps(48,jump-none) infinite;transition:transform .8s cubic-bezier(.3,1.4,.5,1)}
+@keyframes vhGiro{from{background-position:0 0}to{background-position:0 100%}}
+.hv a:hover i,.hv a:focus-visible i{transform:translateY(-14%) rotate(-9deg) scale(1.03)}
+
+@media (prefers-reduced-motion:reduce){.hv a i{animation:none}.hv a *{transition:none!important}}
+.hv a::after{content:"Ver completa";position:absolute;right:20px;bottom:20px;padding:6px 10px;border-radius:3px;font-size:13px;line-height:1;color:#f4e6f6;background:rgba(23,10,31,.86)}
+.hv a:hover::after{background:#a3231a}
+.hv a::before{content:"";position:absolute;inset:0;z-index:2;background:url(varita/flor.webp) no-repeat,url(varita/flor.webp) no-repeat,url(varita/flor.webp) no-repeat,url(varita/flor.webp) no-repeat,url(varita/flor.webp) no-repeat;background-position:50% 44%,58.5% 46%,66.5% 34%,76% 37%,86% 25%;background-size:0 0;opacity:0;transition:background-size .7s cubic-bezier(.2,1.6,.4,1),opacity .2s}
+.hv a:hover::before,.hv a:focus-visible::before{opacity:1;background-size:46px,40px,44px,36px,32px}
+
+/* --- cuaderno --- */
+
+.hc{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;font-family:'Jersey 15',monospace;font-weight:400}
+.hc *{box-sizing:border-box}
+.hc br{display:none}
+
+.hc>summary{position:relative;display:flex;align-items:center;height:36px;padding:0 16px 3px 46px;cursor:pointer;list-style:none;user-select:none;
+  font-size:22px;line-height:1;color:#fffaf3;text-shadow:0 2px 0 #2a2145;border:0;border-image:url(cuaderno-hana/btn.webp) 28 fill/12px}
+.hc>summary::-webkit-details-marker{display:none}
+.hc>summary::marker{content:""}
+.hc>summary::before{content:"";position:absolute;left:8px;bottom:5px;width:34px;height:27px;background:url(cuaderno-hana/carita.webp) 50% 100%/auto 27px no-repeat}
+.hc>summary::after{content:"Abrir";margin-left:auto;font-size:18px;color:#f3cf7a}
+.hc[open]>summary::after{content:"Cerrar"}
+.hc>summary:hover{color:#f3cf7a;border-image-source:url(cuaderno-hana/btn_on.webp)}
+.hc>summary:focus-visible{outline:2px solid #f3cf7a;outline-offset:1px}
+
+.hc div{position:relative;display:block;width:100%;aspect-ratio:5/2;overflow:hidden;container-type:inline-size;background:#2a2145 url(cuaderno-hana/escena.webp) 0 0/100% 100%;border-radius:0 0 4px 4px}
+.hc div{background:linear-gradient(90deg,rgba(30,22,54,.72),rgba(30,22,54,.5) 40%,rgba(30,22,54,0) 56%),url(cuaderno-hana/escena.webp) 0 0/100% 100%}
+
+.hc div::after{content:"";position:absolute;left:44%;top:4%;width:54%;height:78%;background:radial-gradient(closest-side,rgba(255,206,110,.55),rgba(255,180,90,.2) 60%,transparent);mix-blend-mode:screen;opacity:.15;transition:opacity .9s steps(6);pointer-events:none}
+.hc div:hover::after{opacity:1}
+
+.hc div a{position:absolute;z-index:4;margin:0;padding:0;text-align:center;text-decoration:none!important;font-family:'Jersey 15',monospace;font-weight:400}
+.hc div a:nth-of-type(1){left:3cqw;top:2.6cqw;text-align:left;font-size:9.6cqw;line-height:.72;color:#fffaf3!important;text-shadow:0 .5cqw 0 #85536b,0 .9cqw 0 #2a2145,.4cqw 0 0 #2a2145,-.4cqw 0 0 #2a2145,0 -.4cqw 0 #2a2145}
+.hc div a:nth-of-type(1)::before{content:"Cuaderno de";display:block;font-size:4.5cqw;line-height:.9;color:#f3cf7a}
+.hc div a:nth-of-type(n+2){width:21.6cqw;height:6.6cqw;font-size:3.9cqw;line-height:5.7cqw;white-space:nowrap;color:#fffaf3!important;text-shadow:0 .3cqw 0 #2a2145;border-image:url(cuaderno-hana/btn.webp) 28 fill/2cqw}
+.hc div a:nth-of-type(even){left:2.4cqw}
+.hc div a:nth-of-type(odd):not(:first-of-type){left:24.6cqw}
+.hc div a:nth-of-type(2),.hc div a:nth-of-type(3){top:16.6cqw}
+.hc div a:nth-of-type(4),.hc div a:nth-of-type(5){top:23.8cqw}
+.hc div a:nth-of-type(6),.hc div a:nth-of-type(7){top:31cqw}
+.hc div a:nth-of-type(5){font-size:3.3cqw}
+.hc div a:nth-of-type(7){border-image-source:url(cuaderno-hana/btnm.webp)}
+.hc div a:nth-of-type(n+2):hover,.hc div a:nth-of-type(n+2):focus-visible{color:#f3cf7a!important;border-image-source:url(cuaderno-hana/btn_on.webp)}
+.hc div a:nth-of-type(7):hover,.hc div a:nth-of-type(7):focus-visible{border-image-source:url(cuaderno-hana/btnm_on.webp)}
+.hc div a:nth-of-type(1):hover{color:#f3cf7a!important}
+.hc div a:focus-visible{outline:2px solid #f3cf7a}
+
+.hc div i{position:absolute;z-index:3;left:57.5%;bottom:2.5%;width:19.2cqw;height:24cqw;margin:0;font-size:0;background:url(cuaderno-hana/hana.webp) 0 0/300% 100%;animation:hcOjos 4.6s steps(1) infinite}
+.hc div:hover i{animation:hcChau .9s steps(1) infinite}
+@keyframes hcOjos{0%,94%{background-position:0 0}95%,98%{background-position:50% 0}99%{background-position:0 0}}
+@keyframes hcChau{0%{background-position:100% 0;transform:none}50%{background-position:100% 0;transform:translateY(-.8cqw)}}
+
+.hc div a:only-of-type{inset:0;left:0;top:0;padding:2.6cqw 3cqw;width:auto}
+.hc div a:only-of-type::after{content:"Entrar";position:absolute;left:3cqw;top:22cqw;width:28cqw;height:8cqw;font-size:4.6cqw;line-height:7cqw;text-align:center;text-shadow:0 .3cqw 0 #2a2145;border-image:url(cuaderno-hana/btn.webp) 28 fill/2cqw}
+.hc div a:only-of-type:hover::after{border-image-source:url(cuaderno-hana/btn_on.webp)}
+.hc div::before{content:"";position:absolute;z-index:2;left:53%;top:78%;width:5cqw;height:5cqw;background:url(cuaderno-hana/flores.webp) 0 0/300% 100%;opacity:0}
+.hc div:hover::before{animation:hcBrota 1.1s steps(1) .1s both}
+.hc div i::before,.hc div i::after{content:"";position:absolute;width:5cqw;height:5cqw;background:url(cuaderno-hana/flores.webp) 0 0/300% 100%;opacity:0}
+.hc div i::before{left:-.5cqw;bottom:-.8cqw}.hc div i::after{right:-3cqw;bottom:.6cqw}
+.hc div:hover i::before{animation:hcBrota 1.1s steps(1) .4s both}.hc div:hover i::after{animation:hcBrota 1.1s steps(1) .7s both}
+@keyframes hcBrota{0%{opacity:0}5%{opacity:1;background-position:0 0}45%{opacity:1;background-position:50% 0}90%,100%{opacity:1;background-position:100% 0}}
+
+/* --- moodboard --- */
+
+.hm{display:block;box-sizing:border-box;width:500px;max-width:100%;margin:4px auto;padding:0;text-align:left;line-height:1;font-family:'Jersey 15',monospace;font-weight:400}
+.hm *{box-sizing:border-box}
+.hm br{display:none}
+
+.hm>summary{position:relative;display:flex;align-items:center;height:36px;padding:0 16px 3px 46px;cursor:pointer;list-style:none;user-select:none;
+  font-size:22px;line-height:1;color:#fffaf3;text-shadow:0 2px 0 #4a2340;border:0;border-image:url(moodboard-hana/btnm.webp) 28 fill/12px}
+.hm>summary::-webkit-details-marker{display:none}
+.hm>summary::marker{content:""}
+.hm>summary::before{content:"";position:absolute;left:11px;top:4px;width:29px;height:26px;background:url(moodboard-hana/flor.webp) 50% 50%/contain no-repeat}
+.hm>summary::after{content:"Abrir";margin-left:auto;font-size:18px;color:#ffe3a3}
+.hm[open]>summary::after{content:"Cerrar"}
+.hm>summary:hover{color:#ffe3a3;border-image-source:url(moodboard-hana/btnm_on.webp)}
+.hm>summary:hover::before{animation:hmBaila .6s steps(1) infinite}
+@keyframes hmBaila{0%{transform:rotate(-9deg)}50%{transform:rotate(9deg)}}
+.hm>summary:focus-visible{outline:2px solid #f3cf7a;outline-offset:1px}
+
+.hm p{margin-bottom:0;font-size:0;position:relative;margin-top:2px;padding:29px 22px 20px;background:linear-gradient(#fdf3e6,#fdf3e6) 50% 60%/calc(100% - 24px) calc(100% - 32px) no-repeat}
+.hm p::after{content:"";position:absolute;inset:0;border:0 solid transparent;border-image:url(moodboard-hana/dialogo.webp) 90 90 34 90/54px 54px 20px;pointer-events:none}
+
+.hm p::before{content:"";display:block;aspect-ratio:var(--prop1);background:var(--img1) 50% 50%/cover;border:2px solid #4a2f5e;box-sizing:border-box}
+.hm p i{display:block;font-size:0}
+.hm p i::before{content:"";display:block;aspect-ratio:920/72;margin:7px 0 0;background:url(moodboard-hana/fila.webp) 0 100%/100% 300% no-repeat;animation:hmBrota 1.8s steps(1) .3s both}
+.hm p i::after{content:"";display:block;aspect-ratio:var(--prop2);background:var(--img2) 50% 50%/cover;border:2px solid #4a2f5e;box-sizing:border-box}
+@keyframes hmBrota{0%{background-position:0 0}40%{background-position:0 50%}80%,100%{background-position:0 100%}}
+
+@media (prefers-reduced-motion:reduce){.hv *,.hc *,.hm *,.hc div::before,.hc i::before,.hc i::after,.hm i::before{animation:none!important;transition:none!important}}
