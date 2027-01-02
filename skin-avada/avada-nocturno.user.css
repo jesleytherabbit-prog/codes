@@ -1,17 +1,19 @@
 /* ==UserStyle==
 @name         Avada Nocturno
 @namespace    hana-park
-@version      3.2.2
+@version      3.3.0
 @updateURL    https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nocturno.user.css
 @description  Skin personal para Harry Potter Avada Kedavra: noche, dorado y las cuatro casas.
 @author       Hana Park
 @license      CC-BY-3.0
 @preprocessor default
 @var color acento "Color de acento" #d6bd8f
+@var select tema "Tema" {"chino:Año Nuevo Chino 2034*": "chino", "noche:Nocturno (original)": "noche"}
 @var range texto "Tamaño del texto de los posts" [15, 12, 20, 1, 'px']
 ==/UserStyle== */
 /* Íconos: game-icons.net (Lorc, Delapouite y colaboradores), licencia CC BY 3.0 */
 /* Castillo y Hogsmeade: fotos de HarshLight (flickr / Wikimedia Commons), CC BY 2.0, editadas. Copas: Snowman Guy, dominio publico. */
+/* Año Nuevo 2034: todas las imágenes nuevas son de dominio público o CC0 (Wikimedia Commons, The Met). Portada: Wang Ximeng, Mil li de ríos y montañas (1113); emperador Huizong, Grullas auspiciosas (1112); Jin Nong, Ciruelos en flor (1757, The Met); faroles, foto de Alisa Anton (CC0). Tablón: insignia militar con tigre, s. XVIII (The Met). Secciones: Yelü Chucai (caligrafía), Huizong (reunión elegante), Chen Rong (Nueve dragones, 1244), Zhang Zeduan (Festival Qingming), Yao Wenhan (Año Nuevo), emperador Xuande (Gatitos), Doce bellezas y cacería del tigre (corte Qing). */
 /* Mundo magico: Gringotts, HarshLight (CC BY 2.0); cartel de Knockturn, Eliedion (CC BY-SA 4.0, y esa imagen editada tambien); Ministerio, Martin Lewison (CC BY 2.0); castillo Eilean Donan, krb&nah (CC BY 2.0); Expreso, The Conmunity - Pop Culture Geek (CC BY 2.0); callejon Diagon, Troy Jarrell (CC0). Todas de Wikimedia Commons y editadas. */
 /* Resto de fotos: Pixabay (1483681, 3303888, 5347676, 4730128, 1869579, 7612415, 5137269, 2324875, 694730, 4387886, 6853130, 3603190, 6858400), editadas. Letra: IM Fell Double Pica y Nunito (SIL OFL) */
 @-moz-document domain("hp-avada-kedavra.foroactivo.com") {
@@ -20,6 +22,7 @@
 @font-face{font-family:"Nunito";font-style:normal;font-weight:400 700;font-display:swap;src:url("https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofINeaBTMnFcQ.woff2") format("woff2")}
 /* ===== PALETA (tocá acá para cambiar colores) ===== */
 :root{
+  --r0:18 21 36;--r1:30 34 54;--r3:48 53 79;--rf:150 164 205;--ra:214 189 143;
   --n0:#141726;--n1:#1e2236;--n2:#262a42;--n3:#30354f;
   --ln:rgba(241,234,223,.11);--aro:rgba(180,151,104,.45);
   --tx:#e6dfd6;--mu:#a7a1b6;--cr:#f1eadf;--ac:var(--acento,#d6bd8f);--oro:#b49768;
@@ -29,7 +32,7 @@
 }
 
 /* ===== FONDO Y CABECERA ===== */
-html{background:var(--n0)}
+html{background:none}
 body#phpbb{position:relative;color:var(--mu);font-family:var(--ui);background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='900' height='700' fill='%23f1eadf'%3E%3Ccircle cx='0' cy='313' r='0.6' opacity='0.14'/%3E%3Ccircle cx='774' cy='286' r='0.8' opacity='0.31'/%3E%3Ccircle cx='425' cy='197' r='0.6' opacity='0.41'/%3E%3Ccircle cx='127' cy='266' r='0.8' opacity='0.45'/%3E%3Ccircle cx='344' cy='59' r='0.6' opacity='0.41'/%3E%3Ccircle cx='533' cy='388' r='0.7' opacity='0.21'/%3E%3Ccircle cx='277' cy='557' r='0.4' opacity='0.20'/%3E%3Ccircle cx='518' cy='499' r='0.4' opacity='0.27'/%3E%3Ccircle cx='798' cy='365' r='0.5' opacity='0.36'/%3E%3Ccircle cx='863' cy='224' r='1.0' opacity='0.13'/%3E%3Ccircle cx='646' cy='566' r='1.1' opacity='0.23'/%3E%3Ccircle cx='150' cy='560' r='1.1' opacity='0.41'/%3E%3Ccircle cx='900' cy='560' r='0.7' opacity='0.22'/%3E%3Ccircle cx='554' cy='17' r='1.1' opacity='0.45'/%3E%3Ccircle cx='317' cy='612' r='0.4' opacity='0.39'/%3E%3Ccircle cx='856' cy='385' r='0.9' opacity='0.32'/%3E%3Ccircle cx='768' cy='304' r='1.0' opacity='0.52'/%3E%3Ccircle cx='383' cy='568' r='0.8' opacity='0.21'/%3E%3Ccircle cx='43' cy='36' r='1.0' opacity='0.16'/%3E%3Ccircle cx='316' cy='386' r='0.7' opacity='0.31'/%3E%3Ccircle cx='95' cy='265' r='0.5' opacity='0.35'/%3E%3Ccircle cx='496' cy='647' r='0.5' opacity='0.51'/%3E%3Ccircle cx='895' cy='542' r='0.8' opacity='0.27'/%3E%3Ccircle cx='775' cy='452' r='0.8' opacity='0.24'/%3E%3Ccircle cx='480' cy='180' r='1.1' opacity='0.35'/%3E%3Ccircle cx='819' cy='103' r='0.5' opacity='0.50'/%3E%3Ccircle cx='622' cy='202' r='1.0' opacity='0.27'/%3E%3Ccircle cx='791' cy='338' r='0.8' opacity='0.21'/%3E%3Ccircle cx='90' cy='559' r='1.0' opacity='0.22'/%3E%3Ccircle cx='682' cy='238' r='1.0' opacity='0.29'/%3E%3Ccircle cx='1' cy='14' r='0.4' opacity='0.34'/%3E%3Ccircle cx='266' cy='566' r='0.6' opacity='0.38'/%3E%3Ccircle cx='891' cy='345' r='0.9' opacity='0.19'/%3E%3Ccircle cx='588' cy='346' r='0.6' opacity='0.23'/%3E%3C/svg%3E"),radial-gradient(900px 500px at 50% -180px,rgba(169,104,121,.16),transparent 70%),radial-gradient(700px 400px at 100% 10%,rgba(130,123,154,.1),transparent 70%),#171a2b!important;background-attachment:fixed!important}
 body#phpbb:has(#page-header)::before{content:"";position:absolute;inset:-5px 0 auto 0;height:565px;background:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-castillo.webp") center top/auto 100% no-repeat;-webkit-mask:linear-gradient(#000 70%,transparent);mask:linear-gradient(#000 70%,transparent);pointer-events:none}
 #wrap{position:relative;width:clamp(960px,100vw - 385px,1180px)!important;background:none!important;border:0!important}
@@ -178,7 +181,7 @@ ul.topiclist dl.icon{display:grid!important;grid-template-columns:minmax(0,1fr) 
 ul.topiclist dl.icon>*{float:none!important;width:auto!important;height:auto!important;min-height:0!important;margin:0!important;border:0!important;background:none!important;position:static!important;box-sizing:border-box}
 li.header dl.icon>:first-child{padding:0 16px!important}
 li.row{border:0!important;border-top:1px solid var(--ln)!important;background:none!important;transition:background .2s}
-li.row:hover{background:rgba(48,53,79,.4)!important}
+li.row:hover{background:rgb(var(--r3)/.4)!important}
 dd.topics,dd.posts,dd.views{font:15px/1.3 var(--ui)!important;color:var(--tx)!important;text-align:center!important}
 dd.lastpost{font:14px/1.4 var(--ui)!important;color:var(--mu)!important;padding:12px 14px 12px 6px!important}
 dd.lastpost span{font-family:var(--ui)!important;float:none!important;text-transform:none!important}
@@ -193,7 +196,7 @@ li.header dd.topics,li.header dd.posts,li.header dd.views{text-align:center!impo
 .forums dd.dterm>div>*{grid-column:2;width:auto!important;height:auto!important}
 .forums dd.dterm>div::before{content:"";box-sizing:border-box;grid-column:1;grid-row:1/5;width:58px;height:58px;border-radius:50%;background:var(--n2) var(--i-scroll-unfurled) center/54% no-repeat;box-shadow:0 0 0 1px var(--aro);transition:.25s}
 li.row:hover .dterm>div::before{box-shadow:0 0 0 1px var(--ac)}
-.forums dl.icon[style*="nuevo-10"] dd.dterm>div::before{background-color:var(--n3);box-shadow:0 0 0 2px var(--ac),0 0 16px rgba(214,189,143,.35)}
+.forums dl.icon[style*="nuevo-10"] dd.dterm>div::before{background-color:var(--n3);box-shadow:0 0 0 2px var(--ac),0 0 16px rgb(var(--ra)/.35)}
 .forums .hierarchy,a.forumtitle{display:block!important;position:static!important;padding:0!important;margin:0!important;background:none!important;text-transform:none!important;text-indent:0!important}
 a.forumtitle{font:italic 400 25px/1.15 var(--tit)!important;color:var(--cr)!important;text-decoration:none!important}
 a.forumtitle::after{text-transform:none!important}
@@ -326,7 +329,7 @@ ul.topics dl.icon>dd.dterm{position:relative!important;padding:11px 10px 11px 62
 .topics dl[style*="anunci"] dd.dterm::before{background-image:var(--i-bugle-call)}
 .topics dl[style*="import"] dd.dterm::before{background-image:var(--i-north-star-shuriken)}
 .topics dl[style*="cerrad"] dd.dterm::before{background-image:var(--i-padlock);opacity:.6}
-.topics dl[style*="nuevo"] dd.dterm::before{box-shadow:0 0 0 2px var(--ac),0 0 12px rgba(214,189,143,.35)}
+.topics dl[style*="nuevo"] dd.dterm::before{box-shadow:0 0 0 2px var(--ac),0 0 12px rgb(var(--ra)/.35)}
 a.topictitle{font:600 15.5px/1.35 var(--ui)!important;color:var(--cr)!important;text-decoration:none!important}
 a.topictitle:hover{color:var(--ac)!important}
 .pagination a,.pagination strong{font-family:var(--ui)!important}
@@ -365,7 +368,7 @@ a.button1:hover,input.button1:hover,input.button2:hover,button.button2:hover{bac
 .buttons a>.i_post,.buttons a>.i_reply,.i_icon_quote,.i_icon_edit{display:none!important}
 .buttons a:has(>.i_post),.buttons a:has(>.i_reply),.profile-icons a:has(img){display:inline-flex!important;justify-content:center;width:auto!important;border-radius:999px;text-decoration:none!important}
 .buttons a:has(>.i_post),.buttons a:has(>.i_reply){margin-right:6px;padding:8px 18px;font:700 15px var(--ui);background:var(--n3);color:var(--tx)!important}
-.buttons a:has(>.i_reply){background:var(--oro);color:#1b1e30!important}
+.buttons a:has(>.i_reply){background:var(--oro);color:var(--n0)!important}
 .buttons a:has(>.i_post)::after{content:"Nuevo tema"}
 .buttons a:has(>.i_reply)::after{content:"Responder"}
 .profile-icons a:has(.i_icon_quote),.profile-icons a:has(.i_icon_edit){padding:4px 12px;font:600 12px var(--ui);color:var(--mu)!important;box-shadow:inset 0 0 0 1px var(--ln)}
@@ -419,11 +422,11 @@ body#phpbb:has(#page-header)::after{content:"";position:absolute;inset:0 0 auto 
 #logo{margin-right:-87px!important;height:520px!important;background:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/avada-nombre.webp") center bottom/min(840px,92%) auto no-repeat!important}
 
 /* riel de navegación */
-#page-header .navbar{position:fixed;z-index:60;box-sizing:border-box;right:max(4px,calc(50% - var(--w)/2));top:40px;bottom:14px;height:fit-content;margin:auto 0!important;width:78px;padding:10px 0!important;border-radius:14px!important;background:rgba(18,21,36,.82)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+#page-header .navbar{position:fixed;z-index:60;box-sizing:border-box;right:max(4px,calc(50% - var(--w)/2));top:40px;bottom:14px;height:fit-content;margin:auto 0!important;width:78px;padding:10px 0!important;border-radius:14px!important;background:rgb(var(--r0)/.82)!important;-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
 #page-header div.navbar ul.linklist.navlinks{flex-direction:column;flex-wrap:nowrap;gap:0;padding:0!important}
 #page-header a.mainmenu{display:flex;flex-direction:column;align-items:center;gap:5px;padding:9px 2px 8px;border-radius:0;font:600 11.5px/1.1 var(--ui)!important}
 #page-header a.mainmenu::before{content:"";width:25px;height:25px;background:center/contain no-repeat;opacity:.72;transition:.2s}
-#page-header a.mainmenu:hover{background:rgba(214,189,143,.1)}
+#page-header a.mainmenu:hover{background:rgb(var(--ra)/.1)}
 #page-header a.mainmenu:hover::before{opacity:1;transform:translateY(-2px)}
 #page-header #search_menu{right:84px;left:auto;top:120px;background:var(--n1)!important;border:1px solid var(--ln);border-radius:12px;font-size:14px;padding:10px}
 #search_menu .row2,#search_menu .row3{background:none!important}
@@ -441,7 +444,7 @@ body#phpbb:has(#page-header)::after{content:"";position:absolute;inset:0 0 auto 
 #page-header a.mainmenu:has(#i_icon_mini_login)::before{background-image:var(--i-key)}
 
 /* barra de arriba */
-#rep-mail-bar .padder{background:rgba(18,21,36,.88)!important}
+#rep-mail-bar .padder{background:rgb(var(--r0)/.88)!important}
 
 /* columna */
 #left{float:left!important;margin:0 14px 0 0!important;box-shadow:none!important;border-radius:0!important}
@@ -451,7 +454,7 @@ body:has(.post) #left>*:not(#rep-mail-bar):not(a){display:none!important}
 
 /* portada: tablón */
 .panel.introduction{position:relative;margin:58px 0 26px!important;padding:26px 24px 20px 244px!important;border-radius:4px 16px 16px 4px!important;overflow:visible!important}
-.panel.introduction::before{content:"";position:absolute;left:18px;top:-34px;bottom:18px;width:200px;border-radius:100px 100px 4px 4px;background:linear-gradient(transparent 55%,rgba(30,34,54,.9)),url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/tarjeta.webp") 30% 0/cover;box-shadow:0 0 0 1px var(--aro),0 24px 40px -18px #000}
+.panel.introduction::before{content:"";position:absolute;left:18px;top:-34px;bottom:18px;width:200px;border-radius:100px 100px 4px 4px;background:linear-gradient(transparent 55%,rgb(var(--r1)/.9)),url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/tarjeta.webp") 30% 0/cover;box-shadow:0 0 0 1px var(--aro),0 24px 40px -18px #000}
 .panel.introduction::after{content:"";position:absolute;left:2px;top:84px;width:238px;aspect-ratio:560/341;background:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/lechuza.webp") center/contain no-repeat;filter:drop-shadow(0 14px 14px rgba(8,10,20,.55));pointer-events:none}
 .mes-txt{margin:0!important}
 .mes-txt>center:has(img[src*="WpIBpyI"]){text-align:left;line-height:1}
@@ -481,7 +484,7 @@ body:has(.post) #left>*:not(#rep-mail-bar):not(a){display:none!important}
 body:has(#es-cuerpo) #main-content .forabg{counter-increment:cat;background:none!important;border:0!important;box-shadow:none!important;border-radius:0!important;margin:0 0 34px;overflow:visible}
 body:has(#es-cuerpo) #main-content .forabg::before{display:none}
 body:has(#es-cuerpo) .forabg li.header{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;height:142px;padding:0!important;overflow:hidden;isolation:isolate}
-body:has(#es-cuerpo) .forabg li.header::before{position:absolute;z-index:-1;left:50%;top:50%;transform:translate(-50%,-54%);font:italic 400 168px/1 var(--tit);white-space:nowrap;color:transparent;background:linear-gradient(rgba(150,164,205,.17),rgba(150,164,205,.03) 88%);-webkit-background-clip:text;background-clip:text;padding:0 30px 20px}
+body:has(#es-cuerpo) .forabg li.header::before{position:absolute;z-index:-1;left:50%;top:50%;transform:translate(-50%,-54%);font:italic 400 168px/1 var(--tit);white-space:nowrap;color:transparent;background:linear-gradient(rgb(var(--rf)/.17),rgb(var(--rf)/.03) 88%);-webkit-background-clip:text;background-clip:text;padding:0 30px 20px}
 body:has(#es-cuerpo) .forabg li.header::after{content:counter(cat,upper-roman);order:-1;font:400 50px/1 var(--tit);color:var(--c)}
 body:has(#es-cuerpo) .forabg li.header>dl.icon{display:block!important;width:auto!important}
 body:has(#es-cuerpo) .forabg li.header>dl>dd:not(:first-child){display:none!important}
@@ -506,7 +509,7 @@ ul.topiclist.forums::before,ul.topiclist.forums::after{display:none!important}
 .forums li.row>dl.icon{grid-template-columns:minmax(0,1fr) auto auto!important;grid-template-rows:1fr auto;gap:0 14px;height:100%;min-height:174px;box-sizing:border-box;padding:18px 18px 12px!important}
 .forums dd.dterm{grid-column:1/-1;align-self:start;padding:0 0 12px!important}
 .forums dd.dterm>div{grid-template-columns:50px minmax(0,1fr)!important;column-gap:14px!important}
-.forums dd.dterm>div::before{width:48px;height:48px;border-radius:5px;background-color:rgba(18,21,36,.75)!important;background-size:60%}
+.forums dd.dterm>div::before{width:48px;height:48px;border-radius:5px;background-color:rgb(var(--r0)/.75)!important;background-size:60%}
 .forums dl.icon[style*="nuevo-10"] dd.dterm>div::before{box-shadow:0 0 0 2px var(--c),0 0 20px -1px var(--c)}
 a.forumtitle{font:italic 400 27px/1.1 var(--tit)!important;margin-bottom:4px!important}
 a.forumtitle::before{position:absolute;z-index:-1;right:10px;top:-26px;font:italic 400 210px/1 var(--tit);color:transparent;background:linear-gradient(var(--c),transparent 92%);-webkit-background-clip:text;background-clip:text;opacity:.42;padding:0 14px 0 20px;transition:opacity .3s}
@@ -545,13 +548,13 @@ li.row:hover a.forumtitle::before{opacity:.7}
 .forums li.row:has(a.forumtitle[href*="/f180-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-expreso.webp");--py:58%}
 .forums li.row:has(a.forumtitle[href*="/f205-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-muggle.webp")}
 .forums li.row:has(a.forumtitle[href*="/f294-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-reserva.webp");--py:38%}
-body#phpbb .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f70-"],[href*="/f71-"],[href*="/f72-"],[href*="/f73-"],[href*="/f74-"],[href*="/f75-"],[href*="/f76-"],[href*="/f77-"],[href*="/f83-"],[href*="/f171-"],[href*="/f180-"],[href*="/f205-"],[href*="/f294-"])){background:linear-gradient(90deg,var(--n1) 34%,rgba(30,34,54,.72) 56%,rgba(30,34,54,.12) 74%,rgba(30,34,54,.05)),var(--art) right var(--py,35%)/min(74%,620px) auto no-repeat,var(--n1)!important}
+body#phpbb .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f70-"],[href*="/f71-"],[href*="/f72-"],[href*="/f73-"],[href*="/f74-"],[href*="/f75-"],[href*="/f76-"],[href*="/f77-"],[href*="/f83-"],[href*="/f171-"],[href*="/f180-"],[href*="/f205-"],[href*="/f294-"])){background:linear-gradient(90deg,var(--n1) 34%,rgb(var(--r1)/.72) 56%,rgb(var(--r1)/.12) 74%,rgb(var(--r1)/.05)),var(--art) right var(--py,35%)/min(74%,620px) auto no-repeat,var(--n1)!important}
 body#phpbb .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f70-"],[href*="/f71-"],[href*="/f72-"],[href*="/f73-"],[href*="/f74-"],[href*="/f75-"],[href*="/f76-"],[href*="/f77-"],[href*="/f83-"],[href*="/f171-"],[href*="/f180-"],[href*="/f205-"],[href*="/f294-"])){grid-column:1/-1;min-height:224px}
 body#phpbb .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f70-"],[href*="/f71-"],[href*="/f72-"],[href*="/f73-"],[href*="/f74-"],[href*="/f75-"],[href*="/f76-"],[href*="/f77-"],[href*="/f83-"],[href*="/f171-"],[href*="/f180-"],[href*="/f205-"],[href*="/f294-"]))>dl.icon{min-height:222px;width:66%}
 body#phpbb .forums li.row:has(a.forumtitle:is([href*="/f2-"],[href*="/f3-"],[href*="/f4-"],[href*="/f12-"],[href*="/f21-"],[href*="/f24-"],[href*="/f39-"],[href*="/f56-"],[href*="/f70-"],[href*="/f71-"],[href*="/f72-"],[href*="/f73-"],[href*="/f74-"],[href*="/f75-"],[href*="/f76-"],[href*="/f77-"],[href*="/f83-"],[href*="/f171-"],[href*="/f180-"],[href*="/f205-"],[href*="/f294-"])) a.forumtitle::before{right:auto;left:0;top:-18px;opacity:.3}
 
 /* columna derecha */
-#left>center,#left .module{border-radius:6px!important;background:rgba(30,34,54,.82)!important}
+#left>center,#left .module{border-radius:6px!important;background:rgb(var(--r1)/.82)!important}
 #left div:has(>img[src*="6piGCPA"])::after,#left :has(>img)::after{font-weight:400}
 
 #main,#main-content{overflow:visible!important}
@@ -565,7 +568,7 @@ body:has(#es-cuerpo) #picture_legend{display:none!important}
 #es-cuerpo{box-sizing:border-box;padding:18px!important}
 #es-cuerpo table{width:100%!important;table-layout:fixed;border-spacing:0}
 #es-cuerpo td{vertical-align:top;padding:0 6px!important}
-#es-rec{box-sizing:border-box;width:100%!important;margin:0!important;padding:14px 16px!important;height:260px!important;overflow:auto!important;font:13.5px/1.6 var(--ui)!important;text-align:left!important;background:rgba(18,21,36,.35)!important}
+#es-rec{box-sizing:border-box;width:100%!important;margin:0!important;padding:14px 16px!important;height:260px!important;overflow:auto!important;font:13.5px/1.6 var(--ui)!important;text-align:left!important;background:rgb(var(--r0)/.35)!important}
 #es-tit::first-letter{text-transform:uppercase}
 #es-recp{height:auto!important;padding:7px 10px!important}
 #es-esta{display:flex;gap:8px;margin:10px 6px 0!important;width:auto!important}
@@ -738,7 +741,7 @@ body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(
 #left tr:has(>td>a>.group-14){--b:#ab9cdb}
 /* censo */
 #left #censo{opacity:1!important;filter:none!important;padding:2px 0!important;width:42px}
-#left #censo a{color:#141726!important;font:700 12.5px/1.35 var(--ui)!important}
+#left #censo a{color:var(--n0)!important;font:700 12.5px/1.35 var(--ui)!important}
 #left #censo[style*="#A3000D" i]{background:#c27880!important}
 #left #censo[style*="#DAA515" i]{background:#cda95f!important}
 #left #censo[style*="#316996" i]{background:#7c9ac4!important}
@@ -774,7 +777,7 @@ body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(
 #phpbb #tabs a span{display:block;float:none!important;background:none!important;padding:8px 13px!important;font:600 13px/1.3 var(--ui)!important;color:var(--tx)!important}
 #phpbb #tabs a:hover{background:var(--n3)!important}
 #phpbb #tabs .activetab a{background:var(--ac)!important;box-shadow:none}
-#phpbb #tabs .activetab a span,#phpbb #tabs .activetab a:hover span{color:#141726!important}
+#phpbb #tabs .activetab a span,#phpbb #tabs .activetab a:hover span{color:var(--n0)!important}
 #phpbb #tabs{height:auto!important;overflow:visible!important}
 #phpbb #tabs::after{content:"";display:block;clear:both}
 /* tablas */
@@ -783,7 +786,7 @@ body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(
 #phpbb table.table1 tbody tr{border-color:var(--ln)!important;background:none!important}
 #phpbb #main-content table:is(.table1,.forumline) td{border-color:var(--ln)!important;color:var(--mu)!important}
 #phpbb #main :is(.row1,.row2,.row3),#phpbb :is(.memberlist_row_1,.chatbox_row_1,.chatbox_row_2,.chatbox_row_3){background:var(--n1)!important}
-#phpbb #main table tbody tr:nth-child(even)>:is(.row1,.row2,.row3),#phpbb #main table.table1 tbody tr:nth-child(even)>td{background:rgba(48,53,79,.38)!important}
+#phpbb #main table tbody tr:nth-child(even)>:is(.row1,.row2,.row3),#phpbb #main table.table1 tbody tr:nth-child(even)>td{background:rgb(var(--r3)/.38)!important}
 #phpbb #main table:is(.table1,.forumline) tbody tr:hover>td{background:var(--n3)!important}
 /* cajas sueltas */
 #phpbb :is(#profile-advanced-details .message-header,#calendar ul,#mini-calendar ul,.chatbox,#chatbox_header,.chatbox .forabg,#chatbox_members .member-title,#chatbox_channels .member-title,#chatbox_contextmenu,#chatbox_contextmenu p,#login_popup,#like_popup,#inactive_popup,#push-answer,.blog_cal-border,.resizebox,.fb_or,.module-advert,.AD_Thumb,.AD_ListDesc li,.AD_ListOptions li,.AD_SearchBox,.AD_PreviewContent,.filter_ads,.EV_ListOptions li,.EV_ListMonth,.EV_ListMonth span,.EV_Item,.container-imgs-list,#footer_widgets,.activity-feed,.attachbox,#sceditor_smilies,#smiley-box,.smile-status-box,#smiley-box-wysiwyg,.fa_like_list,.fa_dislike_list,.option_voters_list,.jqmWindow){background-color:var(--n2)!important;border-color:var(--ln)!important;color:var(--tx)!important}
@@ -797,7 +800,7 @@ body:has(.post,ul.topics,#es-cuerpo) #main-content>div:first-child:has(+div+:is(
 #phpbb #main img:is([alt="Bandeja de envío"],[title="Bandeja de envío"]){background-image:var(--i-hourglass)}
 #phpbb #main img:is([alt="Elementos Guardados"],[title="Elementos Guardados"]){background-image:var(--i-locked-chest)}
 #phpbb #main a[href*="folder="]:hover img{background-color:var(--n3);box-shadow:0 0 0 1px var(--ac)}
-#phpbb #main a[href$="privmsg?mode=post"]:has(>img){display:inline-flex!important;width:auto!important;height:auto!important;margin:4px 0 8px;padding:8px 18px;border-radius:999px;background:var(--oro);font:700 15px/1.2 var(--ui);color:#141726!important;text-decoration:none!important}
+#phpbb #main a[href$="privmsg?mode=post"]:has(>img){display:inline-flex!important;width:auto!important;height:auto!important;margin:4px 0 8px;padding:8px 18px;border-radius:999px;background:var(--oro);font:700 15px/1.2 var(--ui);color:var(--n0)!important;text-decoration:none!important}
 #phpbb #main a[href$="privmsg?mode=post"]:has(>img):hover{background:var(--ac)}
 #phpbb #main a[href$="privmsg?mode=post"]>img{display:none!important}
 #phpbb #main a[href$="privmsg?mode=post"]:has(>img)::after{content:"Nueva lechuza"}
@@ -810,7 +813,7 @@ body:not(#phpbb):not(#mpage-body-modern) :is(table,tr,td,.row1,.row2,.row3,.pane
 html:has(>body:not(#phpbb):not(#mpage-body-modern)){background:var(--n1)!important}
 
 /* ===== MENSAJE PRIVADO ABIERTO ===== */
-#phpbb #main a:is([href*="privmsg"][href*="mode=reply"],:has(>.i_reply)):not(:has(>.i_icon_quote)):has(>img){display:inline-flex!important;width:auto!important;height:auto!important;margin:4px 0;padding:8px 18px;border-radius:999px;background:var(--oro);font:700 15px/1.2 var(--ui);color:#141726!important;text-decoration:none!important}#phpbb #main a:is([href*="privmsg"][href*="mode=reply"],:has(>.i_reply)):not(:has(>.i_icon_quote)):has(>img):hover{background:var(--ac)}#phpbb #main a:is([href*="privmsg"][href*="mode=reply"],:has(>.i_reply)):not(:has(>.i_icon_quote)):has(>img)>img{display:none!important}#phpbb #main a:is([href*="privmsg"][href*="mode=reply"],:has(>.i_reply)):not(:has(>.i_icon_quote)):has(>img)::after{content:"Responder"}
+#phpbb #main a:is([href*="privmsg"][href*="mode=reply"],:has(>.i_reply)):not(:has(>.i_icon_quote)):has(>img){display:inline-flex!important;width:auto!important;height:auto!important;margin:4px 0;padding:8px 18px;border-radius:999px;background:var(--oro);font:700 15px/1.2 var(--ui);color:var(--n0)!important;text-decoration:none!important}#phpbb #main a:is([href*="privmsg"][href*="mode=reply"],:has(>.i_reply)):not(:has(>.i_icon_quote)):has(>img):hover{background:var(--ac)}#phpbb #main a:is([href*="privmsg"][href*="mode=reply"],:has(>.i_reply)):not(:has(>.i_icon_quote)):has(>img)>img{display:none!important}#phpbb #main a:is([href*="privmsg"][href*="mode=reply"],:has(>.i_reply)):not(:has(>.i_icon_quote)):has(>img)::after{content:"Responder"}
 #phpbb #main a:is([href*="privmsg"][href*="mode=quote"],:has(>img[src*="WlQzvFt"]),:has(>.i_icon_quote)){display:inline-flex!important;justify-content:center;width:auto!important;height:auto!important;padding:4px 12px;border-radius:999px;font:600 12px/1.4 var(--ui);color:var(--mu)!important;box-shadow:inset 0 0 0 1px var(--ln);text-decoration:none!important}#phpbb #main a:is([href*="privmsg"][href*="mode=quote"],:has(>img[src*="WlQzvFt"]),:has(>.i_icon_quote)):hover{color:var(--ac)!important}#phpbb #main a:is([href*="privmsg"][href*="mode=quote"],:has(>img[src*="WlQzvFt"]),:has(>.i_icon_quote))>img{display:none!important}#phpbb #main a:is([href*="privmsg"][href*="mode=quote"],:has(>img[src*="WlQzvFt"]),:has(>.i_icon_quote))::after{content:"Citar"}
 #phpbb #main a:has(>img[src*="WeQNidz"]){display:inline-flex!important;justify-content:center;width:auto!important;height:auto!important;padding:4px 12px;border-radius:999px;font:600 12px/1.4 var(--ui);color:var(--mu)!important;box-shadow:inset 0 0 0 1px var(--ln);text-decoration:none!important}#phpbb #main a:has(>img[src*="WeQNidz"]):hover{color:var(--ac)!important}#phpbb #main a:has(>img[src*="WeQNidz"])>img{display:none!important}#phpbb #main a:has(>img[src*="WeQNidz"])::after{content:"Editar"}
 #phpbb #main a:has(>img[src*="I90IB8i"]){display:inline-flex!important;justify-content:center;width:auto!important;height:auto!important;padding:4px 12px;border-radius:999px;font:600 12px/1.4 var(--ui);color:var(--mu)!important;box-shadow:inset 0 0 0 1px var(--ln);text-decoration:none!important}#phpbb #main a:has(>img[src*="I90IB8i"]):hover{color:var(--ac)!important}#phpbb #main a:has(>img[src*="I90IB8i"])>img{display:none!important}#phpbb #main a:has(>img[src*="I90IB8i"])::after{content:"Borrar"}
@@ -889,6 +892,41 @@ html:has(>body:not(#phpbb):not(#mpage-body-modern)){background:var(--n1)!importa
 /* botón de ficha desconocido: se deja su imagen, con el negro fundido en el azul */
 #TAB3>a:has(>img:not([src*="zu0MvZg"],[src*="e4PVpbK"],[src*="i13T6Db"],[src*="dsRvnL6"],[src*="JMxibcw"],[src*="sMU7aYl"],[src*="6qEwV7c"],[src*="BWxZZSf"],[src*="gBT2ao0"],[src*="wPa4aoj"],.i_icon_profile,.i_icon_pm)):not([href^="/u"],[href*="privmsg"],[href*="foroactivo.com/u"]){justify-content:center;padding:4px!important;background:var(--n1)!important;isolation:isolate}
 #TAB3>a>img{max-width:100%;mix-blend-mode:lighten}
+
+/* ===== TEMA: AÑO NUEVO CHINO 2034, TIGRE DE MADERA ===== */
+@container style(--tema: chino){
+body#phpbb{ --r0:26 12 18;--r1:44 19 25;--r3:84 38 42;--rf:226 120 84;--ra:227 184 104;--n0:#1a0c12;--n1:#2c1319;--n2:#3a1a20;--n3:#54262a;--n4:#6e3436;--ln:rgba(248,226,190,.13);--aro:rgba(214,158,82,.5);--tx:#f0e2d0;--mu:#c6a598;--cr:#f9ecd2;--ac:#e3b868;--oro:#cb9a4a;--acento:#e3b868; background:#1a0c12 url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/fondo-cn.webp") center/cover fixed!important}
+body#phpbb:has(#page-header)::before{background-image:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/cab-cn.webp")}
+body#phpbb:has(#page-header)::after{background-image:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/petalos2.webp"),url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/petalos1.webp");animation-duration:38s}
+#logo{background-image:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/nombre-cn.webp")!important}
+.panel.introduction::before{background:linear-gradient(transparent 62%,rgb(var(--r1)/.9)),url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/tarjeta-cn.webp") 50% 0/cover}
+.panel.introduction::after{content:none}
+img[src*="Q6Nsezd"]{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 420 34'%3E%3Cdefs%3E%3ClinearGradient id='a'%3E%3Cstop stop-color='%23cb9a4a' stop-opacity='0'/%3E%3Cstop offset='1' stop-color='%23cb9a4a'/%3E%3C/linearGradient%3E%3ClinearGradient id='b'%3E%3Cstop stop-color='%23cb9a4a'/%3E%3Cstop offset='1' stop-color='%23cb9a4a' stop-opacity='0'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23a)' d='M50 16.500h134v1H50z'/%3E%3Cpath fill='url(%23b)' d='M236 16.500h134v1H236z'/%3E%3Cg transform='translate(210 17.500)'%3E%3Cg fill='%23d2605a'%3E%3Ccircle cy='-6' r='4.700' transform='rotate(0)'/%3E%3Ccircle cy='-6' r='4.700' transform='rotate(72)'/%3E%3Ccircle cy='-6' r='4.700' transform='rotate(144)'/%3E%3Ccircle cy='-6' r='4.700' transform='rotate(216)'/%3E%3Ccircle cy='-6' r='4.700' transform='rotate(288)'/%3E%3C/g%3E%3Cg fill='%23f4d79a'%3E%3Ccircle r='1.700'/%3E%3Ccircle cy='-4.300' r='.8' transform='rotate(36)'/%3E%3Ccircle cy='-4.300' r='.8' transform='rotate(108)'/%3E%3Ccircle cy='-4.300' r='.8' transform='rotate(180)'/%3E%3Ccircle cy='-4.300' r='.8' transform='rotate(252)'/%3E%3Ccircle cy='-4.300' r='.8' transform='rotate(324)'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E")!important}
+::selection{background:#c8483f;color:#fff}
+a:hover{color:#fff3d6}
+.forums li.row:has(a.forumtitle[href*="/f2-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-admin-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f3-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-normas-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f4-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-usuario-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f12-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-hogwarts-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f21-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-personaje-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f24-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-tramas-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f39-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-trama-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f56-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-retos-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f70-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-aldea-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f71-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-bastion-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f72-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-diagon-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f73-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-knockturn-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f74-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-ministerio-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f75-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-gringotts-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f76-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-mungo-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f77-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-azkaban-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f83-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-off-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f171-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-hogsmeade-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f180-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-expreso-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f205-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-muggle-cn.webp")}
+.forums li.row:has(a.forumtitle[href*="/f294-"]){--art:url("https://raw.githubusercontent.com/jesleytherabbit-prog/codes/skin-v3/skin-avada/arte-reserva-cn.webp")}
+
+}
 
 
 /* ===== ÍCONOS (no hace falta tocar) ===== */
@@ -1002,15 +1040,17 @@ html:has(>body:not(#phpbb):not(#mpage-body-modern)){background:var(--n1)!importa
 @font-face{font-family:"IM Fell Double Pica";font-style:italic;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/s/imfelldoublepica/v14/3XF0EqMq_94s9PeKF7Fg4gOKINyMtZ8rf0aPU5ZE-J6W8w.woff2") format("woff2")}
 @font-face{font-family:"IM Fell Double Pica";font-style:normal;font-weight:400;font-display:swap;src:url("https://fonts.gstatic.com/s/imfelldoublepica/v14/3XF2EqMq_94s9PeKF7Fg4gOKINyMtZ8rf0O_UZxD2pw.woff2") format("woff2")}
 @font-face{font-family:"Nunito";font-style:normal;font-weight:400 700;font-display:swap;src:url("https://fonts.gstatic.com/s/nunito/v32/XRXV3I6Li01BKofINeaBTMnFcQ.woff2") format("woff2")}
-html,body.mnbdy,body.fmbdy{background:#1e2236!important;scrollbar-width:thin;scrollbar-color:#454b6b #1e2236}
-td{font:12px/1.45 Nunito,Verdana,sans-serif!important;color:#e6dfd6!important}
-td.stxt,td.stxt2{background:#1e2236!important;padding:7px 8px!important;border-bottom:1px solid rgba(241,234,223,.1)}
-td.stxt2{background:#262a42!important}
-.dtxt,.dtxt2,.status{font:11px/1.4 Nunito,Verdana,sans-serif!important;color:#a7a1b6!important}
-a:link,a:visited,.lnk{color:#d6bd8f!important}
+html{--n0:#141726;--n1:#1e2236;--n2:#262a42;--n4:#454b6b;--tx:#e6dfd6;--mu:#a7a1b6;--ac:#d6bd8f;--oro:#b49768;background:none}
+@container style(--tema: chino){body{--r0:26 12 18;--r1:44 19 25;--r3:84 38 42;--rf:226 120 84;--ra:227 184 104;--n0:#1a0c12;--n1:#2c1319;--n2:#3a1a20;--n3:#54262a;--n4:#6e3436;--ln:rgba(248,226,190,.13);--aro:rgba(214,158,82,.5);--tx:#f0e2d0;--mu:#c6a598;--cr:#f9ecd2;--ac:#e3b868;--oro:#cb9a4a;--acento:#e3b868;}}
+body.mnbdy,body.fmbdy{background:var(--n1)!important;scrollbar-width:thin;scrollbar-color:var(--n4) var(--n1)}
+td{font:12px/1.45 Nunito,Verdana,sans-serif!important;color:var(--tx)!important}
+td.stxt,td.stxt2{background:var(--n1)!important;padding:7px 8px!important;border-bottom:1px solid rgba(241,234,223,.1)}
+td.stxt2{background:var(--n2)!important}
+.dtxt,.dtxt2,.status{font:11px/1.4 Nunito,Verdana,sans-serif!important;color:var(--mu)!important}
+a:link,a:visited,.lnk{color:var(--ac)!important}
 a:hover{color:#fff!important;text-decoration:none!important}
-.frmtb,.frmbtn{box-sizing:border-box;height:20px;font:11.5px Nunito,Verdana,sans-serif!important;background:#262a42!important;border:1px solid rgba(241,234,223,.16)!important;border-radius:6px;color:#e6dfd6!important}
-.frmtb::placeholder{color:#a7a1b6}
-.frmbtn{background:#b49768!important;color:#141726!important;font-weight:700!important;cursor:pointer}
+.frmtb,.frmbtn{box-sizing:border-box;height:20px;font:11.5px Nunito,Verdana,sans-serif!important;background:var(--n2)!important;border:1px solid rgba(241,234,223,.16)!important;border-radius:6px;color:var(--tx)!important}
+.frmtb::placeholder{color:var(--mu)}
+.frmbtn{background:var(--oro)!important;color:var(--n0)!important;font-weight:700!important;cursor:pointer}
 .fmbdy td{font-size:11px!important;line-height:1.3!important}
 }
