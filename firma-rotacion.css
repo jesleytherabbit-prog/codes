@@ -1,0 +1,49 @@
+/* Firma con rotación de 3 imágenes
+   Duración: --t es el ciclo completo = segundos por imagen x 3 */
+.frota {
+  --t: 12s;
+  position: relative !important;
+  display: inline-block !important;
+  max-width: 100%;
+  line-height: 0 !important;
+  font-size: 0 !important;
+}
+.frota br { display: none !important; }
+
+/* La primera imagen marca el tamaño de la firma */
+.frota img {
+  display: block !important;
+  max-width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  animation: frota1 var(--t) linear infinite;
+}
+.frota img ~ img {
+  position: absolute !important;
+  top: 0;
+  left: 0;
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: contain;
+  opacity: 0;
+  animation-name: frota2;
+}
+.frota img ~ img ~ img { animation-name: frota3; }
+
+/* Cada imagen entra con un fundido sobre la anterior */
+@keyframes frota1 {
+  0%, 33.3%  { opacity: 1; }
+  33.8%, 96% { opacity: 0; }
+  96.5%, 100% { opacity: 1; }
+}
+@keyframes frota2 {
+  0%, 30%      { opacity: 0; }
+  33.3%, 66.6% { opacity: 1; }
+  67.1%, 100%  { opacity: 0; }
+}
+@keyframes frota3 {
+  0%, 63.3%    { opacity: 0; }
+  66.6%, 96.6% { opacity: 1; }
+  100%         { opacity: 0; }
+}
