@@ -51,7 +51,7 @@
   function botonera(actual, alElegir) {
     var c = document.createElement('div'), s = document.createElement('style');
     c.id = 'avada-temas';
-    s.textContent = '#avada-temas{position:fixed;z-index:9998;left:14px;bottom:14px;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(20,16,26,.86);box-shadow:0 0 0 1px rgba(227,184,104,.4),0 6px 18px rgba(0,0,0,.35)}' +
+    s.textContent = '#avada-temas{position:fixed;z-index:9998;left:14px;bottom:78px;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(20,16,26,.86);box-shadow:0 0 0 1px rgba(227,184,104,.4),0 6px 18px rgba(0,0,0,.35)}' +
       '#avada-temas button{all:unset;box-sizing:border-box;display:flex;align-items:center;gap:7px;height:34px;padding:0 9px;border-radius:999px;cursor:pointer;color:#cdbfae;font:600 13px/1 Nunito,Verdana,sans-serif}' +
       '#avada-temas svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}' +
       '#avada-temas span{display:none}#avada-temas button:hover{color:#fff}#avada-temas button:focus-visible{box-shadow:0 0 0 2px #e3b868}' +
